@@ -318,7 +318,12 @@ class StripeWH_Handler:
             else "AnonymousUser"
         )
 
-        language = metadata.get("language", "")
+        # Stripe metadata objects do not support .get()
+        language = (
+            metadata["language"]
+            if "language" in metadata
+            else ""
+        )
         if language in dict(settings.LANGUAGES):
             self.language = language
 

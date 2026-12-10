@@ -214,3 +214,78 @@ class ConfirmationEmailLanguageTests(TestCase):
 
         self.assertIn("тапсырысты растау", mail.outbox[0].subject)
         self.assertIn("Қазақстан", mail.outbox[0].body)
+
+
+class StripeWebhookLanguageTests(TestCase):
+    """
+    The payment webhook reads the language from real Stripe objects
+    (which do not support .get()) and sends the email in that language.
+    """
+
+    def test_paid_order_email_uses_language_from_stripe_metadata(self):
+        import stripe
+
+        order = Order.objects.create(
+            full_name="Test Customer",
+            email="customer@example.com",
+            phone_number="123456789",
+            country="KZ",
+            town_or_city="Almaty",
+            street_address1="Abay Avenue 1",
+            original_bag="{}",
+            stripe_pid="pi_test_123",
+        )
+        address = {
+            "line1": "Abay Avenue 1",
+            "line2": "",
+            "city": "Almaty",
+            "state": "",
+            "postal_code": "",
+            "country": "KZ",
+        }
+        event = stripe.Event.construct_from(
+            {
+                "id": "evt_test",
+                "object": "event",
+                "type": "payment_intent.succeeded",
+                "data": {
+                    "object": {
+                        "id": "pi_test_123",
+                        "object": "payment_intent",
+                        "metadata": {
+                            "bag": "{}",
+                            "save_info": "false",
+                            "username": "AnonymousUser",
+                            "language": "ru",
+                        },
+                        "charges": {
+                            "object": "list",
+                            "data": [
+                                {
+                                    "object": "charge",
+                                    "amount": 0,
+                                    "billing_details": {
+                                        "email": "customer@example.com",
+                                    },
+                                },
+                            ],
+                        },
+                        "shipping": {
+                            "name": "Test Customer",
+                            "phone": "123456789",
+                            "address": address,
+                        },
+                    },
+                },
+            },
+            "sk_test",
+        )
+
+        handler = StripeWH_Handler(RequestFactory().post("/"))
+        response = handler.handle_payment_intent_succeeded(event)
+
+        self.assertEqual(response.status_code, 200)
+        order.refresh_from_db()
+        self.assertTrue(order.is_paid)
+        self.assertEqual(len(mail.outbox), 1)
+        self.assertIn("Спасибо", mail.outbox[0].body)
