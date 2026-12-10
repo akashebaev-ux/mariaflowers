@@ -1,7 +1,25 @@
 from django.conf import settings
 from django.http import HttpResponse
 from django.shortcuts import render
+from django.template.loader import select_template
+from django.utils.translation import get_language
 from django.views.decorators.csrf import csrf_exempt
+
+
+def render_localized(request, template_name, context=None):
+    """
+    Render a long content page in the visitor's language.
+
+    Translated copies live in ``templates/<language>/<template_name>``
+    (for example ``templates/ru/faq.html``). The English template is
+    used when no translated copy exists.
+    """
+    language = (get_language() or settings.LANGUAGE_CODE).split("-")[0]
+    template = select_template([
+        f"{language}/{template_name}",
+        template_name,
+    ])
+    return HttpResponse(template.render(context or {}, request))
 
 
 def sitemap_xml(request):
@@ -27,32 +45,32 @@ def handler500(request):
 
 def privacy_policy(request):
     """Display the Maria Flowers privacy policy."""
-    return render(request, "privacy_policy.html")
+    return render_localized(request, "privacy_policy.html")
 
 
 def terms_conditions(request):
     """Display the Maria Flowers terms and conditions."""
-    return render(request, "terms_conditions.html")
+    return render_localized(request, "terms_conditions.html")
 
 
 def delivery_policy(request):
     """Display the Maria Flowers delivery policy."""
-    return render(request, "delivery_policy.html")
+    return render_localized(request, "delivery_policy.html")
 
 
 def refund_policy(request):
     """Display the Maria Flowers returns and refunds policy."""
-    return render(request, "refund_policy.html")
+    return render_localized(request, "refund_policy.html")
 
 
 def faq(request):
     """Display the Maria Flowers FAQ page."""
-    return render(request, "faq.html")
+    return render_localized(request, "faq.html")
 
 
 def about(request):
     """Display the Maria Flowers About Us page."""
-    return render(request, "about.html")
+    return render_localized(request, "about.html")
 
 
 @csrf_exempt

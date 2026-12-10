@@ -1,4 +1,6 @@
 from django import forms
+from django.utils.translation import gettext_lazy as _
+
 from .models import Order, Review, ReviewImage
 
 
@@ -25,14 +27,14 @@ class OrderForm(forms.ModelForm):
         super().__init__(*args, **kwargs)
 
         placeholders = {
-            'full_name': 'Full Name',
-            'email': 'Email Address',
-            'phone_number': 'Phone Number',
-            'postcode': 'Postal Code',
-            'town_or_city': 'Town or City',
-            'street_address1': 'Street Address 1',
-            'street_address2': 'Street Address 2',
-            'county': 'County, State or Locality',
+            'full_name': _('Full Name'),
+            'email': _('Email Address'),
+            'phone_number': _('Phone Number'),
+            'postcode': _('Postal Code'),
+            'town_or_city': _('Town or City'),
+            'street_address1': _('Street Address 1'),
+            'street_address2': _('Street Address 2'),
+            'county': _('County, State or Locality'),
         }
 
         self.fields['full_name'].widget.attrs['autofocus'] = True
@@ -42,7 +44,7 @@ class OrderForm(forms.ModelForm):
             'type': 'tel',
             'inputmode': 'numeric',
             'pattern': '[0-9]+',
-            'title': 'Please enter numbers only.',
+            'title': _('Please enter numbers only.'),
         })
 
         for field in self.fields:
@@ -70,7 +72,7 @@ class OrderForm(forms.ModelForm):
 
         if not phone_number.isdigit():
             raise forms.ValidationError(
-                'Phone number must contain numbers only.'
+                _('Phone number must contain numbers only.')
             )
 
         return phone_number
@@ -82,18 +84,18 @@ class ReviewForm(forms.ModelForm):
     """
 
     RATING_CHOICES = [
-        (1, "1 - Poor"),
-        (2, "2 - Fair"),
-        (3, "3 - Good"),
-        (4, "4 - Very Good"),
-        (5, "5 - Excellent"),
+        (1, _("1 - Poor")),
+        (2, _("2 - Fair")),
+        (3, _("3 - Good")),
+        (4, _("4 - Very Good")),
+        (5, _("5 - Excellent")),
     ]
 
     rating = forms.TypedChoiceField(
         choices=RATING_CHOICES,
         coerce=int,
         widget=forms.RadioSelect,
-        label="Your Rating",
+        label=_("Your Rating"),
     )
 
     class Meta:
@@ -109,7 +111,7 @@ class ReviewForm(forms.ModelForm):
                     "class": "maria-review-textarea",
                     "rows": 6,
                     "maxlength": 1000,
-                    "placeholder": (
+                    "placeholder": _(
                         "Tell us about your flowers, "
                         "delivery and overall experience..."
                     ),
@@ -118,7 +120,7 @@ class ReviewForm(forms.ModelForm):
         }
 
         labels = {
-            "comment": "Your Review (Optional)",
+            "comment": _("Your Review (Optional)"),
         }
 
 
@@ -143,5 +145,5 @@ class ReviewImageForm(forms.ModelForm):
         }
 
         labels = {
-            "image": "Bouquet Photo (Optional)",
+            "image": _("Bouquet Photo (Optional)"),
         }

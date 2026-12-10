@@ -1,14 +1,15 @@
-{% load static %}
+{% load static i18n %}
+{% get_current_language as LANGUAGE_CODE %}
 
 <!doctype html>
-<html lang="en">
+<html lang="{{ LANGUAGE_CODE }}">
 
   <head>
 
     {% block meta_description %}
     <meta
       name="description"
-      content="Shop fresh flowers, beautiful bouquets and gifts online with Maria Flowers."
+      content="{% trans 'Shop fresh flowers, beautiful bouquets and gifts online with Maria Flowers.' %}"
     >
     {% endblock %}
 
@@ -60,7 +61,7 @@
     {% block extra_js %}
     {% endblock %}
 
-    <title>{% block page_title %}MariaFlowers | Fresh Flowers Delivered{% endblock %}</title>
+    <title>{% block page_title %}{% trans "MariaFlowers | Fresh Flowers Delivered" %}{% endblock %}</title>
     <link
       rel="icon"
       type="image/png"
@@ -91,7 +92,7 @@
           <a
             href="{% url 'home' %}"
             class="main-logo-link d-inline-flex align-items-center"
-            aria-label="MariaFlowers home"
+            aria-label="{% trans 'MariaFlowers home' %}"
           >
             <img
               src="{% static 'images/logo-216.webp' %}"
@@ -114,15 +115,15 @@
                 class="form-control border border-black rounded-0"
                 type="text"
                 name="q"
-                placeholder="Search our site"
-                aria-label="Search products"
+                placeholder="{% trans 'Search our site' %}"
+                aria-label="{% trans 'Search products' %}"
               >
 
               <div class="input-group-append">
                 <button
                   class="btn btn-black border border-black rounded-0 search-button"
                   type="submit"
-                  aria-label="Submit search"
+                  aria-label="{% trans 'Submit search' %}"
                 >
                   <i class="fas fa-search" aria-hidden="true"></i>
                 </button>
@@ -133,23 +134,26 @@
         <div class="col-12 col-lg-4 my-auto py-1 py-lg-0">
           <ul class="list-inline list-unstyled text-center text-lg-right my-0">
             <li class="list-inline-item dropdown">
+              {% include 'includes/language-switcher.html' with switcher_id='language-options' %}
+            </li>
+            <li class="list-inline-item dropdown">
               <a class="text-black nav-link" href="#" id="user-options" data-toggle="dropdown" aria-haspopup="true"
                 aria-expanded="false">
                 <div class="text-center">
                   <div><i class="fas fa-user fa-lg"></i></div>
-                  <p class="my-0">My Account</p>
+                  <p class="my-0">{% trans "My Account" %}</p>
                 </div>
               </a>
               <div class="dropdown-menu border-0" role="menu" aria-labelledby="user-options">
                 {% if request.user.is_authenticated %}
                 {% if request.user.is_superuser %}
-                <a href="{% url 'add_product' %}" class="dropdown-item">Product Management</a>
+                <a href="{% url 'add_product' %}" class="dropdown-item">{% trans "Product Management" %}</a>
                 {% endif %}
-                <a href="{% url 'profile' %}" class="dropdown-item">My Profile</a>
-                <a href="{% url 'account_logout' %}" class="dropdown-item">Logout</a>
+                <a href="{% url 'profile' %}" class="dropdown-item">{% trans "My Profile" %}</a>
+                <a href="{% url 'account_logout' %}" class="dropdown-item">{% trans "Logout" %}</a>
                 {% else %}
-                <a href="{% url 'account_signup' %}" class="dropdown-item">Register</a>
-                <a href="{% url 'account_login' %}" class="dropdown-item">Login</a>
+                <a href="{% url 'account_signup' %}" class="dropdown-item">{% trans "Register" %}</a>
+                <a href="{% url 'account_login' %}" class="dropdown-item">{% trans "Login" %}</a>
                 {% endif %}
               </div>
             </li>
@@ -173,7 +177,7 @@
       <div class="row bg-white">
         <nav class="navbar navbar-expand-lg navbar-light w-100">
           <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#main-nav"
-            aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">
+            aria-controls="main-nav" aria-expanded="false" aria-label="{% trans 'Toggle navigation' %}">
             <span class="navbar-toggler-icon"></span>
           </button>
           {% include 'includes/mobile-top-header.html' %}
@@ -182,7 +186,7 @@
       </div>
       <div id="delivery-banner" class="row text-center">
         <div class="col bg-black text-white">
-          <p class="logo-font my-1">Free delivery on orders over ${{ free_delivery_threshold }}!</p>
+          <p class="logo-font my-1">{% blocktrans %}Free delivery on orders over ${{ free_delivery_threshold }}!{% endblocktrans %}</p>
         </div>
       </div>
     </header>
@@ -253,7 +257,7 @@
     <footer class="maria-footer-drawer" id="mariaFooter">
 
       <button class="maria-footer-toggle" id="footerToggle" type="button">
-        <span>Customer Service & Information</span>
+        <span>{% trans "Customer Service & Information" %}</span>
         <i class="fas fa-chevron-up" id="footerChevron"></i>
       </button>
 
@@ -265,9 +269,9 @@
             <!-- Brand -->
             <div class="col-md-3 mb-4">
               <h2 class="maria-footer-title">Maria Flowers</h2>
-              <p>Fresh flowers for every moment</p>
+              <p>{% trans "Fresh flowers for every moment" %}</p>
 
-              <p><i class="fas fa-map-marker-alt mr-2"></i>Almaty, Kazakhstan</p>
+              <p><i class="fas fa-map-marker-alt mr-2"></i>{% trans "Almaty, Kazakhstan" %}</p>
               <p>
                 <i class="fas fa-phone mr-2"></i>
                 <a href="tel:+77029087217">
@@ -309,39 +313,39 @@
 
             <!-- Customer Service -->
             <div class="col-md-3 mb-4">
-              <h3 class="maria-footer-heading">Customer Service</h3>
+              <h3 class="maria-footer-heading">{% trans "Customer Service" %}</h3>
 
               <ul class="list-unstyled">
-                <li><a href="{% url 'delivery_policy' %}">Delivery Policy</a></li>
-                <li><a href="{% url 'refund_policy' %}">Refund Policy</a></li>
-                <li><a href="{% url 'privacy_policy' %}">Privacy Policy</a></li>
-                <li><a href="{% url 'terms_conditions' %}">Terms & Conditions</a></li>
-                <li><a href="{% url 'contact' %}">Contact Us</a></li>
-                <li><a href="{% url 'faq' %}">FAQ</a></li>
+                <li><a href="{% url 'delivery_policy' %}">{% trans "Delivery Policy" %}</a></li>
+                <li><a href="{% url 'refund_policy' %}">{% trans "Refund Policy" %}</a></li>
+                <li><a href="{% url 'privacy_policy' %}">{% trans "Privacy Policy" %}</a></li>
+                <li><a href="{% url 'terms_conditions' %}">{% trans "Terms & Conditions" %}</a></li>
+                <li><a href="{% url 'contact' %}">{% trans "Contact Us" %}</a></li>
+                <li><a href="{% url 'faq' %}">{% trans "FAQ" %}</a></li>
               </ul>
             </div>
 
             <!-- About -->
             <div class="col-md-3 mb-4">
-              <h3 class="maria-footer-heading">About Us</h3>
+              <h3 class="maria-footer-heading">{% trans "About Us" %}</h3>
 
-              <p>Maria Flowers is a premium flower boutique in Almaty.
-                We create beautiful arrangements for every occasion with love.
+              <p>{% blocktrans trimmed %}Maria Flowers is a premium flower boutique in Almaty.
+                We create beautiful arrangements for every occasion with love.{% endblocktrans %}
               </p>
 
               <a href="{% url 'about' %}"
                 class="btn btn-outline-secondary btn-sm">
-                About Us
+                {% trans "About Us" %}
               </a>
             </div>
 
             <!-- Newsletter -->
             <div class="col-md-3 mb-4">
-                <h3 class="maria-footer-heading">Newsletter</h3>
+                <h3 class="maria-footer-heading">{% trans "Newsletter" %}</h3>
 
                 <p>
-                    Subscribe for promotions, discounts and updates
-                    about our latest flower collections.
+                    {% blocktrans trimmed %}Subscribe for promotions, discounts and updates
+                    about our latest flower collections.{% endblocktrans %}
                 </p>
 
                 <form method="POST" action="{% url 'newsletter_signup' %}">
@@ -352,8 +356,8 @@
                             type="email"
                             name="email"
                             class="form-control"
-                            placeholder="Your email address"
-                            aria-label="Email address"
+                            placeholder="{% trans 'Your email address' %}"
+                            aria-label="{% trans 'Email address' %}"
                             required
                         >
 
@@ -361,16 +365,16 @@
                             <button
                                 class="btn btn-black newsletter-subscribe-btn"
                                 type="submit"
-                                aria-label="Subscribe to newsletter"
+                                aria-label="{% trans 'Subscribe to newsletter' %}"
                             >
-                                Subscribe
+                                {% trans "Subscribe" %}
                             </button>
                         </div>
                     </div>
                 </form>
 
                 <div class="payment-icons mt-4">
-                    <p class="mb-2">Secure payments:</p>
+                    <p class="mb-2">{% trans "Secure payments:" %}</p>
                     <i class="fab fa-cc-visa fa-2x mr-2"></i>
                     <i class="fab fa-cc-mastercard fa-2x mr-2"></i>
                     <i class="fab fa-cc-apple-pay fa-2x mr-2"></i>
@@ -381,7 +385,7 @@
           </div>
 
           <div class="text-center py-3 border-top">
-            &copy; 2026 Maria Flowers. All Rights Reserved.
+            &copy; 2026 Maria Flowers. {% trans "All Rights Reserved." %}
           </div>
 
         </div>

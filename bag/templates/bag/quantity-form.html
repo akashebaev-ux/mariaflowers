@@ -1,3 +1,4 @@
+{% load i18n %}
 <form class="form update-form"
       method="POST"
       action="{% url 'adjust_bag' item.item_id %}">
@@ -10,6 +11,7 @@
                 <button
                     type="button"
                     class="decrement-qty btn btn-sm btn-black rounded-0"
+                    aria-label="{% trans "Decrease quantity" %}"
                     data-item_id="{{ item.item_id }}"
                 >
                     <span>
@@ -32,6 +34,7 @@
                 <button
                     type="button"
                     class="increment-qty btn btn-sm btn-black rounded-0"
+                    aria-label="{% trans "Increase quantity" %}"
                     data-item_id="{{ item.item_id }}"
                 >
                     <span>
@@ -60,7 +63,7 @@
 </form>
 
 <a class="update-link text-info">
-    <small>Update</small>
+    <small>{% trans "Update" %}</small>
 </a>
 
 <a
@@ -69,5 +72,5 @@
     data-product_size="{{ item.size }}"
     data-extra_flowers="{{ item.extra_flowers }}"
 >
-    <small>Remove</small>
+    <small>{% trans "Remove" %}</small>
 </a>

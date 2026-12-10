@@ -12,7 +12,10 @@
 var stripePublicKey = $('#id_stripe_public_key').text().slice(1, -1);
 var clientSecret = $('#id_client_secret').text().slice(1, -1);
 var stripe = Stripe(stripePublicKey);
-var elements = stripe.elements();
+// Stripe has no Kazakh locale, so Kazakh visitors see Russian card messages
+var siteLanguage = JSON.parse($('#id_stripe_locale').text() || '"en"');
+var stripeLocale = siteLanguage === 'kk' ? 'ru' : siteLanguage;
+var elements = stripe.elements({locale: stripeLocale});
 var style = {
     base: {
         color: '#000',

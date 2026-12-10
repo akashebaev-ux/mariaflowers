@@ -1,14 +1,15 @@
 {% extends "base.html" %}
+{% load i18n %}
 {% load static %}
 
 {% block page_title %}
-My Profile | MariaFlowers
+{% trans "My Profile | MariaFlowers" %}
 {% endblock %}
 
 {% block meta_description %}
 <meta
     name="description"
-    content="Manage your Maria Flowers profile, update saved delivery information and view your previous orders and reviews."
+    content="{% trans "Manage your Maria Flowers profile, update saved delivery information and view your previous orders and reviews." %}"
 >
 {% endblock %}
 
@@ -41,7 +42,7 @@ My Profile | MariaFlowers
                 <hr>
 
                 <h1 class="h2 logo-font mb-4">
-                    My Profile
+                    {% trans "My Profile" %}
                 </h1>
 
                 <hr>
@@ -51,7 +52,7 @@ My Profile | MariaFlowers
         <div class="row">
             <div class="col-12 col-lg-6">
                 <p class="text-muted">
-                    Default Delivery Information
+                    {% trans "Default Delivery Information" %}
                 </p>
 
                 <form
@@ -67,25 +68,25 @@ My Profile | MariaFlowers
                         class="btn btn-black rounded-0
                                text-uppercase float-right"
                     >
-                        Update Information
+                        {% trans "Update Information" %}
                     </button>
                 </form>
             </div>
 
             <div class="col-12 col-lg-6">
                 <p class="text-muted">
-                    Order History
+                    {% trans "Order History" %}
                 </p>
 
                 <div class="order-history table-responsive">
                     <table class="table table-sm table-borderless">
                         <thead>
                             <tr>
-                                <th>Order Number</th>
-                                <th>Date</th>
-                                <th>Items</th>
-                                <th>Order Total</th>
-                                <th>Status</th>
+                                <th>{% trans "Order Number" %}</th>
+                                <th>{% trans "Date" %}</th>
+                                <th>{% trans "Items" %}</th>
+                                <th>{% trans "Order Total" %}</th>
+                                <th>{% trans "Status" %}</th>
                             </tr>
                         </thead>
 
@@ -111,18 +112,18 @@ My Profile | MariaFlowers
                                                 <li class="small mb-3">
                                                     <div>
                                                         {% if item.product_size %}
-                                                            Size
+                                                            {% trans "Size" %}
                                                             {{ item.product_size|upper }}
                                                             -
                                                         {% endif %}
 
-                                                        {{ item.product.name }}
+                                                        {{ item.product.display_name }}
                                                         x{{ item.quantity }}
                                                     </div>
 
                                                     {% if item.extra_flowers > 0 %}
                                                         <div class="text-muted">
-                                                            Additional flowers:
+                                                            {% trans "Additional flowers:" %}
                                                             {{ item.extra_flowers }}
                                                         </div>
                                                     {% endif %}
@@ -133,7 +134,7 @@ My Profile | MariaFlowers
                                                                    mt-1"
                                                         >
                                                             <strong>
-                                                                Greeting message:
+                                                                {% trans "Greeting message:" %}
                                                             </strong>
 
                                                             <span>
@@ -149,7 +150,7 @@ My Profile | MariaFlowers
                                                                 class="btn btn-black
                                                                        rounded-0 btn-sm"
                                                             >
-                                                                Review product
+                                                                {% trans "Review product" %}
                                                             </a>
                                                         </div>
 
@@ -166,17 +167,17 @@ My Profile | MariaFlowers
                                                             </div>
 
                                                             <span>
-                                                                Reviewed
+                                                                {% trans "Reviewed" %}
                                                             </span>
                                                         </div>
 
                                                     {% elif order.is_completed %}
                                                         <span class="small text-muted">
-                                                            Review unavailable
+                                                            {% trans "Review unavailable" %}
                                                         </span>
                                                     {% else %}
                                                         <span class="small text-muted">
-                                                            Available after completion
+                                                            {% trans "Available after completion" %}
                                                         </span>
                                                     {% endif %}
                                                 </li>
@@ -197,7 +198,7 @@ My Profile | MariaFlowers
                                 <tr>
                                     <td colspan="5">
                                         <p class="text-muted mb-0">
-                                            You have no previous orders.
+                                            {% trans "You have no previous orders." %}
                                         </p>
                                     </td>
                                 </tr>

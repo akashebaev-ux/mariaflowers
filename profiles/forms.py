@@ -1,4 +1,6 @@
 from django import forms
+from django.utils.translation import gettext_lazy as _
+
 from .models import UserProfile
 
 
@@ -14,12 +16,12 @@ class UserProfileForm(forms.ModelForm):
         """
         super().__init__(*args, **kwargs)
         placeholders = {
-            'default_phone_number': 'Phone Number',
-            'default_postcode': 'Postal Code',
-            'default_town_or_city': 'Town or City',
-            'default_street_address1': 'Street Address 1',
-            'default_street_address2': 'Street Address 2',
-            'default_county': 'County, State or Locality',
+            'default_phone_number': _('Phone Number'),
+            'default_postcode': _('Postal Code'),
+            'default_town_or_city': _('Town or City'),
+            'default_street_address1': _('Street Address 1'),
+            'default_street_address2': _('Street Address 2'),
+            'default_county': _('County, State or Locality'),
         }
 
         self.fields['default_phone_number'].widget.attrs['autofocus'] = True

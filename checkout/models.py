@@ -9,6 +9,7 @@ from django.core.validators import (
 from django.db import models
 from django.db.models import Sum
 from django.utils import timezone
+from django.utils.translation import gettext_lazy as _
 from django_countries.fields import CountryField
 
 from products.models import Product
@@ -35,23 +36,23 @@ ORDER_STATUS_CANCELLED = "cancelled"
 ORDER_STATUS_CHOICES = [
     (
         ORDER_STATUS_PENDING,
-        "Pending",
+        _("Pending"),
     ),
     (
         ORDER_STATUS_PREPARING,
-        "Preparing",
+        _("Preparing"),
     ),
     (
         ORDER_STATUS_OUT_FOR_DELIVERY,
-        "Out for delivery",
+        _("Out for delivery"),
     ),
     (
         ORDER_STATUS_COMPLETED,
-        "Completed",
+        _("Completed"),
     ),
     (
         ORDER_STATUS_CANCELLED,
-        "Cancelled",
+        _("Cancelled"),
     ),
 ]
 
@@ -85,7 +86,7 @@ class Order(models.Model):
         blank=False,
     )
     country = CountryField(
-        blank_label="Country *",
+        blank_label=_("Country *"),
         null=False,
         blank=False,
     )
@@ -369,7 +370,7 @@ class Review(models.Model):
         ):
             raise ValidationError(
                 {
-                    "order_line_item": (
+                    "order_line_item": _(
                         "Only products from completed orders "
                         "can be reviewed."
                     )

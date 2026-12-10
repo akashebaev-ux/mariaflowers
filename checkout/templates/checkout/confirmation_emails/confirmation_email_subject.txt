@@ -1,1 +1,1 @@
-Maria Flowers – Order Confirmation #{{ order.order_number }}
+{% load i18n %}{% blocktrans with number=order.order_number %}Maria Flowers – Order Confirmation #{{ number }}{% endblocktrans %}

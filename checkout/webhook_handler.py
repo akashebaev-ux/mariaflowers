@@ -8,7 +8,7 @@ from django.core.mail import send_mail
 from django.db import transaction
 from django.http import HttpResponse
 from django.template.loader import render_to_string
-from django.utils import timezone
+from django.utils import timezone, translation
 
 from products.models import Product
 from profiles.models import UserProfile
@@ -31,9 +31,16 @@ class StripeWH_Handler:
 
     def __init__(self, request):
         self.request = request
+        self.language = settings.LANGUAGE_CODE
 
     def _send_confirmation_email(self, order):
-        """Send the customer an order confirmation email."""
+        """Send the confirmation email in the customer's language."""
+
+        with translation.override(self.language):
+            return self._render_and_send_confirmation_email(order)
+
+    def _render_and_send_confirmation_email(self, order):
+        """Render and send the customer an order confirmation email."""
 
         subject = render_to_string(
             (
@@ -310,6 +317,10 @@ class StripeWH_Handler:
             if "username" in metadata
             else "AnonymousUser"
         )
+
+        language = metadata.get("language", "")
+        if language in dict(settings.LANGUAGES):
+            self.language = language
 
         try:
             charge = intent.charges.data[0]

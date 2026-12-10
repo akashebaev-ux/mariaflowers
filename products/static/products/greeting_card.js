@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         counter.textContent =
-            `${messageField.value.length} / 250 characters`;
+            `${messageField.value.length} / 250 ${counter.dataset.suffix || "characters"}`;
     }
 
     function updateProductTotal() {

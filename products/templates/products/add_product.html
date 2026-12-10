@@ -1,14 +1,15 @@
 {% extends "base.html" %}
+{% load i18n %}
 {% load static %}
 
 {% block page_title %}
-Add Product | MariaFlowers Admin
+{% trans "Add Product | MariaFlowers Admin" %}
 {% endblock %}
 
 {% block meta_description %}
 <meta
     name="description"
-    content="Maria Flowers administration page for adding a new product to the catalogue."
+    content="{% trans "Maria Flowers administration page for adding a new product to the catalogue." %}"
 >
 {% endblock %}
 
@@ -31,8 +32,8 @@ Add Product | MariaFlowers Admin
         <div class="row">
             <div class="col-12 col-md-6">
                 <hr>
-                <h1 class="h2 logo-font mb-4">Product Management</h1>
-                <h2 class="h5 text-muted">Add a Product</h2>
+                <h1 class="h2 logo-font mb-4">{% trans "Product Management" %}</h1>
+                <h2 class="h5 text-muted">{% trans "Add a Product" %}</h2>
                 <hr>
             </div>
         </div>
@@ -49,8 +50,8 @@ Add Product | MariaFlowers Admin
                         {% endif %}
                     {% endfor %}
                     <div class="text-right">
-                        <a class="btn btn-outline-black rounded-0" href="{% url 'products' %}">Cancel</a>
-                        <button class="btn btn-black rounded-0" type="submit">Add Product</button>
+                        <a class="btn btn-outline-black rounded-0" href="{% url 'products' %}">{% trans "Cancel" %}</a>
+                        <button class="btn btn-black rounded-0" type="submit">{% trans "Add Product" %}</button>
                     </div>
                 </form>
             </div>            
@@ -66,7 +67,7 @@ Add Product | MariaFlowers Admin
 
             if (file) {
                 $('#filename').text(
-                    `Image will be set to: ${file.name}`
+                    `{% trans "Image will be set to:" %} ${file.name}`
                 );
             }
         });

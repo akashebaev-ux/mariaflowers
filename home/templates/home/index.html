@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load i18n %}
 
 {% load static %}
 
@@ -13,13 +14,13 @@
 {% endblock %}
 
 {% block page_title %}
-MariaFlowers | Fresh Flowers Delivered
+{% trans "MariaFlowers | Fresh Flowers Delivered" %}
 {% endblock %}
 
 {% block meta_description %}
 <meta
     name="description"
-    content="Discover fresh flowers, beautiful bouquets and gifts for birthdays, anniversaries, celebrations and meaningful moments at Maria Flowers."
+    content="{% trans 'Discover fresh flowers, beautiful bouquets and gifts for birthdays, anniversaries, celebrations and meaningful moments at Maria Flowers.' %}"
 >
 {% endblock %}
 
@@ -47,17 +48,17 @@ MariaFlowers | Fresh Flowers Delivered
                     <div class="maria-hero-content">
 
                         <p class="maria-hero-eyebrow">
-                            Fresh flowers for every moment
+                            {% trans "Fresh flowers for every moment" %}
                         </p>
 
                         <h1 class="maria-hero-title">
-                            Beautiful bouquets,<br>
-                            delivered with care
+                            {% trans "Beautiful bouquets," %}<br>
+                            {% trans "delivered with care" %}
                         </h1>
 
                         <p class="maria-hero-text">
-                            Discover elegant flower arrangements for birthdays,
-                            anniversaries, celebrations and meaningful moments.
+                            {% blocktrans trimmed %}Discover elegant flower arrangements for birthdays,
+                            anniversaries, celebrations and meaningful moments.{% endblocktrans %}
                         </p>
 
                         <div class="maria-hero-actions">
@@ -66,14 +67,14 @@ MariaFlowers | Fresh Flowers Delivered
                                 href="{% url 'products' %}"
                                 class="btn maria-primary-button"
                             >
-                                Shop Flowers
+                                {% trans "Shop Flowers" %}
                             </a>
 
                             <a
                                 href="{% url 'products' %}?category=deals"
                                 class="btn maria-secondary-button"
                             >
-                                Special Offers
+                                {% trans "Special Offers" %}
                             </a>
 
                         </div>
@@ -91,7 +92,7 @@ MariaFlowers | Fresh Flowers Delivered
 
                     <img
                         src="{% static 'images/mariaflowers-hero.webp' %}"
-                        alt="Woman holding a bouquet of roses"
+                        alt="{% trans 'Woman holding a bouquet of roses' %}"
                         class="hero-image"
                         fetchpriority="high"
                         loading="eager"

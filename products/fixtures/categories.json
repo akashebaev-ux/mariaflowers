@@ -4,7 +4,9 @@
   "pk": 1,
   "fields": {
     "name": "Roses",
-    "friendly_name": "Roses"
+    "friendly_name": "Roses",
+    "friendly_name_ru": "Розы",
+    "friendly_name_kk": "Раушандар"
   }
 },
 {
@@ -12,7 +14,9 @@
   "pk": 2,
   "fields": {
     "name": "Lilies",
-    "friendly_name": "Lilies"
+    "friendly_name": "Lilies",
+    "friendly_name_ru": "Лилии",
+    "friendly_name_kk": "Лалагүлдер"
   }
 },
 {
@@ -20,7 +24,9 @@
   "pk": 3,
   "fields": {
     "name": "Peonies",
-    "friendly_name": "Peonies"
+    "friendly_name": "Peonies",
+    "friendly_name_ru": "Пионы",
+    "friendly_name_kk": "Пиондар"
   }
 },
 {
@@ -28,7 +34,9 @@
   "pk": 4,
   "fields": {
     "name": "Mixed",
-    "friendly_name": "Mixed Flowers"
+    "friendly_name": "Mixed Flowers",
+    "friendly_name_ru": "Смешанные букеты",
+    "friendly_name_kk": "Аралас гүлшоқтар"
   }
 },
 {
@@ -36,7 +44,9 @@
   "pk": 5,
   "fields": {
     "name": "other-flowers",
-    "friendly_name": "Other flowers"
+    "friendly_name": "Other flowers",
+    "friendly_name_ru": "Другие цветы",
+    "friendly_name_kk": "Басқа гүлдер"
   }
 },
 {
@@ -44,7 +54,9 @@
   "pk": 6,
   "fields": {
     "name": "Gifts",
-    "friendly_name": "Gifts"
+    "friendly_name": "Gifts",
+    "friendly_name_ru": "Подарки",
+    "friendly_name_kk": "Сыйлықтар"
   }
 }
 ]

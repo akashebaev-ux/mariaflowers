@@ -1,0 +1,270 @@
+{% extends "base.html" %}
+
+{% block page_title %}
+Частые вопросы | MariaFlowers
+{% endblock %}
+
+{% block meta_description %}
+<meta
+    name="description"
+    content="Ответы на частые вопросы о заказах, оплате, доставке, открытках и поддержке клиентов Maria Flowers."
+>
+{% endblock %}
+
+{% block content %}
+<div class="container my-5 footer-page-container">
+    <div class="row justify-content-center">
+        <div class="col-12 col-lg-9">
+
+            <div class="text-center mb-5">
+                <p class="text-uppercase font-weight-bold text-purple mb-2">
+                    Нужна помощь?
+                </p>
+                <h1 class="display-4">
+                    Частые вопросы
+                </h1>
+                <p class="text-muted">
+                    Ответы на частые вопросы о заказе, оплате и доставке цветов в Maria Flowers.
+                </p>
+            </div>
+
+            <div id="faqAccordion">
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqOne">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseOne"
+                                aria-expanded="true"
+                                aria-controls="collapseOne"
+                            >
+                                Как оформить заказ?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseOne"
+                        class="collapse show"
+                        role="region"
+                        aria-labelledby="faqOne"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Выберите букет в нашем каталоге, укажите доступные параметры, добавьте его в корзину и перейдите к оформлению заказа.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqTwo">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseTwo"
+                                aria-expanded="false"
+                                aria-controls="collapseTwo"
+                            >
+                                Какие способы оплаты вы принимаете?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseTwo"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqTwo"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Онлайн-оплата картой безопасно обрабатывается через Stripe.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqThree">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseThree"
+                                aria-expanded="false"
+                                aria-controls="collapseThree"
+                            >
+                                Можно ли выбрать дату и время доставки?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseThree"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqThree"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Да. При оформлении заказа вы можете выбрать доступную дату и интервал времени доставки.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqFour">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseFour"
+                                aria-expanded="false"
+                                aria-controls="collapseFour"
+                            >
+                                Может ли доставка задержаться?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseFour"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqFour"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Время подготовки и доставки может меняться в зависимости от дорожной ситуации и количества заказов. Иногда возможна задержка примерно от 30 минут до 1 часа.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqFive">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseFive"
+                                aria-expanded="false"
+                                aria-controls="collapseFive"
+                            >
+                                Можно ли добавить открытку с посланием?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseFive"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqFive"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Да. К подходящим заказам можно добавить послание, и оно будет приложено к цветам.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqSix">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseSix"
+                                aria-expanded="false"
+                                aria-controls="collapseSix"
+                            >
+                                Что, если нужных цветов нет в наличии?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseSix"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqSix"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Цветы — сезонный товар. Если какого-то цветка нет в наличии, мы можем предложить подходящую замену, сохранив общий стиль и стоимость букета.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqSeven">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseSeven"
+                                aria-expanded="false"
+                                aria-controls="collapseSeven"
+                            >
+                                Можно ли отменить или изменить заказ?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseSeven"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqSeven"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Пожалуйста, свяжитесь с Maria Flowers как можно скорее. Возможность изменения или отмены зависит от того, был ли букет уже собран или передан курьеру.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqEight">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseEight"
+                                aria-expanded="false"
+                                aria-controls="collapseEight"
+                            >
+                                Как связаться с Maria Flowers?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseEight"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqEight"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Вы можете связаться с нами через страницу «Контакты», по электронной почте, телефону или в WhatsApp.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+{% endblock %}

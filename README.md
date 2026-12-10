@@ -502,8 +502,6 @@ The following features are planned as potential future improvements to MariaFlow
 
 - **Inventory Management**: Track the availability of flowers and products so unavailable bouquets can automatically be marked as out of stock.
 
-- **Multi-Language Support**: Introduce additional languages such as Kazakh and Russian to make MariaFlowers more accessible to customers in Kazakhstan.
-
 - **Mobile Application**: Develop dedicated iOS and Android applications if the platform grows sufficiently to justify a native mobile experience.
 
 --- 
@@ -545,9 +543,27 @@ The following features were added or significantly modified beyond the original 
 | Responsive Design Improvements | Added and refined responsive styling for mobile, tablet and desktop layouts. |
 | Accessibility Improvements | Improved heading structure, navigation markup, ARIA usage and HTML validity following accessibility testing. |
 | Performance Improvements | Optimised front-end assets, images, CSS and external resources following Lighthouse testing. |
+| Multi-Language Support | Added a language dropdown to the header so the whole site can be viewed in English, Russian or Kazakh, including product names and descriptions, account pages, messages, order confirmation emails and the legal pages. |
 
 These changes transformed the original Boutique Ado foundation into a specialised flower-ordering application designed around the requirements of Maria Flowers.
 
+
+### Translations
+
+The site is available in English, Russian and Kazakh. The visitor's choice is stored in a cookie, so page URLs are the same in every language.
+
+- Interface text is marked with `{% trans %}` / `{% blocktrans %}` in templates and `gettext` in Python. The Russian and Kazakh translations live in `locale/<language>/LC_MESSAGES/django.po`.
+- Product and category translations are entered in the product form (or Django admin) in the `name_ru`, `name_kk`, `description_ru`, `description_kk`, `friendly_name_ru` and `friendly_name_kk` fields. When a translation is empty, the English text is shown.
+- The long information pages (FAQ, About, Privacy Policy, Terms & Conditions, Delivery Policy and Refund Policy) have a full translated copy in `templates/ru/` and `templates/kk/`. Update these copies whenever the English page changes.
+- Kazakh country names are kept in `countries_locale/`, because django-countries does not include Kazakh.
+
+After changing any translatable text, update and compile the catalogues and commit both the `.po` and `.mo` files:
+
+```bash
+python manage.py makemessages -l ru -l kk -e html,txt,py --ignore=.venv --ignore=staticfiles
+# translate the new entries in locale/ru and locale/kk, then:
+python manage.py compilemessages --ignore=.venv
+```
 
 ### Custom Code
 

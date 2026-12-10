@@ -1,13 +1,14 @@
 {% extends "base.html" %}
+{% load i18n %}
 
 {% block page_title %}
-{% block head_title %}Account{% endblock %} | MariaFlowers
+{% block head_title %}{% trans "Account" %}{% endblock %} | MariaFlowers
 {% endblock %}
 
 {% block meta_description %}
 <meta
     name="description"
-    content="Manage your Maria Flowers account, sign in, register or update your account security settings."
+    content="{% trans "Manage your Maria Flowers account, sign in, register or update your account security settings." %}"
 >
 {% endblock %}
 

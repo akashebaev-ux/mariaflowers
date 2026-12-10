@@ -1,0 +1,270 @@
+{% extends "base.html" %}
+
+{% block page_title %}
+Жиі қойылатын сұрақтар | MariaFlowers
+{% endblock %}
+
+{% block meta_description %}
+<meta
+    name="description"
+    content="Maria Flowers тапсырыстары, төлем, жеткізу, ашықхаттар және тұтынушыларды қолдау туралы жиі қойылатын сұрақтарға жауаптар."
+>
+{% endblock %}
+
+{% block content %}
+<div class="container my-5 footer-page-container">
+    <div class="row justify-content-center">
+        <div class="col-12 col-lg-9">
+
+            <div class="text-center mb-5">
+                <p class="text-uppercase font-weight-bold text-purple mb-2">
+                    Көмек керек пе?
+                </p>
+                <h1 class="display-4">
+                    Жиі қойылатын сұрақтар
+                </h1>
+                <p class="text-muted">
+                    Maria Flowers-та тапсырыс беру, төлем және гүл жеткізу туралы жиі қойылатын сұрақтарға жауаптар.
+                </p>
+            </div>
+
+            <div id="faqAccordion">
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqOne">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseOne"
+                                aria-expanded="true"
+                                aria-controls="collapseOne"
+                            >
+                                Тапсырысты қалай беруге болады?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseOne"
+                        class="collapse show"
+                        role="region"
+                        aria-labelledby="faqOne"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Гүлдер каталогымыздан гүлшоқты таңдап, қолжетімді параметрлерді белгілеңіз, оны себетке қосып, тапсырысты рәсімдеуге өтіңіз.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqTwo">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseTwo"
+                                aria-expanded="false"
+                                aria-controls="collapseTwo"
+                            >
+                                Қандай төлем әдістерін қабылдайсыздар?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseTwo"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqTwo"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Онлайн карта төлемдері Stripe арқылы қауіпсіз өңделеді.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqThree">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseThree"
+                                aria-expanded="false"
+                                aria-controls="collapseThree"
+                            >
+                                Жеткізу күні мен уақытын таңдауға бола ма?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseThree"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqThree"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Иә. Тапсырысты рәсімдеу кезінде жеткізудің қолжетімді күні мен уақыт аралығын таңдай аласыз.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqFour">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseFour"
+                                aria-expanded="false"
+                                aria-controls="collapseFour"
+                            >
+                                Жеткізу кешігуі мүмкін бе?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseFour"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqFour"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Дайындау және жеткізу уақыты көлік қозғалысы мен тапсырыстар санына байланысты өзгеруі мүмкін. Кейде шамамен 30 минуттан 1 сағатқа дейін кешігу болуы мүмкін.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqFive">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseFive"
+                                aria-expanded="false"
+                                aria-controls="collapseFive"
+                            >
+                                Тілек жазылған ашықхат қосуға бола ма?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseFive"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqFive"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Иә. Қолайлы тапсырыстарға тілек қосуға болады, ол гүлдермен бірге беріледі.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqSix">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseSix"
+                                aria-expanded="false"
+                                aria-controls="collapseSix"
+                            >
+                                Қажетті гүлдер болмаса ше?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseSix"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqSix"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Гүлдер — маусымдық тауар. Белгілі бір гүл болмаса, гүлшоқтың жалпы стилі мен құнын сақтай отырып, лайықты балама ұсынылуы мүмкін.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqSeven">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseSeven"
+                                aria-expanded="false"
+                                aria-controls="collapseSeven"
+                            >
+                                Тапсырысты болдырмауға немесе өзгертуге бола ма?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseSeven"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqSeven"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Maria Flowers-пен мүмкіндігінше тезірек хабарласыңыз. Өзгерту немесе болдырмау мүмкіндігі гүлшоқтың дайындалған немесе курьерге берілген-берілмегеніне байланысты.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-header" id="faqEight">
+                        <h2 class="mb-0">
+                            <button
+                                class="btn btn-link btn-block text-left collapsed"
+                                type="button"
+                                data-toggle="collapse"
+                                data-target="#collapseEight"
+                                aria-expanded="false"
+                                aria-controls="collapseEight"
+                            >
+                                Maria Flowers-пен қалай байланысуға болады?
+                            </button>
+                        </h2>
+                    </div>
+
+                    <div
+                        id="collapseEight"
+                        class="collapse"
+                        role="region"
+                        aria-labelledby="faqEight"
+                        data-parent="#faqAccordion"
+                    >
+                        <div class="card-body">
+                            Бізбен «Байланыс» беті, электрондық пошта, телефон немесе WhatsApp арқылы хабарласа аласыз.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+{% endblock %}

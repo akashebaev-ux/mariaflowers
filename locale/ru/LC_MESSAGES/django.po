@@ -1,0 +1,2417 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: MariaFlowers\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 11:39+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+#: bag/templates/bag/bag-total.html:3
+msgid "Bag Total:"
+msgstr "Сумма в корзине:"
+
+#: bag/templates/bag/bag-total.html:7
+#: checkout/templates/checkout/checkout.html:168
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:14
+msgid "Delivery:"
+msgstr "Доставка:"
+
+#: bag/templates/bag/bag-total.html:11
+#: checkout/templates/checkout/checkout.html:172
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:15
+msgid "Grand Total:"
+msgstr "Итого:"
+
+#: bag/templates/bag/bag-total.html:16
+#, python-format
+msgid ""
+"You could get free delivery by spending just "
+"<strong>$%(free_delivery_delta)s</strong> more!"
+msgstr ""
+"Добавьте товаров ещё на <strong>$%(free_delivery_delta)s</strong>, и "
+"доставка будет бесплатной!"
+
+#: bag/templates/bag/bag.html:6
+msgid "Shopping Bag | MariaFlowers"
+msgstr "Корзина | MariaFlowers"
+
+#: bag/templates/bag/bag.html:12
+msgid ""
+"Review the flowers, gifts, quantities, delivery details and order total in "
+"your Maria Flowers shopping bag."
+msgstr ""
+"Проверьте цветы, подарки, количество, данные доставки и сумму заказа в вашей"
+" корзине Maria Flowers."
+
+#: bag/templates/bag/bag.html:36
+msgid "Shopping Bag"
+msgstr "Корзина"
+
+#: bag/templates/bag/bag.html:59 bag/templates/bag/bag.html:185
+msgid "Delivery details"
+msgstr "Данные доставки"
+
+#: bag/templates/bag/bag.html:63 bag/templates/bag/bag.html:189
+msgid "Date:"
+msgstr "Дата:"
+
+#: bag/templates/bag/bag.html:68 bag/templates/bag/bag.html:194
+msgid "Time:"
+msgstr "Время:"
+
+#: bag/templates/bag/bag.html:73 bag/templates/bag/bag.html:202
+#: products/templates/products/product_detail.html:239
+msgid ""
+"Order preparation and delivery may take 30-60 minutes, depending on traffic "
+"conditions and order volume."
+msgstr ""
+"Подготовка и доставка заказа могут занять 30–60 минут в зависимости от "
+"дорожной ситуации и количества заказов."
+
+#: bag/templates/bag/bag.html:83
+msgid "A summary of your bag contents is below"
+msgstr "Содержимое вашей корзины указано ниже"
+
+#: bag/templates/bag/bag.html:100
+msgid "Price Each:"
+msgstr "Цена за шт.:"
+
+#: bag/templates/bag/bag.html:105
+msgid "Subtotal:"
+msgstr "Промежуточный итог:"
+
+#: bag/templates/bag/bag.html:140
+msgid "Product Info"
+msgstr "Информация о товаре"
+
+#: bag/templates/bag/bag.html:142 products/forms.py:24
+msgid "Price"
+msgstr "Цена"
+
+#: bag/templates/bag/bag.html:143
+msgid "Qty"
+msgstr "Кол-во"
+
+#: bag/templates/bag/bag.html:144 checkout/templates/checkout/checkout.html:66
+msgid "Subtotal"
+msgstr "Промежуточный итог"
+
+#: bag/templates/bag/bag.html:228
+msgid "Your bag is empty."
+msgstr "Ваша корзина пуста."
+
+#: bag/templates/bag/bag.html:240 bag/templates/bag/checkout-buttons.html:6
+#: products/templates/products/product_detail.html:491
+msgid "Keep Shopping"
+msgstr "Продолжить покупки"
+
+#: bag/templates/bag/checkout-buttons.html:9
+msgid "Secure Checkout"
+msgstr "Безопасное оформление"
+
+#: bag/templates/bag/product-info.html:7
+#: checkout/templates/checkout/checkout.html:102
+#: products/templates/products/product_detail.html:129
+#: templates/includes/toasts/toast_success.html:32
+msgid "Size:"
+msgstr "Размер:"
+
+#: bag/templates/bag/product-info.html:12
+#: templates/includes/toasts/toast_success.html:32
+msgid "N/A"
+msgstr "Н/Д"
+
+#: bag/templates/bag/product-info.html:17
+msgid "SKU:"
+msgstr "Артикул:"
+
+#: bag/templates/bag/product-info.html:22
+#: checkout/templates/checkout/checkout.html:113
+msgid "Included flowers:"
+msgstr "Цветов в букете:"
+
+#: bag/templates/bag/product-info.html:27
+#: checkout/templates/checkout/checkout.html:118
+#: profiles/templates/profiles/profile.html:126
+msgid "Additional flowers:"
+msgstr "Дополнительные цветы:"
+
+#: bag/templates/bag/product-info.html:32
+msgid "Total flowers per bouquet:"
+msgstr "Всего цветов в букете:"
+
+#: bag/templates/bag/product-info.html:38
+#: checkout/templates/checkout/checkout.html:129
+msgid "Additional flower price:"
+msgstr "Цена дополнительного цветка:"
+
+#: bag/templates/bag/product-info.html:39
+#: checkout/templates/checkout/checkout.html:130
+#, python-format
+msgid "$%(price)s each"
+msgstr "$%(price)s за шт."
+
+#: bag/templates/bag/product-info.html:48
+#: checkout/templates/checkout/checkout.html:141
+#: checkout/templates/checkout/checkout_success.html:196
+msgid "Greeting card message"
+msgstr "Текст открытки"
+
+#: bag/templates/bag/quantity-form.html:14
+#: products/templates/products/product_detail.html:425
+msgid "Decrease quantity"
+msgstr "Уменьшить количество"
+
+#: bag/templates/bag/quantity-form.html:37
+#: products/templates/products/product_detail.html:451
+msgid "Increase quantity"
+msgstr "Увеличить количество"
+
+#: bag/templates/bag/quantity-form.html:66
+msgid "Update"
+msgstr "Обновить"
+
+#: bag/templates/bag/quantity-form.html:75 products/widgets.py:6
+#: templates/allauth/account/email.html:38
+#: templates/allauth/socialaccount/connections.html:35
+msgid "Remove"
+msgstr "Удалить"
+
+#: bag/views.py:87
+msgid "Please select a valid delivery date."
+msgstr "Пожалуйста, выберите корректную дату доставки."
+
+#: bag/views.py:94
+msgid "Past delivery dates cannot be selected."
+msgstr "Нельзя выбрать прошедшую дату доставки."
+
+#: bag/views.py:101
+msgid "Please select an available delivery time."
+msgstr "Пожалуйста, выберите доступное время доставки."
+
+#: bag/views.py:157 bag/views.py:420
+msgid "Invalid quantity selected."
+msgstr "Выбрано недопустимое количество."
+
+#: bag/views.py:168 bag/views.py:430
+#, python-format
+msgid "Quantity must be between 1 and %(max)s."
+msgstr "Количество должно быть от 1 до %(max)s."
+
+#: bag/views.py:195
+#, python-format
+msgid "The greeting card message cannot exceed %(max)s characters."
+msgstr "Текст открытки не может превышать %(max)s символов."
+
+#: bag/views.py:254 bag/views.py:339
+#, python-format
+msgid "You can have a maximum of %(max)s of this product in your bag."
+msgstr "В корзине может быть не более %(max)s шт. этого товара."
+
+#: bag/views.py:272 bag/views.py:507
+#, python-format
+msgid "Updated size %(size)s %(name)s quantity to %(quantity)s"
+msgstr "Количество %(name)s (размер %(size)s) изменено на %(quantity)s"
+
+#: bag/views.py:291
+#, python-format
+msgid "Added size %(size)s %(name)s to your bag"
+msgstr "%(name)s (размер %(size)s) добавлен в корзину"
+
+#: bag/views.py:298
+#, python-format
+msgid ""
+"Added size %(size)s %(name)s with %(extra)s additional flowers to your bag"
+msgstr ""
+"%(name)s (размер %(size)s) с %(extra)s дополнительными цветами добавлен в "
+"корзину"
+
+#: bag/views.py:356 bag/views.py:588
+#, python-format
+msgid "Updated %(name)s quantity to %(quantity)s"
+msgstr "Количество %(name)s изменено на %(quantity)s"
+
+#: bag/views.py:373
+#, python-format
+msgid "Added %(name)s to your bag"
+msgstr "%(name)s добавлен в корзину"
+
+#: bag/views.py:377
+#, python-format
+msgid "Added %(name)s with %(extra)s additional flowers to your bag"
+msgstr "%(name)s с %(extra)s дополнительными цветами добавлен в корзину"
+
+#: bag/views.py:453
+msgid "This item is not in your bag."
+msgstr "Этого товара нет в вашей корзине."
+
+#: bag/views.py:476 bag/views.py:558
+msgid "This customised item is not in your bag."
+msgstr "Этого товара с выбранными параметрами нет в вашей корзине."
+
+#: bag/views.py:541 bag/views.py:695
+#, python-format
+msgid "Removed size %(size)s %(name)s from your bag"
+msgstr "%(name)s (размер %(size)s) удалён из корзины"
+
+#: bag/views.py:609 bag/views.py:722
+#, python-format
+msgid "Removed %(name)s from your bag"
+msgstr "%(name)s удалён из корзины"
+
+#: bag/views.py:740
+#, python-format
+msgid "Error removing item: %(error)s"
+msgstr "Ошибка при удалении товара: %(error)s"
+
+#: checkout/forms.py:30 checkout/templates/checkout/checkout_success.html:261
+#: home/templates/home/contact.html:117
+msgid "Full Name"
+msgstr "Полное имя"
+
+#: checkout/forms.py:31 home/templates/home/contact.html:132
+msgid "Email Address"
+msgstr "Адрес электронной почты"
+
+#: checkout/forms.py:32 checkout/templates/checkout/checkout_success.html:383
+#: home/templates/home/contact.html:147 profiles/forms.py:19
+msgid "Phone Number"
+msgstr "Номер телефона"
+
+#: checkout/forms.py:33 checkout/templates/checkout/checkout_success.html:351
+#: profiles/forms.py:20
+msgid "Postal Code"
+msgstr "Почтовый индекс"
+
+#: checkout/forms.py:34 checkout/templates/checkout/checkout_success.html:333
+#: profiles/forms.py:21
+msgid "Town or City"
+msgstr "Город или населённый пункт"
+
+#: checkout/forms.py:35 profiles/forms.py:22
+msgid "Street Address 1"
+msgstr "Адрес, строка 1"
+
+#: checkout/forms.py:36 profiles/forms.py:23
+msgid "Street Address 2"
+msgstr "Адрес, строка 2"
+
+#: checkout/forms.py:37 profiles/forms.py:24
+msgid "County, State or Locality"
+msgstr "Область или район"
+
+#: checkout/forms.py:47
+msgid "Please enter numbers only."
+msgstr "Пожалуйста, вводите только цифры."
+
+#: checkout/forms.py:75 home/forms.py:69
+msgid "Phone number must contain numbers only."
+msgstr "Номер телефона должен содержать только цифры."
+
+#: checkout/forms.py:87
+msgid "1 - Poor"
+msgstr "1 — Плохо"
+
+#: checkout/forms.py:88
+msgid "2 - Fair"
+msgstr "2 — Удовлетворительно"
+
+#: checkout/forms.py:89
+msgid "3 - Good"
+msgstr "3 — Хорошо"
+
+#: checkout/forms.py:90
+msgid "4 - Very Good"
+msgstr "4 — Очень хорошо"
+
+#: checkout/forms.py:91
+msgid "5 - Excellent"
+msgstr "5 — Отлично"
+
+#: checkout/forms.py:98
+msgid "Your Rating"
+msgstr "Ваша оценка"
+
+#: checkout/forms.py:115
+msgid "Tell us about your flowers, delivery and overall experience..."
+msgstr "Расскажите о цветах, доставке и общих впечатлениях..."
+
+#: checkout/forms.py:123
+msgid "Your Review (Optional)"
+msgstr "Ваш отзыв (необязательно)"
+
+#: checkout/forms.py:148
+msgid "Bouquet Photo (Optional)"
+msgstr "Фото букета (необязательно)"
+
+#: checkout/models.py:39
+msgid "Pending"
+msgstr "Ожидает"
+
+#: checkout/models.py:43
+msgid "Preparing"
+msgstr "Готовится"
+
+#: checkout/models.py:47
+msgid "Out for delivery"
+msgstr "Передан курьеру"
+
+#: checkout/models.py:51
+msgid "Completed"
+msgstr "Выполнен"
+
+#: checkout/models.py:55
+msgid "Cancelled"
+msgstr "Отменён"
+
+#: checkout/models.py:89
+msgid "Country *"
+msgstr "Страна *"
+
+#: checkout/models.py:374
+msgid "Only products from completed orders can be reviewed."
+msgstr "Оставить отзыв можно только о товарах из выполненных заказов."
+
+#: checkout/templates/checkout/checkout.html:7
+msgid "Secure Checkout | MariaFlowers"
+msgstr "Оформление заказа | MariaFlowers"
+
+#: checkout/templates/checkout/checkout.html:13
+msgid ""
+"Complete your Maria Flowers order securely with delivery details, order "
+"summary and Stripe payment."
+msgstr ""
+"Безопасно оформите заказ в Maria Flowers: данные доставки, состав заказа и "
+"оплата через Stripe."
+
+#: checkout/templates/checkout/checkout.html:45
+msgid "Checkout"
+msgstr "Оформление заказа"
+
+#: checkout/templates/checkout/checkout.html:54
+#, python-format
+msgid "Order Summary (%(product_count)s)"
+msgstr "Ваш заказ (%(product_count)s)"
+
+#: checkout/templates/checkout/checkout.html:60
+msgid "Item"
+msgstr "Товар"
+
+#: checkout/templates/checkout/checkout.html:108
+#: templates/includes/toasts/toast_success.html:33
+msgid "Qty:"
+msgstr "Кол-во:"
+
+#: checkout/templates/checkout/checkout.html:123
+#: products/templates/products/product_detail.html:329
+msgid "Total flowers:"
+msgstr "Всего цветов:"
+
+#: checkout/templates/checkout/checkout.html:164
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:13
+msgid "Order Total:"
+msgstr "Сумма заказа:"
+
+#: checkout/templates/checkout/checkout.html:196
+msgid "Please fill out the form below to complete your order"
+msgstr "Пожалуйста, заполните форму ниже, чтобы оформить заказ"
+
+#: checkout/templates/checkout/checkout.html:210
+msgid "Details"
+msgstr "Контактные данные"
+
+#: checkout/templates/checkout/checkout.html:221
+#: checkout/templates/checkout/checkout_success.html:420
+msgid "Delivery"
+msgstr "Доставка"
+
+#: checkout/templates/checkout/checkout.html:241
+msgid "Save this delivery information to my profile"
+msgstr "Сохранить данные доставки в моём профиле"
+
+#: checkout/templates/checkout/checkout.html:261
+msgid "Create an account"
+msgstr "Создайте аккаунт"
+
+#: checkout/templates/checkout/checkout.html:263
+#: templates/allauth/account/login.html:27
+msgid "or"
+msgstr "или"
+
+#: checkout/templates/checkout/checkout.html:268
+msgid "login"
+msgstr "войдите"
+
+#: checkout/templates/checkout/checkout.html:270
+msgid "to save this information"
+msgstr "чтобы сохранить эти данные"
+
+#: checkout/templates/checkout/checkout.html:280
+msgid "Payment"
+msgstr "Оплата"
+
+#: checkout/templates/checkout/checkout.html:311
+msgid "Adjust Bag"
+msgstr "Изменить корзину"
+
+#: checkout/templates/checkout/checkout.html:320
+msgid "Complete Order"
+msgstr "Оформить заказ"
+
+#: checkout/templates/checkout/checkout.html:334
+msgid "Your card will be charged"
+msgstr "С вашей карты будет списано"
+
+#: checkout/templates/checkout/checkout_success.html:6
+msgid "Order Confirmed | MariaFlowers"
+msgstr "Заказ подтверждён | MariaFlowers"
+
+#: checkout/templates/checkout/checkout_success.html:12
+msgid ""
+"Your Maria Flowers order has been confirmed. Review your order, delivery and"
+" payment details."
+msgstr ""
+"Ваш заказ в Maria Flowers подтверждён. Проверьте данные заказа, доставки и "
+"оплаты."
+
+#: checkout/templates/checkout/checkout_success.html:45
+msgid "Thank You"
+msgstr "Спасибо"
+
+#: checkout/templates/checkout/checkout_success.html:51
+#, python-format
+msgid ""
+"Your order information is below. A confirmation email will be sent to "
+"<strong>%(email)s</strong>."
+msgstr ""
+"Информация о вашем заказе указана ниже. Письмо с подтверждением будет "
+"отправлено на <strong>%(email)s</strong>."
+
+#: checkout/templates/checkout/checkout_success.html:66
+msgid "Order Info:"
+msgstr "Информация о заказе:"
+
+#: checkout/templates/checkout/checkout_success.html:74
+#: checkout/templates/checkout/submit_review.html:87
+#: profiles/templates/profiles/profile.html:85
+msgid "Order Number"
+msgstr "Номер заказа"
+
+#: checkout/templates/checkout/checkout_success.html:88
+#: checkout/templates/checkout/submit_review.html:97
+msgid "Order Date"
+msgstr "Дата заказа"
+
+#: checkout/templates/checkout/checkout_success.html:103
+msgid "Order Details:"
+msgstr "Состав заказа:"
+
+#: checkout/templates/checkout/checkout_success.html:119
+msgid "- Size"
+msgstr "— размер"
+
+#: checkout/templates/checkout/checkout_success.html:145
+msgid "Extra Flowers"
+msgstr "Дополнительные цветы"
+
+#: checkout/templates/checkout/checkout_success.html:166
+msgid "Line Total"
+msgstr "Сумма по позиции"
+
+#: checkout/templates/checkout/checkout_success.html:216
+msgid "Delivery Schedule:"
+msgstr "График доставки:"
+
+#: checkout/templates/checkout/checkout_success.html:224
+msgid "Delivery Date"
+msgstr "Дата доставки"
+
+#: checkout/templates/checkout/checkout_success.html:238
+msgid "Delivery Time"
+msgstr "Время доставки"
+
+#: checkout/templates/checkout/checkout_success.html:253
+msgid "Delivering To:"
+msgstr "Получатель:"
+
+#: checkout/templates/checkout/checkout_success.html:275
+msgid "Address 1"
+msgstr "Адрес 1"
+
+#: checkout/templates/checkout/checkout_success.html:293
+msgid "Address 2"
+msgstr "Адрес 2"
+
+#: checkout/templates/checkout/checkout_success.html:315
+msgid "County"
+msgstr "Область"
+
+#: checkout/templates/checkout/checkout_success.html:369 profiles/models.py:22
+msgid "Country"
+msgstr "Страна"
+
+#: checkout/templates/checkout/checkout_success.html:398
+msgid "Billing Info:"
+msgstr "Оплата:"
+
+#: checkout/templates/checkout/checkout_success.html:406
+#: profiles/templates/profiles/profile.html:88
+msgid "Order Total"
+msgstr "Сумма заказа"
+
+#: checkout/templates/checkout/checkout_success.html:434
+msgid "Grand Total"
+msgstr "Итого"
+
+#: checkout/templates/checkout/checkout_success.html:460
+msgid "Back to Profile"
+msgstr "Назад в профиль"
+
+#: checkout/templates/checkout/checkout_success.html:473
+msgid "Now check out the latest deals!"
+msgstr "Посмотрите наши последние предложения!"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:1
+#, python-format
+msgid "Hello %(name)s,"
+msgstr "Здравствуйте, %(name)s!"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:3
+msgid "Thank you for choosing Maria Flowers!"
+msgstr "Спасибо, что выбрали Maria Flowers!"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:5
+msgid ""
+"This email confirms that we have received your order. Your order details are"
+" below:"
+msgstr ""
+"Это письмо подтверждает, что мы получили ваш заказ. Детали заказа указаны "
+"ниже:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:7
+msgid "Order Number:"
+msgstr "Номер заказа:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:8
+msgid "Order Date:"
+msgstr "Дата заказа:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:10
+msgid "Delivery Date:"
+msgstr "Дата доставки:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:11
+msgid "Delivery Time:"
+msgstr "Время доставки:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:17
+msgid "Delivery Address:"
+msgstr "Адрес доставки:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:21
+msgid "Phone Number:"
+msgstr "Номер телефона:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:24
+msgid ""
+"Our team is now preparing your fresh flowers with care. We will contact you "
+"if we need any additional information regarding your delivery."
+msgstr ""
+"Наша команда уже бережно готовит ваши свежие цветы. Мы свяжемся с вами, если"
+" нам понадобится дополнительная информация о доставке."
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:26
+#, python-format
+msgid ""
+"If you have any questions about your order, please contact us at "
+"%(contact_email)s."
+msgstr ""
+"Если у вас есть вопросы о заказе, напишите нам по адресу %(contact_email)s."
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:28
+msgid "Thank you for trusting Maria Flowers."
+msgstr "Спасибо, что доверяете Maria Flowers."
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:30
+msgid "Fresh flowers for every moment."
+msgstr "Свежие цветы для каждого момента."
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:32
+msgid "Kind regards,"
+msgstr "С наилучшими пожеланиями,"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:35
+#: home/templates/home/index.html:51 templates/base.html:272
+msgid "Fresh flowers for every moment"
+msgstr "Свежие цветы для каждого момента"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_subject.txt:1
+#, python-format
+msgid "Maria Flowers – Order Confirmation #%(number)s"
+msgstr "Maria Flowers — подтверждение заказа №%(number)s"
+
+#: checkout/templates/checkout/submit_review.html:6
+#, python-format
+msgid "Review %(name)s | MariaFlowers"
+msgstr "Отзыв о товаре %(name)s | MariaFlowers"
+
+#: checkout/templates/checkout/submit_review.html:12
+#, python-format
+msgid ""
+"Share your experience with %(name)s by submitting a verified rating, comment"
+" and optional review image."
+msgstr ""
+"Поделитесь впечатлениями о товаре %(name)s: поставьте подтверждённую оценку,"
+" оставьте комментарий и, по желанию, фото."
+
+#: checkout/templates/checkout/submit_review.html:42
+msgid "Back to order"
+msgstr "Назад к заказу"
+
+#: checkout/templates/checkout/submit_review.html:46
+#: products/templates/products/product_detail.html:557
+msgid "Review Product"
+msgstr "Оставить отзыв"
+
+#: checkout/templates/checkout/submit_review.html:50
+msgid ""
+"Share your experience with this product and help other Maria Flowers "
+"customers."
+msgstr ""
+"Поделитесь впечатлениями об этом товаре и помогите другим покупателям Maria "
+"Flowers."
+
+#: checkout/templates/checkout/submit_review.html:77
+msgid "Product"
+msgstr "Товар"
+
+#: checkout/templates/checkout/submit_review.html:107
+#: profiles/templates/profiles/profile.html:89
+msgid "Status"
+msgstr "Статус"
+
+#: checkout/templates/checkout/submit_review.html:128
+msgid "How would you rate this product?"
+msgstr "Как бы вы оценили этот товар?"
+
+#: checkout/templates/checkout/submit_review.html:178
+msgid "Maximum 1000 characters"
+msgstr "Не более 1000 символов"
+
+#: checkout/templates/checkout/submit_review.html:207
+msgid "Upload a JPG, PNG or WebP image."
+msgstr "Загрузите изображение в формате JPG, PNG или WebP."
+
+#: checkout/templates/checkout/submit_review.html:232
+msgid "Submit Review"
+msgstr "Отправить отзыв"
+
+#: checkout/templates/checkout/submit_review.html:242
+#: products/templates/products/add_product.html:53
+#: products/templates/products/edit_product.html:53
+#: templates/allauth/account/logout.html:18
+msgid "Cancel"
+msgstr "Отмена"
+
+#: checkout/views.py:75
+msgid ""
+"Sorry, your payment cannot be processed right now. Please try again later."
+msgstr ""
+"К сожалению, сейчас не удаётся обработать оплату. Пожалуйста, попробуйте "
+"позже."
+
+#: checkout/views.py:244 checkout/views.py:383
+msgid "There's nothing in your bag at the moment."
+msgstr "Ваша корзина пока пуста."
+
+#: checkout/views.py:300
+msgid "Please select a delivery date and time."
+msgstr "Пожалуйста, выберите дату и время доставки."
+
+#: checkout/views.py:332
+msgid ""
+"One of the products in your bag wasn't found in our database. Please call us"
+" for assistance!"
+msgstr ""
+"Один из товаров в вашей корзине не найден в нашей базе. Пожалуйста, "
+"позвоните нам, и мы поможем!"
+
+#: checkout/views.py:349
+msgid ""
+"There was a problem reading one of the items in your bag. Please remove it "
+"and add it again."
+msgstr ""
+"Не удалось прочитать один из товаров в корзине. Пожалуйста, удалите его и "
+"добавьте снова."
+
+#: checkout/views.py:372
+msgid ""
+"There was an error with your form. Please double-check your information."
+msgstr "В форме есть ошибки. Пожалуйста, проверьте введённые данные."
+
+#: checkout/views.py:532
+#, python-format
+msgid ""
+"Order successfully processed! Your order number is %(number)s. A "
+"confirmation email will be sent to %(email)s."
+msgstr ""
+"Заказ успешно оформлен! Номер вашего заказа: %(number)s. Письмо с "
+"подтверждением будет отправлено на %(email)s."
+
+#: checkout/views.py:573
+msgid "You can review this order after it has been completed."
+msgstr "Оставить отзыв о заказе можно после его выполнения."
+
+#: checkout/views.py:585
+msgid "You have already reviewed this order."
+msgstr "Вы уже оставили отзыв об этом заказе."
+
+#: checkout/views.py:618
+msgid "A review has already been submitted for this order."
+msgstr "Отзыв об этом заказе уже был отправлен."
+
+#: checkout/views.py:631
+msgid "Thank you! Your review has been submitted."
+msgstr "Спасибо! Ваш отзыв отправлен."
+
+#: checkout/views.py:685
+msgid "Helpful reaction removed."
+msgstr "Отметка «Полезно» снята."
+
+#: checkout/views.py:694
+msgid "You marked this review as helpful."
+msgstr "Вы отметили этот отзыв как полезный."
+
+#: home/forms.py:27
+msgid "Your full name"
+msgstr "Ваше полное имя"
+
+#: home/forms.py:33 templates/base.html:359
+msgid "Your email address"
+msgstr "Ваш адрес электронной почты"
+
+#: home/forms.py:39
+msgid "Your phone number"
+msgstr "Ваш номер телефона"
+
+#: home/forms.py:52
+msgid "Order number, if applicable"
+msgstr "Номер заказа, если есть"
+
+#: home/forms.py:59
+msgid "How can we help you?"
+msgstr "Чем мы можем помочь?"
+
+#: home/forms.py:85
+msgid "Enter your email"
+msgstr "Введите ваш e-mail"
+
+#: home/forms.py:86 templates/base.html:360
+msgid "Email address"
+msgstr "Адрес электронной почты"
+
+#: home/models.py:9
+msgid "Order enquiry"
+msgstr "Вопрос о заказе"
+
+#: home/models.py:10
+msgid "Delivery enquiry"
+msgstr "Вопрос о доставке"
+
+#: home/models.py:11
+msgid "Bouquet enquiry"
+msgstr "Вопрос о букете"
+
+#: home/models.py:12
+msgid "Payment enquiry"
+msgstr "Вопрос об оплате"
+
+#: home/models.py:13
+msgid "Problem with an order"
+msgstr "Проблема с заказом"
+
+#: home/models.py:14
+msgid "Other"
+msgstr "Другое"
+
+#: home/templates/home/contact.html:6
+msgid "Contact MariaFlowers"
+msgstr "Связаться с MariaFlowers"
+
+#: home/templates/home/contact.html:12
+msgid ""
+"Contact Maria Flowers with questions about flower orders, delivery, payments"
+" or customer support."
+msgstr ""
+"Свяжитесь с Maria Flowers по вопросам заказов, доставки, оплаты или "
+"поддержки клиентов."
+
+#: home/templates/home/contact.html:24
+msgid "WE'RE HERE TO HELP"
+msgstr "МЫ ВСЕГДА ГОТОВЫ ПОМОЧЬ"
+
+#: home/templates/home/contact.html:28 templates/base.html:323
+msgid "Contact Us"
+msgstr "Контакты"
+
+#: home/templates/home/contact.html:32
+msgid ""
+"Have a question about flowers, an order or delivery? Send us a message and "
+"our team will be happy to help."
+msgstr ""
+"Есть вопрос о цветах, заказе или доставке? Напишите нам, и наша команда с "
+"радостью поможет."
+
+#: home/templates/home/contact.html:47
+msgid "Location"
+msgstr "Адрес"
+
+#: home/templates/home/contact.html:50 templates/base.html:274
+msgid "Almaty, Kazakhstan"
+msgstr "Алматы, Казахстан"
+
+#: home/templates/home/contact.html:62
+msgid "Phone"
+msgstr "Телефон"
+
+#: home/templates/home/contact.html:79
+msgid "Email"
+msgstr "E-mail"
+
+#: home/templates/home/contact.html:97
+msgid "Send a Message"
+msgstr "Отправить сообщение"
+
+#: home/templates/home/contact.html:100
+msgid ""
+"Complete the form below and we will get back to you as soon as possible."
+msgstr "Заполните форму ниже, и мы ответим вам как можно скорее."
+
+#: home/templates/home/contact.html:162
+msgid "Subject"
+msgstr "Тема"
+
+#: home/templates/home/contact.html:177
+msgid "Order Reference"
+msgstr "Номер заказа"
+
+#: home/templates/home/contact.html:183
+msgid "Optional"
+msgstr "Необязательно"
+
+#: home/templates/home/contact.html:201
+msgid "Message"
+msgstr "Сообщение"
+
+#: home/templates/home/contact.html:225
+msgid "Send Message"
+msgstr "Отправить сообщение"
+
+#: home/templates/home/index.html:17 templates/base.html:64
+msgid "MariaFlowers | Fresh Flowers Delivered"
+msgstr "MariaFlowers | Доставка свежих цветов"
+
+#: home/templates/home/index.html:23
+msgid ""
+"Discover fresh flowers, beautiful bouquets and gifts for birthdays, "
+"anniversaries, celebrations and meaningful moments at Maria Flowers."
+msgstr ""
+"Свежие цветы, красивые букеты и подарки на дни рождения, годовщины, "
+"праздники и важные моменты — в Maria Flowers."
+
+#: home/templates/home/index.html:55
+msgid "Beautiful bouquets,"
+msgstr "Красивые букеты,"
+
+#: home/templates/home/index.html:56
+msgid "delivered with care"
+msgstr "доставленные с заботой"
+
+#: home/templates/home/index.html:60
+msgid ""
+"Discover elegant flower arrangements for birthdays, anniversaries, "
+"celebrations and meaningful moments."
+msgstr ""
+"Откройте для себя элегантные цветочные композиции для дней рождения, "
+"годовщин, праздников и важных моментов."
+
+#: home/templates/home/index.html:70
+msgid "Shop Flowers"
+msgstr "Выбрать цветы"
+
+#: home/templates/home/index.html:77 templates/includes/main-nav.html:150
+msgid "Special Offers"
+msgstr "Специальные предложения"
+
+#: home/templates/home/index.html:95
+msgid "Woman holding a bouquet of roses"
+msgstr "Женщина с букетом роз"
+
+#: home/views.py:33
+msgid "Thank you. Your message has been received."
+msgstr "Спасибо. Ваше сообщение получено."
+
+#: home/views.py:123
+msgid "This email is already subscribed to our newsletter."
+msgstr "Этот e-mail уже подписан на нашу рассылку."
+
+#: home/views.py:132
+msgid ""
+"Thank you! You have successfully subscribed to the Maria Flowers newsletter."
+msgstr "Спасибо! Вы успешно подписались на рассылку Maria Flowers."
+
+#: home/views.py:140
+msgid "Please enter a valid email address."
+msgstr "Пожалуйста, введите корректный адрес электронной почты."
+
+#: mariaflowers/settings.py:181
+msgid "English"
+msgstr "Английский"
+
+#: mariaflowers/settings.py:182
+msgid "Russian"
+msgstr "Русский"
+
+#: mariaflowers/settings.py:183
+msgid "Kazakh"
+msgstr "Казахский"
+
+#: mariaflowers/third_party_translations.py:20
+msgctxt "field label"
+msgid "Login"
+msgstr "Логин"
+
+#: mariaflowers/third_party_translations.py:21
+msgid "Username can not be used. Please use other username."
+msgstr ""
+"Это имя пользователя нельзя использовать. Пожалуйста, выберите другое."
+
+#: mariaflowers/third_party_translations.py:22
+msgid "Too many failed login attempts. Try again later."
+msgstr "Слишком много неудачных попыток входа. Попробуйте позже."
+
+#: mariaflowers/third_party_translations.py:23
+msgid "A user is already registered with this e-mail address."
+msgstr "Пользователь с таким адресом электронной почты уже зарегистрирован."
+
+#: mariaflowers/third_party_translations.py:24
+#, python-brace-format
+msgid "Password must be a minimum of {0} characters."
+msgstr "Пароль должен содержать не менее {0} символов."
+
+#: mariaflowers/third_party_translations.py:25
+msgid "You must type the same password each time."
+msgstr "Пароли должны совпадать."
+
+#: mariaflowers/third_party_translations.py:26
+msgid "Password"
+msgstr "Пароль"
+
+#: mariaflowers/third_party_translations.py:27
+msgid "Remember Me"
+msgstr "Запомнить меня"
+
+#: mariaflowers/third_party_translations.py:28
+msgid "This account is currently inactive."
+msgstr "Этот аккаунт сейчас неактивен."
+
+#: mariaflowers/third_party_translations.py:30
+msgid "The e-mail address and/or password you specified are not correct."
+msgstr "Неверный адрес электронной почты и/или пароль."
+
+#: mariaflowers/third_party_translations.py:33
+msgid "The username and/or password you specified are not correct."
+msgstr "Неверное имя пользователя и/или пароль."
+
+#: mariaflowers/third_party_translations.py:35
+msgid "E-mail address"
+msgstr "Адрес электронной почты"
+
+#: mariaflowers/third_party_translations.py:36
+msgid "E-mail"
+msgstr "E-mail"
+
+#: mariaflowers/third_party_translations.py:37
+msgid "Username"
+msgstr "Имя пользователя"
+
+#: mariaflowers/third_party_translations.py:38
+msgid "Username or e-mail"
+msgstr "Имя пользователя или e-mail"
+
+#: mariaflowers/third_party_translations.py:39
+msgid "E-mail (again)"
+msgstr "E-mail (ещё раз)"
+
+#: mariaflowers/third_party_translations.py:40
+msgid "E-mail address confirmation"
+msgstr "Подтверждение адреса электронной почты"
+
+#: mariaflowers/third_party_translations.py:41
+msgid "E-mail (optional)"
+msgstr "E-mail (необязательно)"
+
+#: mariaflowers/third_party_translations.py:42
+msgid "You must type the same email each time."
+msgstr "Адреса электронной почты должны совпадать."
+
+#: mariaflowers/third_party_translations.py:43
+msgid "Password (again)"
+msgstr "Пароль (ещё раз)"
+
+#: mariaflowers/third_party_translations.py:45
+msgid "This e-mail address is already associated with this account."
+msgstr "Этот адрес электронной почты уже привязан к вашему аккаунту."
+
+#: mariaflowers/third_party_translations.py:48
+msgid "This e-mail address is already associated with another account."
+msgstr "Этот адрес электронной почты уже привязан к другому аккаунту."
+
+#: mariaflowers/third_party_translations.py:50
+msgid "Current Password"
+msgstr "Текущий пароль"
+
+#: mariaflowers/third_party_translations.py:51
+msgid "New Password"
+msgstr "Новый пароль"
+
+#: mariaflowers/third_party_translations.py:52
+msgid "New Password (again)"
+msgstr "Новый пароль (ещё раз)"
+
+#: mariaflowers/third_party_translations.py:53
+msgid "Please type your current password."
+msgstr "Пожалуйста, введите текущий пароль."
+
+#: mariaflowers/third_party_translations.py:54
+msgid "The e-mail address is not assigned to any user account"
+msgstr "Этот адрес электронной почты не привязан ни к одному аккаунту"
+
+#: mariaflowers/third_party_translations.py:55
+msgid "The password reset token was invalid."
+msgstr "Ссылка для сброса пароля недействительна."
+
+#: mariaflowers/third_party_translations.py:60
+msgid "This field is required."
+msgstr "Обязательное поле."
+
+#: mariaflowers/third_party_translations.py:61
+msgid "Enter a valid email address."
+msgstr "Введите корректный адрес электронной почты."
+
+#: mariaflowers/third_party_translations.py:62
+msgid "This password is too common."
+msgstr "Этот пароль слишком распространён."
+
+#: mariaflowers/third_party_translations.py:63
+msgid "This password is entirely numeric."
+msgstr "Пароль не может состоять только из цифр."
+
+#: mariaflowers/third_party_translations.py:64
+#, python-format
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "Пароль слишком похож на поле «%(verbose_name)s»."
+
+#: mariaflowers/third_party_translations.py:66
+#, python-format
+msgid ""
+"This password is too short. It must contain at least %(min_length)d "
+"character."
+msgid_plural ""
+"This password is too short. It must contain at least %(min_length)d "
+"characters."
+msgstr[0] ""
+"Пароль слишком короткий. Он должен содержать не менее %(min_length)d "
+"символа."
+msgstr[1] ""
+"Пароль слишком короткий. Он должен содержать не менее %(min_length)d "
+"символов."
+msgstr[2] ""
+"Пароль слишком короткий. Он должен содержать не менее %(min_length)d "
+"символов."
+msgstr[3] ""
+"Пароль слишком короткий. Он должен содержать не менее %(min_length)d "
+"символов."
+
+#: mariaflowers/third_party_translations.py:72
+msgid "username"
+msgstr "имя пользователя"
+
+#: mariaflowers/third_party_translations.py:73
+msgid "email address"
+msgstr "адрес электронной почты"
+
+#: mariaflowers/third_party_translations.py:74
+msgid "first name"
+msgstr "имя"
+
+#: mariaflowers/third_party_translations.py:75
+msgid "last name"
+msgstr "фамилия"
+
+#: products/forms.py:14
+msgid "Category"
+msgstr "Категория"
+
+#: products/forms.py:15
+msgid "SKU"
+msgstr "Артикул"
+
+#: products/forms.py:16
+msgid "Name"
+msgstr "Название"
+
+#: products/forms.py:17
+msgid "Name (Russian)"
+msgstr "Название (на русском)"
+
+#: products/forms.py:18
+msgid "Name (Kazakh)"
+msgstr "Название (на казахском)"
+
+#: products/forms.py:19
+msgid "Description"
+msgstr "Описание"
+
+#: products/forms.py:20
+msgid "Description (Russian)"
+msgstr "Описание (на русском)"
+
+#: products/forms.py:21
+msgid "Description (Kazakh)"
+msgstr "Описание (на казахском)"
+
+#: products/forms.py:22
+msgid "Has sizes"
+msgstr "Есть размеры"
+
+#: products/forms.py:23
+msgid "Allows greeting message"
+msgstr "Можно добавить послание"
+
+#: products/forms.py:25
+msgid "Rating"
+msgstr "Рейтинг"
+
+#: products/forms.py:26
+msgid "Image URL"
+msgstr "URL изображения"
+
+#: products/forms.py:27
+msgid "Included flower count"
+msgstr "Количество цветов в букете"
+
+#: products/forms.py:28
+msgid "Extra flower price"
+msgstr "Цена дополнительного цветка"
+
+#: products/forms.py:29
+msgid "Max extra flowers"
+msgstr "Максимум дополнительных цветов"
+
+#: products/forms.py:33
+msgid "Allow customers to add a personalised message to this product"
+msgstr "Разрешить покупателям добавлять личное послание к этому товару"
+
+#: products/forms.py:37
+msgid "Number of flowers included in the bouquet"
+msgstr "Количество цветов в букете"
+
+#: products/forms.py:39
+msgid "Price for each additional flower"
+msgstr "Цена за каждый дополнительный цветок"
+
+#: products/forms.py:40
+msgid "Maximum number of additional flowers"
+msgstr "Максимальное количество дополнительных цветов"
+
+#: products/forms.py:44
+msgid "Image"
+msgstr "Изображение"
+
+#: products/templates/products/add_product.html:6
+msgid "Add Product | MariaFlowers Admin"
+msgstr "Добавить товар | MariaFlowers Admin"
+
+#: products/templates/products/add_product.html:12
+msgid ""
+"Maria Flowers administration page for adding a new product to the catalogue."
+msgstr ""
+"Страница администрирования Maria Flowers для добавления нового товара в "
+"каталог."
+
+#: products/templates/products/add_product.html:35
+#: products/templates/products/edit_product.html:35 templates/base.html:150
+#: templates/includes/mobile-top-header.html:86
+msgid "Product Management"
+msgstr "Управление товарами"
+
+#: products/templates/products/add_product.html:36
+msgid "Add a Product"
+msgstr "Добавление товара"
+
+#: products/templates/products/add_product.html:54
+msgid "Add Product"
+msgstr "Добавить товар"
+
+#: products/templates/products/add_product.html:70
+#: products/templates/products/edit_product.html:70
+msgid "Image will be set to:"
+msgstr "Будет установлено изображение:"
+
+#: products/templates/products/custom_widget_templates/custom_clearable_file_input.html:16
+msgid "Select Image"
+msgstr "Выбрать изображение"
+
+#: products/templates/products/delete_product.html:12
+msgid "Delete Product"
+msgstr "Удалить товар"
+
+#: products/templates/products/delete_product.html:17
+#, python-format
+msgid "Are you sure you want to delete <strong>%(name)s</strong>?"
+msgstr "Вы уверены, что хотите удалить <strong>%(name)s</strong>?"
+
+#: products/templates/products/delete_product.html:22
+#: templates/allauth/account/email.html:45
+msgid "Warning:"
+msgstr "Внимание:"
+
+#: products/templates/products/delete_product.html:23
+msgid ""
+"If you select <strong>Yes, Delete Permanently</strong>, this product will be"
+" permanently deleted and cannot be recovered."
+msgstr ""
+"Если вы выберете <strong>Да, удалить навсегда</strong>, товар будет удалён "
+"без возможности восстановления."
+
+#: products/templates/products/delete_product.html:39
+msgid "No, Cancel"
+msgstr "Нет, отмена"
+
+#: products/templates/products/delete_product.html:46
+msgid "Yes, Delete Permanently"
+msgstr "Да, удалить навсегда"
+
+#: products/templates/products/edit_product.html:6
+#, python-format
+msgid "Edit %(name)s | MariaFlowers Admin"
+msgstr "Редактирование %(name)s | MariaFlowers Admin"
+
+#: products/templates/products/edit_product.html:12
+msgid ""
+"Maria Flowers administration page for editing an existing product in the "
+"catalogue."
+msgstr ""
+"Страница администрирования Maria Flowers для редактирования товара в "
+"каталоге."
+
+#: products/templates/products/edit_product.html:36
+msgid "Edit a Product"
+msgstr "Редактирование товара"
+
+#: products/templates/products/edit_product.html:54
+msgid "Update Product"
+msgstr "Сохранить товар"
+
+#: products/templates/products/product_detail.html:70
+msgid "Base price:"
+msgstr "Базовая цена:"
+
+#: products/templates/products/product_detail.html:92
+#: products/templates/products/products.html:247
+msgid "No Rating"
+msgstr "Нет оценок"
+
+#: products/templates/products/product_detail.html:99
+#: products/templates/products/products.html:256
+msgid "Edit"
+msgstr "Изменить"
+
+#: products/templates/products/product_detail.html:106
+#: products/templates/products/products.html:263
+msgid "Delete"
+msgstr "Удалить"
+
+#: products/templates/products/product_detail.html:158
+msgid "Delivery date"
+msgstr "Дата доставки"
+
+#: products/templates/products/product_detail.html:177
+msgid "Delivery time"
+msgstr "Время доставки"
+
+#: products/templates/products/product_detail.html:191
+msgid "Select a time"
+msgstr "Выберите время"
+
+#: products/templates/products/product_detail.html:224
+msgid "Earliest available date:"
+msgstr "Ближайшая доступная дата:"
+
+#: products/templates/products/product_detail.html:238
+msgid "Please note:"
+msgstr "Обратите внимание:"
+
+#: products/templates/products/product_detail.html:253
+msgid "Flowers included:"
+msgstr "Цветов в букете:"
+
+#: products/templates/products/product_detail.html:259
+msgid "Price for one additional flower:"
+msgstr "Цена одного дополнительного цветка:"
+
+#: products/templates/products/product_detail.html:266
+msgid "Additional flowers price:"
+msgstr "Стоимость дополнительных цветов:"
+
+#: products/templates/products/product_detail.html:276
+msgid "Optional additional flowers:"
+msgstr "Дополнительные цветы (по желанию):"
+
+#: products/templates/products/product_detail.html:288
+msgid "Remove one additional flower"
+msgstr "Убрать один дополнительный цветок"
+
+#: products/templates/products/product_detail.html:315
+msgid "Add one additional flower"
+msgstr "Добавить один дополнительный цветок"
+
+#: products/templates/products/product_detail.html:359
+msgid "Add your message"
+msgstr "Добавьте ваше послание"
+
+#: products/templates/products/product_detail.html:365
+msgid "(optional)"
+msgstr "(необязательно)"
+
+#: products/templates/products/product_detail.html:371
+#: products/templates/products/product_detail.html:374
+msgid "characters"
+msgstr "символов"
+
+#: products/templates/products/product_detail.html:384
+msgid "Write your message here..."
+msgstr "Напишите ваше послание здесь..."
+
+#: products/templates/products/product_detail.html:395
+msgid ""
+"Your message will be printed inside the card and included with your order."
+msgstr "Ваше послание будет напечатано на открытке и приложено к заказу."
+
+#: products/templates/products/product_detail.html:413
+msgid "Quantity:"
+msgstr "Количество:"
+
+#: products/templates/products/product_detail.html:466
+msgid "Product total:"
+msgstr "Стоимость товара:"
+
+#: products/templates/products/product_detail.html:468
+msgid "Customised bouquet price:"
+msgstr "Стоимость букета с дополнениями:"
+
+#: products/templates/products/product_detail.html:499
+msgid "Add to Bag"
+msgstr "Добавить в корзину"
+
+#: products/templates/products/product_detail.html:547
+msgid "Customer Reviews"
+msgstr "Отзывы покупателей"
+
+#: products/templates/products/product_detail.html:596
+#, python-format
+msgid "Customer review for %(name)s"
+msgstr "Отзыв покупателя о товаре %(name)s"
+
+#: products/templates/products/product_detail.html:617
+msgid "Helpful"
+msgstr "Полезно"
+
+#: products/templates/products/product_detail.html:624
+#, python-format
+msgid "%(counter)s person found this helpful"
+msgid_plural "%(counter)s people found this helpful"
+msgstr[0] "%(counter)s человек считает этот отзыв полезным"
+msgstr[1] "%(counter)s человека считают этот отзыв полезным"
+msgstr[2] "%(counter)s человек считают этот отзыв полезным"
+msgstr[3] "%(counter)s человек считают этот отзыв полезным"
+
+#: products/templates/products/product_detail.html:641
+msgid "No reviews yet"
+msgstr "Отзывов пока нет"
+
+#: products/templates/products/product_detail.html:645
+msgid "Be the first customer to review this product."
+msgstr "Станьте первым, кто оставит отзыв об этом товаре."
+
+#: products/templates/products/product_detail.html:650
+msgid ""
+"Reviews are available only for customers who have purchased this product and"
+" whose delivery has been completed."
+msgstr ""
+"Отзывы могут оставлять только покупатели, которые приобрели этот товар и "
+"получили доставку."
+
+#: products/templates/products/product_detail.html:656
+msgid ""
+"Sign in to your account. Only registered customers who have purchased this "
+"product and received a completed delivery can leave a review."
+msgstr ""
+"Войдите в аккаунт. Оставить отзыв могут только зарегистрированные "
+"покупатели, которые приобрели этот товар и получили доставку."
+
+#: products/templates/products/product_detail.html:666
+#: templates/allauth/account/login.html:6
+#: templates/allauth/account/login.html:11
+#: templates/allauth/account/login.html:45
+msgid "Sign In"
+msgstr "Войти"
+
+#: products/templates/products/products.html:8
+msgid ""
+"Browse fresh roses, lilies, peonies, mixed bouquets and gifts from Maria "
+"Flowers."
+msgstr ""
+"Свежие розы, лилии, пионы, смешанные букеты и подарки от Maria Flowers."
+
+#: products/templates/products/products.html:13
+msgid "Flowers & Bouquets | MariaFlowers"
+msgstr "Цветы и букеты | MariaFlowers"
+
+#: products/templates/products/products.html:29
+msgid "Products"
+msgstr "Товары"
+
+#: products/templates/products/products.html:72
+msgid "Sort by..."
+msgstr "Сортировка..."
+
+#: products/templates/products/products.html:81
+msgid "Price (low to high)"
+msgstr "Цена (по возрастанию)"
+
+#: products/templates/products/products.html:90
+msgid "Price (high to low)"
+msgstr "Цена (по убыванию)"
+
+#: products/templates/products/products.html:99
+msgid "Rating (low to high)"
+msgstr "Рейтинг (по возрастанию)"
+
+#: products/templates/products/products.html:108
+msgid "Rating (high to low)"
+msgstr "Рейтинг (по убыванию)"
+
+#: products/templates/products/products.html:117
+msgid "Name (A-Z)"
+msgstr "Название (А–Я)"
+
+#: products/templates/products/products.html:126
+msgid "Name (Z-A)"
+msgstr "Название (Я–А)"
+
+#: products/templates/products/products.html:135
+msgid "Category (A-Z)"
+msgstr "Категория (А–Я)"
+
+#: products/templates/products/products.html:144
+msgid "Category (Z-A)"
+msgstr "Категория (Я–А)"
+
+#: products/templates/products/products.html:155
+msgid "Products Home"
+msgstr "Все товары"
+
+#: products/templates/products/products.html:161
+#, python-format
+msgid "%(counter)s Product"
+msgid_plural "%(counter)s Products"
+msgstr[0] "%(counter)s товар"
+msgstr[1] "%(counter)s товара"
+msgstr[2] "%(counter)s товаров"
+msgstr[3] "%(counter)s товаров"
+
+#: products/templates/products/products.html:164
+msgid "found for"
+msgstr "по запросу"
+
+#: products/views.py:69
+msgid "You didn't enter any search criteria!"
+msgstr "Вы не ввели условия поиска!"
+
+#: products/views.py:163 products/views.py:218 products/views.py:287
+msgid "Sorry, only store owners can do that."
+msgstr "К сожалению, это доступно только владельцам магазина."
+
+#: products/views.py:178
+msgid "Successfully added product!"
+msgstr "Товар успешно добавлен!"
+
+#: products/views.py:191
+msgid "Failed to add product. Please ensure the form is valid."
+msgstr "Не удалось добавить товар. Проверьте правильность заполнения формы."
+
+#: products/views.py:239
+msgid "Successfully updated product!"
+msgstr "Товар успешно обновлён!"
+
+#: products/views.py:252
+msgid "Failed to update product. Please ensure the form is valid."
+msgstr "Не удалось обновить товар. Проверьте правильность заполнения формы."
+
+#: products/views.py:263
+#, python-format
+msgid "You are editing %(name)s"
+msgstr "Вы редактируете %(name)s"
+
+#: products/views.py:303
+#, python-format
+msgid "%(name)s was permanently deleted!"
+msgstr "%(name)s удалён навсегда!"
+
+#: products/widgets.py:7
+msgid "Current Image"
+msgstr "Текущее изображение"
+
+#: profiles/templates/profiles/profile.html:6
+msgid "My Profile | MariaFlowers"
+msgstr "Мой профиль | MariaFlowers"
+
+#: profiles/templates/profiles/profile.html:12
+msgid ""
+"Manage your Maria Flowers profile, update saved delivery information and "
+"view your previous orders and reviews."
+msgstr ""
+"Управляйте профилем Maria Flowers, обновляйте сохранённые данные доставки и "
+"просматривайте прошлые заказы и отзывы."
+
+#: profiles/templates/profiles/profile.html:45 templates/base.html:152
+#: templates/includes/mobile-top-header.html:91
+msgid "My Profile"
+msgstr "Мой профиль"
+
+#: profiles/templates/profiles/profile.html:55
+msgid "Default Delivery Information"
+msgstr "Данные доставки по умолчанию"
+
+#: profiles/templates/profiles/profile.html:71
+msgid "Update Information"
+msgstr "Сохранить данные"
+
+#: profiles/templates/profiles/profile.html:78
+msgid "Order History"
+msgstr "История заказов"
+
+#: profiles/templates/profiles/profile.html:86
+msgid "Date"
+msgstr "Дата"
+
+#: profiles/templates/profiles/profile.html:87
+msgid "Items"
+msgstr "Товары"
+
+#: profiles/templates/profiles/profile.html:115
+msgid "Size"
+msgstr "Размер"
+
+#: profiles/templates/profiles/profile.html:137
+msgid "Greeting message:"
+msgstr "Текст открытки:"
+
+#: profiles/templates/profiles/profile.html:153
+msgid "Review product"
+msgstr "Оставить отзыв"
+
+#: profiles/templates/profiles/profile.html:170
+msgid "Reviewed"
+msgstr "Отзыв оставлен"
+
+#: profiles/templates/profiles/profile.html:176
+msgid "Review unavailable"
+msgstr "Отзыв недоступен"
+
+#: profiles/templates/profiles/profile.html:180
+msgid "Available after completion"
+msgstr "Доступно после выполнения"
+
+#: profiles/templates/profiles/profile.html:201
+msgid "You have no previous orders."
+msgstr "У вас пока нет заказов."
+
+#: profiles/views.py:31
+msgid "Profile updated successfully"
+msgstr "Профиль успешно обновлён"
+
+#: profiles/views.py:36
+msgid "Update failed. Please ensure the form is valid."
+msgstr "Не удалось обновить профиль. Проверьте правильность заполнения формы."
+
+#: profiles/views.py:71
+#, python-format
+msgid ""
+"This is a past confirmation for order number %(number)s. A confirmation "
+"email was sent on the order date."
+msgstr ""
+"Это подтверждение прошлого заказа №%(number)s. Письмо с подтверждением было "
+"отправлено в день заказа."
+
+#: templates/allauth/account/account_inactive.html:5
+#: templates/allauth/account/account_inactive.html:9
+msgid "Account Inactive"
+msgstr "Аккаунт неактивен"
+
+#: templates/allauth/account/account_inactive.html:12
+msgid "This account is inactive."
+msgstr "Этот аккаунт неактивен."
+
+#: templates/allauth/account/base.html:5
+#: templates/allauth/account/email.html:5
+msgid "Account"
+msgstr "Аккаунт"
+
+#: templates/allauth/account/base.html:11
+msgid ""
+"Manage your Maria Flowers account, sign in, register or update your account "
+"security settings."
+msgstr ""
+"Управляйте аккаунтом Maria Flowers: вход, регистрация и настройки "
+"безопасности."
+
+#: templates/allauth/account/email.html:9
+msgid "E-mail Addresses"
+msgstr "Адреса электронной почты"
+
+#: templates/allauth/account/email.html:12
+msgid "The following e-mail addresses are associated with your account:"
+msgstr "С вашим аккаунтом связаны следующие адреса электронной почты:"
+
+#: templates/allauth/account/email.html:26
+msgid "Verified"
+msgstr "Подтверждён"
+
+#: templates/allauth/account/email.html:28
+msgid "Unverified"
+msgstr "Не подтверждён"
+
+#: templates/allauth/account/email.html:30
+msgid "Primary"
+msgstr "Основной"
+
+#: templates/allauth/account/email.html:36
+msgid "Make Primary"
+msgstr "Сделать основным"
+
+#: templates/allauth/account/email.html:37
+msgid "Re-send Verification"
+msgstr "Отправить подтверждение повторно"
+
+#: templates/allauth/account/email.html:45
+msgid ""
+"You currently do not have any e-mail address set up. You should really add "
+"an e-mail address so you can receive notifications, reset your password, "
+"etc."
+msgstr ""
+"У вас не указан адрес электронной почты. Добавьте его, чтобы получать "
+"уведомления, сбрасывать пароль и т. д."
+
+#: templates/allauth/account/email.html:50
+msgid "Add E-mail Address"
+msgstr "Добавить адрес электронной почты"
+
+#: templates/allauth/account/email.html:55
+msgid "Add E-mail"
+msgstr "Добавить e-mail"
+
+#: templates/allauth/account/email.html:64
+msgid "Do you really want to remove the selected e-mail address?"
+msgstr "Вы действительно хотите удалить выбранный адрес электронной почты?"
+
+#: templates/allauth/account/email/base_message.txt:1
+#, python-format
+msgid "Hello from %(site_name)s!"
+msgstr "Здравствуйте от %(site_name)s!"
+
+#: templates/allauth/account/email/base_message.txt:5
+#, python-format
+msgid ""
+"Thank you for using %(site_name)s!\n"
+"%(site_domain)s"
+msgstr ""
+"Спасибо, что пользуетесь %(site_name)s!\n"
+"%(site_domain)s"
+
+#: templates/allauth/account/email/email_confirmation_message.txt:5
+#, python-format
+msgid ""
+"You're receiving this e-mail because user %(user_display)s has given your e-mail address to register an account on %(site_domain)s.\n"
+"\n"
+"To confirm this is correct, go to %(activate_url)s"
+msgstr ""
+"Вы получили это письмо, потому что пользователь %(user_display)s указал ваш адрес электронной почты при регистрации на %(site_domain)s.\n"
+"\n"
+"Чтобы подтвердить, перейдите по ссылке %(activate_url)s"
+
+#: templates/allauth/account/email/email_confirmation_subject.txt:3
+msgid "Please Confirm Your E-mail Address"
+msgstr "Пожалуйста, подтвердите ваш адрес электронной почты"
+
+#: templates/allauth/account/email/password_reset_key_message.txt:4
+msgid ""
+"You're receiving this e-mail because you or someone else has requested a password for your user account.\n"
+"It can be safely ignored if you did not request a password reset. Click the link below to reset your password."
+msgstr ""
+"Вы получили это письмо, потому что вы или кто-то другой запросили сброс пароля для вашего аккаунта.\n"
+"Если вы не запрашивали сброс пароля, просто проигнорируйте это письмо. Чтобы сбросить пароль, перейдите по ссылке ниже."
+
+#: templates/allauth/account/email/password_reset_key_message.txt:9
+#, python-format
+msgid "In case you forgot, your username is %(username)s."
+msgstr "На случай, если вы забыли: ваше имя пользователя — %(username)s."
+
+#: templates/allauth/account/email/password_reset_key_subject.txt:3
+#: templates/allauth/account/email/unknown_account_subject.txt:3
+msgid "Password Reset E-mail"
+msgstr "Сброс пароля"
+
+#: templates/allauth/account/email/unknown_account_message.txt:4
+#, python-format
+msgid ""
+"You are receiving this e-mail because you or someone else has requested a\n"
+"password for your user account. However, we do not have any record of a user\n"
+"with email %(email)s in our database.\n"
+"\n"
+"This mail can be safely ignored if you did not request a password reset.\n"
+"\n"
+"If it was you, you can sign up for an account using the link below."
+msgstr ""
+"Вы получили это письмо, потому что вы или кто-то другой запросили\n"
+"пароль для аккаунта. Однако в нашей базе нет пользователя\n"
+"с адресом %(email)s.\n"
+"\n"
+"Если вы не запрашивали сброс пароля, просто проигнорируйте это письмо.\n"
+"\n"
+"Если это были вы, зарегистрируйтесь по ссылке ниже."
+
+#: templates/allauth/account/email_confirm.html:6
+#: templates/allauth/account/email_confirm.html:11
+msgid "Confirm E-mail Address"
+msgstr "Подтверждение адреса электронной почты"
+
+#: templates/allauth/account/email_confirm.html:18
+#, python-format
+msgid ""
+"Please confirm that <a href=\"mailto:%(email)s\">%(email)s</a> is an e-mail "
+"address for user %(user_display)s."
+msgstr ""
+"Пожалуйста, подтвердите, что <a href=\"mailto:%(email)s\">%(email)s</a> — "
+"адрес электронной почты пользователя %(user_display)s."
+
+#: templates/allauth/account/email_confirm.html:22
+msgid "Confirm"
+msgstr "Подтвердить"
+
+#: templates/allauth/account/email_confirm.html:29
+#, python-format
+msgid ""
+"This e-mail confirmation link expired or is invalid. Please <a "
+"href=\"%(email_url)s\">issue a new e-mail confirmation request</a>."
+msgstr ""
+"Ссылка для подтверждения недействительна или устарела. Пожалуйста, <a "
+"href=\"%(email_url)s\">запросите новое письмо с подтверждением</a>."
+
+#: templates/allauth/account/login.html:17
+#, python-format
+msgid ""
+"Please sign in with one\n"
+"of your existing third party accounts. Or, <a href=\"%(signup_url)s\">sign up</a>\n"
+"for a %(site_name)s account and sign in below:"
+msgstr ""
+"Пожалуйста, войдите через один\n"
+"из ваших аккаунтов в соцсетях. Или <a href=\"%(signup_url)s\">зарегистрируйтесь</a>\n"
+"на %(site_name)s и войдите ниже:"
+
+#: templates/allauth/account/login.html:34
+#, python-format
+msgid ""
+"If you have not created an account yet, then please\n"
+"<a href=\"%(signup_url)s\">sign up</a> first."
+msgstr ""
+"Если у вас ещё нет аккаунта, пожалуйста,\n"
+"сначала <a href=\"%(signup_url)s\">зарегистрируйтесь</a>."
+
+#: templates/allauth/account/login.html:44 templates/includes/main-nav.html:12
+msgid "Home"
+msgstr "Главная"
+
+#: templates/allauth/account/login.html:47
+msgid "Forgot Password?"
+msgstr "Забыли пароль?"
+
+#: templates/allauth/account/logout.html:5
+#: templates/allauth/account/logout.html:9
+#: templates/allauth/account/logout.html:19
+msgid "Sign Out"
+msgstr "Выйти"
+
+#: templates/allauth/account/logout.html:11
+msgid "Are you sure you want to sign out?"
+msgstr "Вы уверены, что хотите выйти?"
+
+#: templates/allauth/account/messages/cannot_delete_primary_email.txt:2
+#, python-format
+msgid "You cannot remove your primary e-mail address (%(email)s)."
+msgstr "Нельзя удалить основной адрес электронной почты (%(email)s)."
+
+#: templates/allauth/account/messages/email_confirmation_sent.txt:2
+#, python-format
+msgid "Confirmation e-mail sent to %(email)s."
+msgstr "Письмо с подтверждением отправлено на %(email)s."
+
+#: templates/allauth/account/messages/email_confirmed.txt:2
+#, python-format
+msgid "You have confirmed %(email)s."
+msgstr "Адрес %(email)s подтверждён."
+
+#: templates/allauth/account/messages/email_deleted.txt:2
+#, python-format
+msgid "Removed e-mail address %(email)s."
+msgstr "Адрес электронной почты %(email)s удалён."
+
+#: templates/allauth/account/messages/logged_in.txt:4
+#, python-format
+msgid "Successfully signed in as %(name)s."
+msgstr "Вы вошли как %(name)s."
+
+#: templates/allauth/account/messages/logged_out.txt:2
+msgid "You have signed out."
+msgstr "Вы вышли из аккаунта."
+
+#: templates/allauth/account/messages/password_changed.txt:2
+msgid "Password successfully changed."
+msgstr "Пароль успешно изменён."
+
+#: templates/allauth/account/messages/password_set.txt:2
+msgid "Password successfully set."
+msgstr "Пароль успешно установлен."
+
+#: templates/allauth/account/messages/primary_email_set.txt:2
+msgid "Primary e-mail address set."
+msgstr "Основной адрес электронной почты установлен."
+
+#: templates/allauth/account/messages/unverified_primary_email.txt:2
+msgid "Your primary e-mail address must be verified."
+msgstr "Ваш основной адрес электронной почты должен быть подтверждён."
+
+#: templates/allauth/account/password_change.html:5
+#: templates/allauth/account/password_change.html:9
+#: templates/allauth/account/password_change.html:16
+#: templates/allauth/account/password_reset_from_key.html:4
+#: templates/allauth/account/password_reset_from_key.html:8
+#: templates/allauth/account/password_reset_from_key_done.html:4
+#: templates/allauth/account/password_reset_from_key_done.html:8
+msgid "Change Password"
+msgstr "Изменить пароль"
+
+#: templates/allauth/account/password_change.html:15
+#: templates/allauth/account/password_reset.html:22
+#: templates/allauth/account/password_reset_from_key.html:19
+#: templates/allauth/account/signup.html:20
+msgid "Back to Login"
+msgstr "Назад ко входу"
+
+#: templates/allauth/account/password_reset.html:6
+#: templates/allauth/account/password_reset.html:11
+#: templates/allauth/account/password_reset_done.html:6
+#: templates/allauth/account/password_reset_done.html:10
+msgid "Password Reset"
+msgstr "Сброс пароля"
+
+#: templates/allauth/account/password_reset.html:17
+msgid ""
+"Forgotten your password? Enter your e-mail address below, and we'll send you"
+" an e-mail allowing you to reset it."
+msgstr ""
+"Забыли пароль? Введите адрес электронной почты ниже, и мы отправим вам "
+"письмо для сброса пароля."
+
+#: templates/allauth/account/password_reset.html:23
+msgid "Reset My Password"
+msgstr "Сбросить пароль"
+
+#: templates/allauth/account/password_reset.html:26
+msgid "Please contact us if you have any trouble resetting your password."
+msgstr "Свяжитесь с нами, если у вас возникли трудности со сбросом пароля."
+
+#: templates/allauth/account/password_reset_done.html:17
+msgid ""
+"We have sent you an e-mail. Please contact us if you do not receive it "
+"within a few minutes."
+msgstr ""
+"Мы отправили вам письмо. Свяжитесь с нами, если оно не придёт в течение "
+"нескольких минут."
+
+#: templates/allauth/account/password_reset_from_key.html:8
+msgid "Bad Token"
+msgstr "Неверная ссылка"
+
+#: templates/allauth/account/password_reset_from_key.html:13
+#, python-format
+msgid ""
+"The password reset link was invalid, possibly because it has already been "
+"used.  Please request a <a href=\"%(passwd_reset_url)s\">new password "
+"reset</a>."
+msgstr ""
+"Ссылка для сброса пароля недействительна — возможно, она уже была "
+"использована. Пожалуйста, <a href=\"%(passwd_reset_url)s\">запросите сброс "
+"пароля заново</a>."
+
+#: templates/allauth/account/password_reset_from_key.html:20
+msgid "change password"
+msgstr "изменить пароль"
+
+#: templates/allauth/account/password_reset_from_key.html:23
+#: templates/allauth/account/password_reset_from_key_done.html:10
+msgid "Your password is now changed."
+msgstr "Ваш пароль изменён."
+
+#: templates/allauth/account/password_set.html:5
+#: templates/allauth/account/password_set.html:9
+#: templates/allauth/account/password_set.html:15
+msgid "Set Password"
+msgstr "Установить пароль"
+
+#: templates/allauth/account/signup.html:5
+#: templates/allauth/socialaccount/signup.html:5
+msgid "Signup"
+msgstr "Регистрация"
+
+#: templates/allauth/account/signup.html:9
+#: templates/allauth/account/signup.html:21
+#: templates/allauth/socialaccount/signup.html:8
+#: templates/allauth/socialaccount/signup.html:19
+msgid "Sign Up"
+msgstr "Регистрация"
+
+#: templates/allauth/account/signup.html:12
+#, python-format
+msgid ""
+"Already have an account? Then please <a href=\"%(login_url)s\">sign in</a>."
+msgstr "Уже есть аккаунт? Тогда <a href=\"%(login_url)s\">войдите</a>."
+
+#: templates/allauth/account/signup_closed.html:5
+#: templates/allauth/account/signup_closed.html:9
+msgid "Sign Up Closed"
+msgstr "Регистрация закрыта"
+
+#: templates/allauth/account/signup_closed.html:12
+msgid "We are sorry, but the sign up is currently closed."
+msgstr "К сожалению, регистрация сейчас закрыта."
+
+#: templates/allauth/account/snippets/already_logged_in.html:5
+msgid "Note"
+msgstr "Примечание"
+
+#: templates/allauth/account/snippets/already_logged_in.html:5
+#, python-format
+msgid "you are already logged in as %(user_display)s."
+msgstr "вы уже вошли как %(user_display)s."
+
+#: templates/allauth/account/verification_sent.html:5
+#: templates/allauth/account/verification_sent.html:9
+#: templates/allauth/account/verified_email_required.html:5
+#: templates/allauth/account/verified_email_required.html:9
+msgid "Verify Your E-mail Address"
+msgstr "Подтвердите адрес электронной почты"
+
+#: templates/allauth/account/verification_sent.html:12
+msgid ""
+"We have sent an e-mail to you for verification. Follow the link provided to "
+"finalize the signup process. Please contact us if you do not receive it "
+"within a few minutes."
+msgstr ""
+"Мы отправили вам письмо для подтверждения. Перейдите по ссылке в письме, "
+"чтобы завершить регистрацию. Свяжитесь с нами, если письмо не придёт в "
+"течение нескольких минут."
+
+#: templates/allauth/account/verified_email_required.html:14
+msgid ""
+"This part of the site requires us to verify that\n"
+"you are who you claim to be. For this purpose, we require that you\n"
+"verify ownership of your e-mail address. "
+msgstr ""
+"Для доступа к этому разделу сайта нам нужно убедиться,\n"
+"что вы — это вы. Для этого необходимо подтвердить,\n"
+"что адрес электронной почты принадлежит вам. "
+
+#: templates/allauth/account/verified_email_required.html:18
+msgid ""
+"We have sent an e-mail to you for\n"
+"verification. Please click on the link inside this e-mail. Please\n"
+"contact us if you do not receive it within a few minutes."
+msgstr ""
+"Мы отправили вам письмо\n"
+"для подтверждения. Пожалуйста, перейдите по ссылке в письме.\n"
+"Свяжитесь с нами, если письмо не придёт в течение нескольких минут."
+
+#: templates/allauth/account/verified_email_required.html:22
+#, python-format
+msgid ""
+"<strong>Note:</strong> you can still <a href=\"%(email_url)s\">change your "
+"e-mail address</a>."
+msgstr ""
+"<strong>Примечание:</strong> вы всё ещё можете <a "
+"href=\"%(email_url)s\">изменить адрес электронной почты</a>."
+
+#: templates/allauth/socialaccount/authentication_error.html:5
+#: templates/allauth/socialaccount/authentication_error.html:8
+msgid "Social Network Login Failure"
+msgstr "Ошибка входа через соцсеть"
+
+#: templates/allauth/socialaccount/authentication_error.html:10
+msgid ""
+"An error occurred while attempting to login via your social network account."
+msgstr "Произошла ошибка при попытке входа через аккаунт соцсети."
+
+#: templates/allauth/socialaccount/connections.html:5
+#: templates/allauth/socialaccount/connections.html:8
+msgid "Account Connections"
+msgstr "Связанные аккаунты"
+
+#: templates/allauth/socialaccount/connections.html:11
+msgid ""
+"You can sign in to your account using any of the following third party "
+"accounts:"
+msgstr ""
+"Вы можете входить в аккаунт с помощью любого из следующих аккаунтов "
+"соцсетей:"
+
+#: templates/allauth/socialaccount/connections.html:43
+msgid ""
+"You currently have no social network accounts connected to this account."
+msgstr "К этому аккаунту не привязано ни одного аккаунта соцсетей."
+
+#: templates/allauth/socialaccount/connections.html:46
+msgid "Add a 3rd Party Account"
+msgstr "Добавить аккаунт соцсети"
+
+#: templates/allauth/socialaccount/login.html:6
+#, python-format
+msgid "Connect %(provider)s"
+msgstr "Подключить %(provider)s"
+
+#: templates/allauth/socialaccount/login.html:8
+#, python-format
+msgid "You are about to connect a new third party account from %(provider)s."
+msgstr "Вы собираетесь подключить новый аккаунт %(provider)s."
+
+#: templates/allauth/socialaccount/login.html:10
+#, python-format
+msgid "Sign In Via %(provider)s"
+msgstr "Вход через %(provider)s"
+
+#: templates/allauth/socialaccount/login.html:12
+#, python-format
+msgid ""
+"You are about to sign in using a third party account from %(provider)s."
+msgstr "Вы собираетесь войти с помощью аккаунта %(provider)s."
+
+#: templates/allauth/socialaccount/login.html:17
+msgid "Continue"
+msgstr "Продолжить"
+
+#: templates/allauth/socialaccount/login_cancelled.html:5
+#: templates/allauth/socialaccount/login_cancelled.html:9
+msgid "Login Cancelled"
+msgstr "Вход отменён"
+
+#: templates/allauth/socialaccount/login_cancelled.html:13
+#, python-format
+msgid ""
+"You decided to cancel logging in to our site using one of your existing "
+"accounts. If this was a mistake, please proceed to <a "
+"href=\"%(login_url)s\">sign in</a>."
+msgstr ""
+"Вы отменили вход на сайт через один из ваших аккаунтов. Если это произошло "
+"по ошибке, пожалуйста, <a href=\"%(login_url)s\">войдите</a>."
+
+#: templates/allauth/socialaccount/messages/account_connected.txt:2
+msgid "The social account has been connected."
+msgstr "Аккаунт соцсети подключён."
+
+#: templates/allauth/socialaccount/messages/account_connected_other.txt:2
+msgid "The social account is already connected to a different account."
+msgstr "Этот аккаунт соцсети уже подключён к другому аккаунту."
+
+#: templates/allauth/socialaccount/messages/account_disconnected.txt:2
+msgid "The social account has been disconnected."
+msgstr "Аккаунт соцсети отключён."
+
+#: templates/allauth/socialaccount/signup.html:10
+#, python-format
+msgid ""
+"You are about to use your %(provider_name)s account to login to\n"
+"%(site_name)s. As a final step, please complete the following form:"
+msgstr ""
+"Вы собираетесь использовать аккаунт %(provider_name)s для входа на\n"
+"%(site_name)s. В качестве последнего шага заполните форму ниже:"
+
+#: templates/base.html:12
+msgid ""
+"Shop fresh flowers, beautiful bouquets and gifts online with Maria Flowers."
+msgstr "Свежие цветы, красивые букеты и подарки онлайн в Maria Flowers."
+
+#: templates/base.html:95
+msgid "MariaFlowers home"
+msgstr "MariaFlowers — главная"
+
+#: templates/base.html:118 templates/includes/mobile-top-header.html:31
+msgid "Search our site"
+msgstr "Поиск по сайту"
+
+#: templates/base.html:119 templates/includes/mobile-top-header.html:32
+msgid "Search products"
+msgstr "Поиск товаров"
+
+#: templates/base.html:126 templates/includes/mobile-top-header.html:39
+msgid "Submit search"
+msgstr "Найти"
+
+#: templates/base.html:144 templates/includes/mobile-top-header.html:70
+msgid "My Account"
+msgstr "Мой аккаунт"
+
+#: templates/base.html:153 templates/includes/mobile-top-header.html:95
+msgid "Logout"
+msgstr "Выйти"
+
+#: templates/base.html:155 templates/includes/mobile-top-header.html:101
+msgid "Register"
+msgstr "Регистрация"
+
+#: templates/base.html:156 templates/includes/mobile-top-header.html:105
+msgid "Login"
+msgstr "Войти"
+
+#: templates/base.html:180
+msgid "Toggle navigation"
+msgstr "Открыть меню"
+
+#: templates/base.html:189
+#, python-format
+msgid "Free delivery on orders over $%(free_delivery_threshold)s!"
+msgstr "Бесплатная доставка при заказе от $%(free_delivery_threshold)s!"
+
+#: templates/base.html:260
+msgid "Customer Service & Information"
+msgstr "Обслуживание клиентов и информация"
+
+#: templates/base.html:316
+msgid "Customer Service"
+msgstr "Покупателям"
+
+#: templates/base.html:319
+msgid "Delivery Policy"
+msgstr "Условия доставки"
+
+#: templates/base.html:320
+msgid "Refund Policy"
+msgstr "Условия возврата"
+
+#: templates/base.html:321
+msgid "Privacy Policy"
+msgstr "Политика конфиденциальности"
+
+#: templates/base.html:322
+msgid "Terms & Conditions"
+msgstr "Условия использования"
+
+#: templates/base.html:324
+msgid "FAQ"
+msgstr "Частые вопросы"
+
+#: templates/base.html:330 templates/base.html:338
+msgid "About Us"
+msgstr "О нас"
+
+#: templates/base.html:332
+msgid ""
+"Maria Flowers is a premium flower boutique in Almaty. We create beautiful "
+"arrangements for every occasion with love."
+msgstr ""
+"Maria Flowers — премиальный цветочный бутик в Алматы. Мы с любовью создаём "
+"красивые композиции для любого повода."
+
+#: templates/base.html:344
+msgid "Newsletter"
+msgstr "Рассылка"
+
+#: templates/base.html:347
+msgid ""
+"Subscribe for promotions, discounts and updates about our latest flower "
+"collections."
+msgstr ""
+"Подпишитесь, чтобы узнавать об акциях, скидках и новых цветочных коллекциях."
+
+#: templates/base.html:368
+msgid "Subscribe to newsletter"
+msgstr "Подписаться на рассылку"
+
+#: templates/base.html:370
+msgid "Subscribe"
+msgstr "Подписаться"
+
+#: templates/base.html:377
+msgid "Secure payments:"
+msgstr "Безопасная оплата:"
+
+#: templates/base.html:388
+msgid "All Rights Reserved."
+msgstr "Все права защищены."
+
+#: templates/errors/404.html:16
+msgid "The page you are looking for isn't available"
+msgstr "Страница, которую вы ищете, недоступна"
+
+#: templates/errors/404.html:22
+msgid "Return to shop"
+msgstr "Вернуться в магазин"
+
+#: templates/errors/500.html:14
+msgid "Server Error | MariaFlowers"
+msgstr "Ошибка сервера | MariaFlowers"
+
+#: templates/errors/500.html:25
+msgid "500 - Server Error"
+msgstr "500 — Ошибка сервера"
+
+#: templates/errors/500.html:29
+msgid "Sorry, something went wrong on our side."
+msgstr "Извините, на нашей стороне что-то пошло не так."
+
+#: templates/errors/500.html:33
+msgid "Please try again later or return to the Maria Flowers homepage."
+msgstr ""
+"Пожалуйста, попробуйте позже или вернитесь на главную страницу Maria "
+"Flowers."
+
+#: templates/errors/500.html:40
+msgid "Return Home"
+msgstr "На главную"
+
+#: templates/includes/language-switcher.html:12
+msgid "Choose language"
+msgstr "Выбрать язык"
+
+#: templates/includes/main-nav.html:27 templates/includes/main-nav.html:62
+msgid "All Products"
+msgstr "Все товары"
+
+#: templates/includes/main-nav.html:39
+msgid "By Price"
+msgstr "По цене"
+
+#: templates/includes/main-nav.html:46
+msgid "By Rating"
+msgstr "По рейтингу"
+
+#: templates/includes/main-nav.html:53
+msgid "By Category"
+msgstr "По категории"
+
+#: templates/includes/main-nav.html:78
+msgid "Flowers"
+msgstr "Цветы"
+
+#: templates/includes/main-nav.html:90
+msgid "Roses"
+msgstr "Розы"
+
+#: templates/includes/main-nav.html:97
+msgid "Lilies"
+msgstr "Лилии"
+
+#: templates/includes/main-nav.html:104
+msgid "Peonies"
+msgstr "Пионы"
+
+#: templates/includes/main-nav.html:111
+msgid "Mixed Bouquets"
+msgstr "Смешанные букеты"
+
+#: templates/includes/main-nav.html:118
+msgid "Other Flowers"
+msgstr "Другие цветы"
+
+#: templates/includes/main-nav.html:127
+msgid "All Flowers"
+msgstr "Все цветы"
+
+#: templates/includes/main-nav.html:139
+msgid "Gifts"
+msgstr "Подарки"
+
+#: templates/includes/mobile-top-header.html:15
+msgid "Search"
+msgstr "Поиск"
+
+#: templates/includes/toasts/toast_error.html:6
+msgid "Error!"
+msgstr "Ошибка!"
+
+#: templates/includes/toasts/toast_error.html:7
+#: templates/includes/toasts/toast_info.html:7
+#: templates/includes/toasts/toast_success.html:7
+#: templates/includes/toasts/toast_warning.html:7
+msgid "Close"
+msgstr "Закрыть"
+
+#: templates/includes/toasts/toast_info.html:6
+msgid "Alert!"
+msgstr "Внимание!"
+
+#: templates/includes/toasts/toast_success.html:6
+msgid "Success!"
+msgstr "Готово!"
+
+#: templates/includes/toasts/toast_success.html:19
+#, python-format
+msgid "Your Bag (%(product_count)s)"
+msgstr "Ваша корзина (%(product_count)s)"
+
+#: templates/includes/toasts/toast_success.html:41
+msgid "Total"
+msgstr "Итого"
+
+#: templates/includes/toasts/toast_success.html:41
+msgid "(Exc. delivery)"
+msgstr "(без доставки)"
+
+#: templates/includes/toasts/toast_success.html:46
+#, python-format
+msgid ""
+"Spend <strong>$%(free_delivery_delta)s</strong> more to get free next day "
+"delivery!"
+msgstr ""
+"Добавьте ещё на <strong>$%(free_delivery_delta)s</strong>, чтобы получить "
+"бесплатную доставку на следующий день!"
+
+#: templates/includes/toasts/toast_success.html:50
+msgid "Go To Secure Checkout"
+msgstr "Перейти к безопасному оформлению"
+
+#: templates/includes/toasts/toast_warning.html:6
+msgid "Warning!"
+msgstr "Предупреждение!"

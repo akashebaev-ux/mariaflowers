@@ -1,0 +1,2406 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: MariaFlowers\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 11:39+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Kazakh\n"
+"Language: kk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n!=1);\n"
+
+#: bag/templates/bag/bag-total.html:3
+msgid "Bag Total:"
+msgstr "Себеттегі сома:"
+
+#: bag/templates/bag/bag-total.html:7
+#: checkout/templates/checkout/checkout.html:168
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:14
+msgid "Delivery:"
+msgstr "Жеткізу:"
+
+#: bag/templates/bag/bag-total.html:11
+#: checkout/templates/checkout/checkout.html:172
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:15
+msgid "Grand Total:"
+msgstr "Барлығы:"
+
+#: bag/templates/bag/bag-total.html:16
+#, python-format
+msgid ""
+"You could get free delivery by spending just "
+"<strong>$%(free_delivery_delta)s</strong> more!"
+msgstr ""
+"Тағы <strong>$%(free_delivery_delta)s</strong> сомасына тауар қоссаңыз, "
+"жеткізу тегін болады!"
+
+#: bag/templates/bag/bag.html:6
+msgid "Shopping Bag | MariaFlowers"
+msgstr "Себет | MariaFlowers"
+
+#: bag/templates/bag/bag.html:12
+msgid ""
+"Review the flowers, gifts, quantities, delivery details and order total in "
+"your Maria Flowers shopping bag."
+msgstr ""
+"Maria Flowers себетіңіздегі гүлдерді, сыйлықтарды, санын, жеткізу "
+"мәліметтерін және тапсырыс сомасын тексеріңіз."
+
+#: bag/templates/bag/bag.html:36
+msgid "Shopping Bag"
+msgstr "Себет"
+
+#: bag/templates/bag/bag.html:59 bag/templates/bag/bag.html:185
+msgid "Delivery details"
+msgstr "Жеткізу мәліметтері"
+
+#: bag/templates/bag/bag.html:63 bag/templates/bag/bag.html:189
+msgid "Date:"
+msgstr "Күні:"
+
+#: bag/templates/bag/bag.html:68 bag/templates/bag/bag.html:194
+msgid "Time:"
+msgstr "Уақыты:"
+
+#: bag/templates/bag/bag.html:73 bag/templates/bag/bag.html:202
+#: products/templates/products/product_detail.html:239
+msgid ""
+"Order preparation and delivery may take 30-60 minutes, depending on traffic "
+"conditions and order volume."
+msgstr ""
+"Тапсырысты дайындау мен жеткізу көлік қозғалысы мен тапсырыстар санына "
+"байланысты 30–60 минутқа созылуы мүмкін."
+
+#: bag/templates/bag/bag.html:83
+msgid "A summary of your bag contents is below"
+msgstr "Себетіңіздің мазмұны төменде көрсетілген"
+
+#: bag/templates/bag/bag.html:100
+msgid "Price Each:"
+msgstr "Бір данасының бағасы:"
+
+#: bag/templates/bag/bag.html:105
+msgid "Subtotal:"
+msgstr "Аралық сома:"
+
+#: bag/templates/bag/bag.html:140
+msgid "Product Info"
+msgstr "Тауар туралы ақпарат"
+
+#: bag/templates/bag/bag.html:142 products/forms.py:24
+msgid "Price"
+msgstr "Бағасы"
+
+#: bag/templates/bag/bag.html:143
+msgid "Qty"
+msgstr "Саны"
+
+#: bag/templates/bag/bag.html:144 checkout/templates/checkout/checkout.html:66
+msgid "Subtotal"
+msgstr "Аралық сома"
+
+#: bag/templates/bag/bag.html:228
+msgid "Your bag is empty."
+msgstr "Себетіңіз бос."
+
+#: bag/templates/bag/bag.html:240 bag/templates/bag/checkout-buttons.html:6
+#: products/templates/products/product_detail.html:491
+msgid "Keep Shopping"
+msgstr "Сатып алуды жалғастыру"
+
+#: bag/templates/bag/checkout-buttons.html:9
+msgid "Secure Checkout"
+msgstr "Қауіпсіз рәсімдеу"
+
+#: bag/templates/bag/product-info.html:7
+#: checkout/templates/checkout/checkout.html:102
+#: products/templates/products/product_detail.html:129
+#: templates/includes/toasts/toast_success.html:32
+msgid "Size:"
+msgstr "Өлшемі:"
+
+#: bag/templates/bag/product-info.html:12
+#: templates/includes/toasts/toast_success.html:32
+msgid "N/A"
+msgstr "Жоқ"
+
+#: bag/templates/bag/product-info.html:17
+msgid "SKU:"
+msgstr "Артикул:"
+
+#: bag/templates/bag/product-info.html:22
+#: checkout/templates/checkout/checkout.html:113
+msgid "Included flowers:"
+msgstr "Гүлшоқтағы гүлдер:"
+
+#: bag/templates/bag/product-info.html:27
+#: checkout/templates/checkout/checkout.html:118
+#: profiles/templates/profiles/profile.html:126
+msgid "Additional flowers:"
+msgstr "Қосымша гүлдер:"
+
+#: bag/templates/bag/product-info.html:32
+msgid "Total flowers per bouquet:"
+msgstr "Бір гүлшоқтағы гүлдер саны:"
+
+#: bag/templates/bag/product-info.html:38
+#: checkout/templates/checkout/checkout.html:129
+msgid "Additional flower price:"
+msgstr "Қосымша гүлдің бағасы:"
+
+#: bag/templates/bag/product-info.html:39
+#: checkout/templates/checkout/checkout.html:130
+#, python-format
+msgid "$%(price)s each"
+msgstr "Әрқайсысы $%(price)s"
+
+#: bag/templates/bag/product-info.html:48
+#: checkout/templates/checkout/checkout.html:141
+#: checkout/templates/checkout/checkout_success.html:196
+msgid "Greeting card message"
+msgstr "Ашықхат мәтіні"
+
+#: bag/templates/bag/quantity-form.html:14
+#: products/templates/products/product_detail.html:425
+msgid "Decrease quantity"
+msgstr "Санын азайту"
+
+#: bag/templates/bag/quantity-form.html:37
+#: products/templates/products/product_detail.html:451
+msgid "Increase quantity"
+msgstr "Санын көбейту"
+
+#: bag/templates/bag/quantity-form.html:66
+msgid "Update"
+msgstr "Жаңарту"
+
+#: bag/templates/bag/quantity-form.html:75 products/widgets.py:6
+#: templates/allauth/account/email.html:38
+#: templates/allauth/socialaccount/connections.html:35
+msgid "Remove"
+msgstr "Жою"
+
+#: bag/views.py:87
+msgid "Please select a valid delivery date."
+msgstr "Жеткізудің дұрыс күнін таңдаңыз."
+
+#: bag/views.py:94
+msgid "Past delivery dates cannot be selected."
+msgstr "Өткен күнді жеткізу күні ретінде таңдауға болмайды."
+
+#: bag/views.py:101
+msgid "Please select an available delivery time."
+msgstr "Жеткізудің қолжетімді уақытын таңдаңыз."
+
+#: bag/views.py:157 bag/views.py:420
+msgid "Invalid quantity selected."
+msgstr "Таңдалған сан жарамсыз."
+
+#: bag/views.py:168 bag/views.py:430
+#, python-format
+msgid "Quantity must be between 1 and %(max)s."
+msgstr "Саны 1 мен %(max)s аралығында болуы керек."
+
+#: bag/views.py:195
+#, python-format
+msgid "The greeting card message cannot exceed %(max)s characters."
+msgstr "Ашықхат мәтіні %(max)s таңбадан аспауы керек."
+
+#: bag/views.py:254 bag/views.py:339
+#, python-format
+msgid "You can have a maximum of %(max)s of this product in your bag."
+msgstr "Себетте бұл тауардан ең көбі %(max)s дана болуы мүмкін."
+
+#: bag/views.py:272 bag/views.py:507
+#, python-format
+msgid "Updated size %(size)s %(name)s quantity to %(quantity)s"
+msgstr "%(name)s (өлшемі %(size)s) саны %(quantity)s болып өзгертілді"
+
+#: bag/views.py:291
+#, python-format
+msgid "Added size %(size)s %(name)s to your bag"
+msgstr "%(name)s (өлшемі %(size)s) себетке қосылды"
+
+#: bag/views.py:298
+#, python-format
+msgid ""
+"Added size %(size)s %(name)s with %(extra)s additional flowers to your bag"
+msgstr "%(name)s (өлшемі %(size)s) %(extra)s қосымша гүлмен себетке қосылды"
+
+#: bag/views.py:356 bag/views.py:588
+#, python-format
+msgid "Updated %(name)s quantity to %(quantity)s"
+msgstr "%(name)s саны %(quantity)s болып өзгертілді"
+
+#: bag/views.py:373
+#, python-format
+msgid "Added %(name)s to your bag"
+msgstr "%(name)s себетке қосылды"
+
+#: bag/views.py:377
+#, python-format
+msgid "Added %(name)s with %(extra)s additional flowers to your bag"
+msgstr "%(name)s %(extra)s қосымша гүлмен себетке қосылды"
+
+#: bag/views.py:453
+msgid "This item is not in your bag."
+msgstr "Бұл тауар себетіңізде жоқ."
+
+#: bag/views.py:476 bag/views.py:558
+msgid "This customised item is not in your bag."
+msgstr "Таңдалған параметрлері бар бұл тауар себетіңізде жоқ."
+
+#: bag/views.py:541 bag/views.py:695
+#, python-format
+msgid "Removed size %(size)s %(name)s from your bag"
+msgstr "%(name)s (өлшемі %(size)s) себеттен жойылды"
+
+#: bag/views.py:609 bag/views.py:722
+#, python-format
+msgid "Removed %(name)s from your bag"
+msgstr "%(name)s себеттен жойылды"
+
+#: bag/views.py:740
+#, python-format
+msgid "Error removing item: %(error)s"
+msgstr "Тауарды жою кезінде қате шықты: %(error)s"
+
+#: checkout/forms.py:30 checkout/templates/checkout/checkout_success.html:261
+#: home/templates/home/contact.html:117
+msgid "Full Name"
+msgstr "Толық аты-жөні"
+
+#: checkout/forms.py:31 home/templates/home/contact.html:132
+msgid "Email Address"
+msgstr "Электрондық пошта мекенжайы"
+
+#: checkout/forms.py:32 checkout/templates/checkout/checkout_success.html:383
+#: home/templates/home/contact.html:147 profiles/forms.py:19
+msgid "Phone Number"
+msgstr "Телефон нөмірі"
+
+#: checkout/forms.py:33 checkout/templates/checkout/checkout_success.html:351
+#: profiles/forms.py:20
+msgid "Postal Code"
+msgstr "Пошта индексі"
+
+#: checkout/forms.py:34 checkout/templates/checkout/checkout_success.html:333
+#: profiles/forms.py:21
+msgid "Town or City"
+msgstr "Қала немесе елді мекен"
+
+#: checkout/forms.py:35 profiles/forms.py:22
+msgid "Street Address 1"
+msgstr "Мекенжай, 1-жол"
+
+#: checkout/forms.py:36 profiles/forms.py:23
+msgid "Street Address 2"
+msgstr "Мекенжай, 2-жол"
+
+#: checkout/forms.py:37 profiles/forms.py:24
+msgid "County, State or Locality"
+msgstr "Облыс немесе аудан"
+
+#: checkout/forms.py:47
+msgid "Please enter numbers only."
+msgstr "Тек сандарды енгізіңіз."
+
+#: checkout/forms.py:75 home/forms.py:69
+msgid "Phone number must contain numbers only."
+msgstr "Телефон нөмірі тек сандардан тұруы керек."
+
+#: checkout/forms.py:87
+msgid "1 - Poor"
+msgstr "1 — Нашар"
+
+#: checkout/forms.py:88
+msgid "2 - Fair"
+msgstr "2 — Қанағаттанарлық"
+
+#: checkout/forms.py:89
+msgid "3 - Good"
+msgstr "3 — Жақсы"
+
+#: checkout/forms.py:90
+msgid "4 - Very Good"
+msgstr "4 — Өте жақсы"
+
+#: checkout/forms.py:91
+msgid "5 - Excellent"
+msgstr "5 — Тамаша"
+
+#: checkout/forms.py:98
+msgid "Your Rating"
+msgstr "Сіздің бағаңыз"
+
+#: checkout/forms.py:115
+msgid "Tell us about your flowers, delivery and overall experience..."
+msgstr "Гүлдер, жеткізу және жалпы әсеріңіз туралы айтып беріңіз..."
+
+#: checkout/forms.py:123
+msgid "Your Review (Optional)"
+msgstr "Сіздің пікіріңіз (міндетті емес)"
+
+#: checkout/forms.py:148
+msgid "Bouquet Photo (Optional)"
+msgstr "Гүлшоқ фотосы (міндетті емес)"
+
+#: checkout/models.py:39
+msgid "Pending"
+msgstr "Күтуде"
+
+#: checkout/models.py:43
+msgid "Preparing"
+msgstr "Дайындалуда"
+
+#: checkout/models.py:47
+msgid "Out for delivery"
+msgstr "Курьерге берілді"
+
+#: checkout/models.py:51
+msgid "Completed"
+msgstr "Орындалды"
+
+#: checkout/models.py:55
+msgid "Cancelled"
+msgstr "Бас тартылды"
+
+#: checkout/models.py:89
+msgid "Country *"
+msgstr "Ел *"
+
+#: checkout/models.py:374
+msgid "Only products from completed orders can be reviewed."
+msgstr "Тек орындалған тапсырыстардағы тауарларға пікір қалдыруға болады."
+
+#: checkout/templates/checkout/checkout.html:7
+msgid "Secure Checkout | MariaFlowers"
+msgstr "Тапсырысты рәсімдеу | MariaFlowers"
+
+#: checkout/templates/checkout/checkout.html:13
+msgid ""
+"Complete your Maria Flowers order securely with delivery details, order "
+"summary and Stripe payment."
+msgstr ""
+"Maria Flowers тапсырысын қауіпсіз рәсімдеңіз: жеткізу мәліметтері, тапсырыс "
+"құрамы және Stripe арқылы төлем."
+
+#: checkout/templates/checkout/checkout.html:45
+msgid "Checkout"
+msgstr "Тапсырысты рәсімдеу"
+
+#: checkout/templates/checkout/checkout.html:54
+#, python-format
+msgid "Order Summary (%(product_count)s)"
+msgstr "Сіздің тапсырысыңыз (%(product_count)s)"
+
+#: checkout/templates/checkout/checkout.html:60
+msgid "Item"
+msgstr "Тауар"
+
+#: checkout/templates/checkout/checkout.html:108
+#: templates/includes/toasts/toast_success.html:33
+msgid "Qty:"
+msgstr "Саны:"
+
+#: checkout/templates/checkout/checkout.html:123
+#: products/templates/products/product_detail.html:329
+msgid "Total flowers:"
+msgstr "Барлық гүлдер:"
+
+#: checkout/templates/checkout/checkout.html:164
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:13
+msgid "Order Total:"
+msgstr "Тапсырыс сомасы:"
+
+#: checkout/templates/checkout/checkout.html:196
+msgid "Please fill out the form below to complete your order"
+msgstr "Тапсырысты рәсімдеу үшін төмендегі пішінді толтырыңыз"
+
+#: checkout/templates/checkout/checkout.html:210
+msgid "Details"
+msgstr "Байланыс деректері"
+
+#: checkout/templates/checkout/checkout.html:221
+#: checkout/templates/checkout/checkout_success.html:420
+msgid "Delivery"
+msgstr "Жеткізу"
+
+#: checkout/templates/checkout/checkout.html:241
+msgid "Save this delivery information to my profile"
+msgstr "Жеткізу мәліметтерін профилімде сақтау"
+
+#: checkout/templates/checkout/checkout.html:261
+msgid "Create an account"
+msgstr "Аккаунт ашыңыз"
+
+#: checkout/templates/checkout/checkout.html:263
+#: templates/allauth/account/login.html:27
+msgid "or"
+msgstr "немесе"
+
+#: checkout/templates/checkout/checkout.html:268
+msgid "login"
+msgstr "кіріңіз"
+
+#: checkout/templates/checkout/checkout.html:270
+msgid "to save this information"
+msgstr "осы мәліметтерді сақтау үшін"
+
+#: checkout/templates/checkout/checkout.html:280
+msgid "Payment"
+msgstr "Төлем"
+
+#: checkout/templates/checkout/checkout.html:311
+msgid "Adjust Bag"
+msgstr "Себетті өзгерту"
+
+#: checkout/templates/checkout/checkout.html:320
+msgid "Complete Order"
+msgstr "Тапсырысты рәсімдеу"
+
+#: checkout/templates/checkout/checkout.html:334
+msgid "Your card will be charged"
+msgstr "Картаңыздан алынатын сома:"
+
+#: checkout/templates/checkout/checkout_success.html:6
+msgid "Order Confirmed | MariaFlowers"
+msgstr "Тапсырыс расталды | MariaFlowers"
+
+#: checkout/templates/checkout/checkout_success.html:12
+msgid ""
+"Your Maria Flowers order has been confirmed. Review your order, delivery and"
+" payment details."
+msgstr ""
+"Maria Flowers тапсырысыңыз расталды. Тапсырыс, жеткізу және төлем "
+"мәліметтерін тексеріңіз."
+
+#: checkout/templates/checkout/checkout_success.html:45
+msgid "Thank You"
+msgstr "Рақмет"
+
+#: checkout/templates/checkout/checkout_success.html:51
+#, python-format
+msgid ""
+"Your order information is below. A confirmation email will be sent to "
+"<strong>%(email)s</strong>."
+msgstr ""
+"Тапсырысыңыз туралы ақпарат төменде берілген. Растау хаты "
+"<strong>%(email)s</strong> мекенжайына жіберіледі."
+
+#: checkout/templates/checkout/checkout_success.html:66
+msgid "Order Info:"
+msgstr "Тапсырыс туралы ақпарат:"
+
+#: checkout/templates/checkout/checkout_success.html:74
+#: checkout/templates/checkout/submit_review.html:87
+#: profiles/templates/profiles/profile.html:85
+msgid "Order Number"
+msgstr "Тапсырыс нөмірі"
+
+#: checkout/templates/checkout/checkout_success.html:88
+#: checkout/templates/checkout/submit_review.html:97
+msgid "Order Date"
+msgstr "Тапсырыс күні"
+
+#: checkout/templates/checkout/checkout_success.html:103
+msgid "Order Details:"
+msgstr "Тапсырыс құрамы:"
+
+#: checkout/templates/checkout/checkout_success.html:119
+msgid "- Size"
+msgstr "— өлшемі"
+
+#: checkout/templates/checkout/checkout_success.html:145
+msgid "Extra Flowers"
+msgstr "Қосымша гүлдер"
+
+#: checkout/templates/checkout/checkout_success.html:166
+msgid "Line Total"
+msgstr "Позиция сомасы"
+
+#: checkout/templates/checkout/checkout_success.html:216
+msgid "Delivery Schedule:"
+msgstr "Жеткізу кестесі:"
+
+#: checkout/templates/checkout/checkout_success.html:224
+msgid "Delivery Date"
+msgstr "Жеткізу күні"
+
+#: checkout/templates/checkout/checkout_success.html:238
+msgid "Delivery Time"
+msgstr "Жеткізу уақыты"
+
+#: checkout/templates/checkout/checkout_success.html:253
+msgid "Delivering To:"
+msgstr "Алушы:"
+
+#: checkout/templates/checkout/checkout_success.html:275
+msgid "Address 1"
+msgstr "Мекенжай 1"
+
+#: checkout/templates/checkout/checkout_success.html:293
+msgid "Address 2"
+msgstr "Мекенжай 2"
+
+#: checkout/templates/checkout/checkout_success.html:315
+msgid "County"
+msgstr "Облыс"
+
+#: checkout/templates/checkout/checkout_success.html:369 profiles/models.py:22
+msgid "Country"
+msgstr "Ел"
+
+#: checkout/templates/checkout/checkout_success.html:398
+msgid "Billing Info:"
+msgstr "Төлем:"
+
+#: checkout/templates/checkout/checkout_success.html:406
+#: profiles/templates/profiles/profile.html:88
+msgid "Order Total"
+msgstr "Тапсырыс сомасы"
+
+#: checkout/templates/checkout/checkout_success.html:434
+msgid "Grand Total"
+msgstr "Барлығы"
+
+#: checkout/templates/checkout/checkout_success.html:460
+msgid "Back to Profile"
+msgstr "Профильге оралу"
+
+#: checkout/templates/checkout/checkout_success.html:473
+msgid "Now check out the latest deals!"
+msgstr "Соңғы ұсыныстарымызды қараңыз!"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:1
+#, python-format
+msgid "Hello %(name)s,"
+msgstr "Сәлеметсіз бе, %(name)s!"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:3
+msgid "Thank you for choosing Maria Flowers!"
+msgstr "Maria Flowers-ты таңдағаныңыз үшін рақмет!"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:5
+msgid ""
+"This email confirms that we have received your order. Your order details are"
+" below:"
+msgstr ""
+"Бұл хат тапсырысыңызды алғанымызды растайды. Тапсырыс мәліметтері төменде "
+"берілген:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:7
+msgid "Order Number:"
+msgstr "Тапсырыс нөмірі:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:8
+msgid "Order Date:"
+msgstr "Тапсырыс күні:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:10
+msgid "Delivery Date:"
+msgstr "Жеткізу күні:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:11
+msgid "Delivery Time:"
+msgstr "Жеткізу уақыты:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:17
+msgid "Delivery Address:"
+msgstr "Жеткізу мекенжайы:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:21
+msgid "Phone Number:"
+msgstr "Телефон нөмірі:"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:24
+msgid ""
+"Our team is now preparing your fresh flowers with care. We will contact you "
+"if we need any additional information regarding your delivery."
+msgstr ""
+"Біздің команда балғын гүлдеріңізді мұқият дайындап жатыр. Жеткізу бойынша "
+"қосымша ақпарат қажет болса, сізбен хабарласамыз."
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:26
+#, python-format
+msgid ""
+"If you have any questions about your order, please contact us at "
+"%(contact_email)s."
+msgstr ""
+"Тапсырысыңыз бойынша сұрақтарыңыз болса, бізге %(contact_email)s мекенжайына"
+" жазыңыз."
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:28
+msgid "Thank you for trusting Maria Flowers."
+msgstr "Maria Flowers-қа сенім артқаныңыз үшін рақмет."
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:30
+msgid "Fresh flowers for every moment."
+msgstr "Әр сәтке арналған балғын гүлдер."
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:32
+msgid "Kind regards,"
+msgstr "Ізгі тілекпен,"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_body.txt:35
+#: home/templates/home/index.html:51 templates/base.html:272
+msgid "Fresh flowers for every moment"
+msgstr "Әр сәтке арналған балғын гүлдер"
+
+#: checkout/templates/checkout/confirmation_emails/confirmation_email_subject.txt:1
+#, python-format
+msgid "Maria Flowers – Order Confirmation #%(number)s"
+msgstr "Maria Flowers — №%(number)s тапсырысты растау"
+
+#: checkout/templates/checkout/submit_review.html:6
+#, python-format
+msgid "Review %(name)s | MariaFlowers"
+msgstr "%(name)s туралы пікір | MariaFlowers"
+
+#: checkout/templates/checkout/submit_review.html:12
+#, python-format
+msgid ""
+"Share your experience with %(name)s by submitting a verified rating, comment"
+" and optional review image."
+msgstr ""
+"%(name)s туралы әсеріңізбен бөлісіңіз: расталған баға қойып, пікір және "
+"қаласаңыз фото қалдырыңыз."
+
+#: checkout/templates/checkout/submit_review.html:42
+msgid "Back to order"
+msgstr "Тапсырысқа оралу"
+
+#: checkout/templates/checkout/submit_review.html:46
+#: products/templates/products/product_detail.html:557
+msgid "Review Product"
+msgstr "Пікір қалдыру"
+
+#: checkout/templates/checkout/submit_review.html:50
+msgid ""
+"Share your experience with this product and help other Maria Flowers "
+"customers."
+msgstr ""
+"Осы тауар туралы әсеріңізбен бөлісіп, Maria Flowers-тың басқа сатып "
+"алушыларына көмектесіңіз."
+
+#: checkout/templates/checkout/submit_review.html:77
+msgid "Product"
+msgstr "Тауар"
+
+#: checkout/templates/checkout/submit_review.html:107
+#: profiles/templates/profiles/profile.html:89
+msgid "Status"
+msgstr "Мәртебесі"
+
+#: checkout/templates/checkout/submit_review.html:128
+msgid "How would you rate this product?"
+msgstr "Бұл тауарды қалай бағалайсыз?"
+
+#: checkout/templates/checkout/submit_review.html:178
+msgid "Maximum 1000 characters"
+msgstr "Ең көбі 1000 таңба"
+
+#: checkout/templates/checkout/submit_review.html:207
+msgid "Upload a JPG, PNG or WebP image."
+msgstr "JPG, PNG немесе WebP пішіміндегі суретті жүктеңіз."
+
+#: checkout/templates/checkout/submit_review.html:232
+msgid "Submit Review"
+msgstr "Пікірді жіберу"
+
+#: checkout/templates/checkout/submit_review.html:242
+#: products/templates/products/add_product.html:53
+#: products/templates/products/edit_product.html:53
+#: templates/allauth/account/logout.html:18
+msgid "Cancel"
+msgstr "Бас тарту"
+
+#: checkout/views.py:75
+msgid ""
+"Sorry, your payment cannot be processed right now. Please try again later."
+msgstr ""
+"Кешіріңіз, қазір төлемді өңдеу мүмкін емес. Кейінірек қайталап көріңіз."
+
+#: checkout/views.py:244 checkout/views.py:383
+msgid "There's nothing in your bag at the moment."
+msgstr "Қазір себетіңізде ештеңе жоқ."
+
+#: checkout/views.py:300
+msgid "Please select a delivery date and time."
+msgstr "Жеткізу күні мен уақытын таңдаңыз."
+
+#: checkout/views.py:332
+msgid ""
+"One of the products in your bag wasn't found in our database. Please call us"
+" for assistance!"
+msgstr ""
+"Себетіңіздегі тауарлардың бірі біздің дерекқордан табылмады. Көмек алу үшін "
+"бізге қоңырау шалыңыз!"
+
+#: checkout/views.py:349
+msgid ""
+"There was a problem reading one of the items in your bag. Please remove it "
+"and add it again."
+msgstr ""
+"Себетіңіздегі тауарлардың бірін оқу мүмкін болмады. Оны жойып, қайта "
+"қосыңыз."
+
+#: checkout/views.py:372
+msgid ""
+"There was an error with your form. Please double-check your information."
+msgstr "Пішінде қате бар. Енгізілген мәліметтерді тексеріңіз."
+
+#: checkout/views.py:532
+#, python-format
+msgid ""
+"Order successfully processed! Your order number is %(number)s. A "
+"confirmation email will be sent to %(email)s."
+msgstr ""
+"Тапсырыс сәтті рәсімделді! Тапсырыс нөміріңіз: %(number)s. Растау хаты "
+"%(email)s мекенжайына жіберіледі."
+
+#: checkout/views.py:573
+msgid "You can review this order after it has been completed."
+msgstr "Бұл тапсырысқа ол орындалғаннан кейін пікір қалдыра аласыз."
+
+#: checkout/views.py:585
+msgid "You have already reviewed this order."
+msgstr "Сіз бұл тапсырысқа пікір қалдырып қойғансыз."
+
+#: checkout/views.py:618
+msgid "A review has already been submitted for this order."
+msgstr "Бұл тапсырысқа пікір бұрын жіберілген."
+
+#: checkout/views.py:631
+msgid "Thank you! Your review has been submitted."
+msgstr "Рақмет! Пікіріңіз жіберілді."
+
+#: checkout/views.py:685
+msgid "Helpful reaction removed."
+msgstr "«Пайдалы» белгісі алынып тасталды."
+
+#: checkout/views.py:694
+msgid "You marked this review as helpful."
+msgstr "Сіз бұл пікірді пайдалы деп белгіледіңіз."
+
+#: home/forms.py:27
+msgid "Your full name"
+msgstr "Толық аты-жөніңіз"
+
+#: home/forms.py:33 templates/base.html:359
+msgid "Your email address"
+msgstr "Электрондық пошта мекенжайыңыз"
+
+#: home/forms.py:39
+msgid "Your phone number"
+msgstr "Телефон нөміріңіз"
+
+#: home/forms.py:52
+msgid "Order number, if applicable"
+msgstr "Тапсырыс нөмірі, бар болса"
+
+#: home/forms.py:59
+msgid "How can we help you?"
+msgstr "Сізге қалай көмектесе аламыз?"
+
+#: home/forms.py:85
+msgid "Enter your email"
+msgstr "E-mail енгізіңіз"
+
+#: home/forms.py:86 templates/base.html:360
+msgid "Email address"
+msgstr "Электрондық пошта мекенжайы"
+
+#: home/models.py:9
+msgid "Order enquiry"
+msgstr "Тапсырыс бойынша сұрақ"
+
+#: home/models.py:10
+msgid "Delivery enquiry"
+msgstr "Жеткізу бойынша сұрақ"
+
+#: home/models.py:11
+msgid "Bouquet enquiry"
+msgstr "Гүлшоқ бойынша сұрақ"
+
+#: home/models.py:12
+msgid "Payment enquiry"
+msgstr "Төлем бойынша сұрақ"
+
+#: home/models.py:13
+msgid "Problem with an order"
+msgstr "Тапсырысқа қатысты мәселе"
+
+#: home/models.py:14
+msgid "Other"
+msgstr "Басқа"
+
+#: home/templates/home/contact.html:6
+msgid "Contact MariaFlowers"
+msgstr "MariaFlowers-пен байланысу"
+
+#: home/templates/home/contact.html:12
+msgid ""
+"Contact Maria Flowers with questions about flower orders, delivery, payments"
+" or customer support."
+msgstr ""
+"Тапсырыстар, жеткізу, төлем немесе тұтынушыларды қолдау бойынша Maria "
+"Flowers-пен байланысыңыз."
+
+#: home/templates/home/contact.html:24
+msgid "WE'RE HERE TO HELP"
+msgstr "БІЗ КӨМЕКТЕСУГЕ ӘРҚАШАН ДАЙЫНБЫЗ"
+
+#: home/templates/home/contact.html:28 templates/base.html:323
+msgid "Contact Us"
+msgstr "Байланыс"
+
+#: home/templates/home/contact.html:32
+msgid ""
+"Have a question about flowers, an order or delivery? Send us a message and "
+"our team will be happy to help."
+msgstr ""
+"Гүлдер, тапсырыс немесе жеткізу туралы сұрағыңыз бар ма? Бізге жазыңыз, "
+"біздің команда қуана көмектеседі."
+
+#: home/templates/home/contact.html:47
+msgid "Location"
+msgstr "Мекенжай"
+
+#: home/templates/home/contact.html:50 templates/base.html:274
+msgid "Almaty, Kazakhstan"
+msgstr "Алматы, Қазақстан"
+
+#: home/templates/home/contact.html:62
+msgid "Phone"
+msgstr "Телефон"
+
+#: home/templates/home/contact.html:79
+msgid "Email"
+msgstr "E-mail"
+
+#: home/templates/home/contact.html:97
+msgid "Send a Message"
+msgstr "Хабарлама жіберу"
+
+#: home/templates/home/contact.html:100
+msgid ""
+"Complete the form below and we will get back to you as soon as possible."
+msgstr ""
+"Төмендегі пішінді толтырыңыз, біз сізге мүмкіндігінше тез жауап береміз."
+
+#: home/templates/home/contact.html:162
+msgid "Subject"
+msgstr "Тақырып"
+
+#: home/templates/home/contact.html:177
+msgid "Order Reference"
+msgstr "Тапсырыс нөмірі"
+
+#: home/templates/home/contact.html:183
+msgid "Optional"
+msgstr "Міндетті емес"
+
+#: home/templates/home/contact.html:201
+msgid "Message"
+msgstr "Хабарлама"
+
+#: home/templates/home/contact.html:225
+msgid "Send Message"
+msgstr "Хабарлама жіберу"
+
+#: home/templates/home/index.html:17 templates/base.html:64
+msgid "MariaFlowers | Fresh Flowers Delivered"
+msgstr "MariaFlowers | Балғын гүлдерді жеткізу"
+
+#: home/templates/home/index.html:23
+msgid ""
+"Discover fresh flowers, beautiful bouquets and gifts for birthdays, "
+"anniversaries, celebrations and meaningful moments at Maria Flowers."
+msgstr ""
+"Maria Flowers-та туған күнге, мерейтойға, мерекелер мен маңызды сәттерге "
+"арналған балғын гүлдерді, әдемі гүлшоқтар мен сыйлықтарды табыңыз."
+
+#: home/templates/home/index.html:55
+msgid "Beautiful bouquets,"
+msgstr "Әдемі гүлшоқтар,"
+
+#: home/templates/home/index.html:56
+msgid "delivered with care"
+msgstr "қамқорлықпен жеткізіледі"
+
+#: home/templates/home/index.html:60
+msgid ""
+"Discover elegant flower arrangements for birthdays, anniversaries, "
+"celebrations and meaningful moments."
+msgstr ""
+"Туған күнге, мерейтойға, мерекелер мен маңызды сәттерге арналған талғампаз "
+"гүл композицияларын ашыңыз."
+
+#: home/templates/home/index.html:70
+msgid "Shop Flowers"
+msgstr "Гүлдерді таңдау"
+
+#: home/templates/home/index.html:77 templates/includes/main-nav.html:150
+msgid "Special Offers"
+msgstr "Арнайы ұсыныстар"
+
+#: home/templates/home/index.html:95
+msgid "Woman holding a bouquet of roses"
+msgstr "Раушан гүлшоғын ұстаған әйел"
+
+#: home/views.py:33
+msgid "Thank you. Your message has been received."
+msgstr "Рақмет. Хабарламаңыз қабылданды."
+
+#: home/views.py:123
+msgid "This email is already subscribed to our newsletter."
+msgstr "Бұл e-mail біздің жаңалықтар таратылымына жазылып қойған."
+
+#: home/views.py:132
+msgid ""
+"Thank you! You have successfully subscribed to the Maria Flowers newsletter."
+msgstr "Рақмет! Сіз Maria Flowers жаңалықтар таратылымына сәтті жазылдыңыз."
+
+#: home/views.py:140
+msgid "Please enter a valid email address."
+msgstr "Дұрыс электрондық пошта мекенжайын енгізіңіз."
+
+#: mariaflowers/settings.py:181
+msgid "English"
+msgstr "Ағылшын"
+
+#: mariaflowers/settings.py:182
+msgid "Russian"
+msgstr "Орыс"
+
+#: mariaflowers/settings.py:183
+msgid "Kazakh"
+msgstr "Қазақ"
+
+#: mariaflowers/third_party_translations.py:20
+msgctxt "field label"
+msgid "Login"
+msgstr "Логин"
+
+#: mariaflowers/third_party_translations.py:21
+msgid "Username can not be used. Please use other username."
+msgstr "Бұл пайдаланушы атын пайдалану мүмкін емес. Басқа атты таңдаңыз."
+
+#: mariaflowers/third_party_translations.py:22
+msgid "Too many failed login attempts. Try again later."
+msgstr "Кіру әрекеттері тым көп сәтсіз болды. Кейінірек қайталап көріңіз."
+
+#: mariaflowers/third_party_translations.py:23
+msgid "A user is already registered with this e-mail address."
+msgstr "Бұл электрондық пошта мекенжайымен пайдаланушы тіркеліп қойған."
+
+#: mariaflowers/third_party_translations.py:24
+#, python-brace-format
+msgid "Password must be a minimum of {0} characters."
+msgstr "Құпиясөз кемінде {0} таңбадан тұруы керек."
+
+#: mariaflowers/third_party_translations.py:25
+msgid "You must type the same password each time."
+msgstr "Құпиясөздер сәйкес болуы керек."
+
+#: mariaflowers/third_party_translations.py:26
+msgid "Password"
+msgstr "Құпиясөз"
+
+#: mariaflowers/third_party_translations.py:27
+msgid "Remember Me"
+msgstr "Мені есте сақтау"
+
+#: mariaflowers/third_party_translations.py:28
+msgid "This account is currently inactive."
+msgstr "Бұл аккаунт қазір белсенді емес."
+
+#: mariaflowers/third_party_translations.py:30
+msgid "The e-mail address and/or password you specified are not correct."
+msgstr "Электрондық пошта мекенжайы және/немесе құпиясөз қате."
+
+#: mariaflowers/third_party_translations.py:33
+msgid "The username and/or password you specified are not correct."
+msgstr "Пайдаланушы аты және/немесе құпиясөз қате."
+
+#: mariaflowers/third_party_translations.py:35
+msgid "E-mail address"
+msgstr "Электрондық пошта мекенжайы"
+
+#: mariaflowers/third_party_translations.py:36
+msgid "E-mail"
+msgstr "E-mail"
+
+#: mariaflowers/third_party_translations.py:37
+msgid "Username"
+msgstr "Пайдаланушы аты"
+
+#: mariaflowers/third_party_translations.py:38
+msgid "Username or e-mail"
+msgstr "Пайдаланушы аты немесе e-mail"
+
+#: mariaflowers/third_party_translations.py:39
+msgid "E-mail (again)"
+msgstr "E-mail (қайтадан)"
+
+#: mariaflowers/third_party_translations.py:40
+msgid "E-mail address confirmation"
+msgstr "Электрондық пошта мекенжайын растау"
+
+#: mariaflowers/third_party_translations.py:41
+msgid "E-mail (optional)"
+msgstr "E-mail (міндетті емес)"
+
+#: mariaflowers/third_party_translations.py:42
+msgid "You must type the same email each time."
+msgstr "Электрондық пошта мекенжайлары сәйкес болуы керек."
+
+#: mariaflowers/third_party_translations.py:43
+msgid "Password (again)"
+msgstr "Құпиясөз (қайтадан)"
+
+#: mariaflowers/third_party_translations.py:45
+msgid "This e-mail address is already associated with this account."
+msgstr ""
+"Бұл электрондық пошта мекенжайы аккаунтыңызға бұрыннан байланыстырылған."
+
+#: mariaflowers/third_party_translations.py:48
+msgid "This e-mail address is already associated with another account."
+msgstr "Бұл электрондық пошта мекенжайы басқа аккаунтқа байланыстырылған."
+
+#: mariaflowers/third_party_translations.py:50
+msgid "Current Password"
+msgstr "Ағымдағы құпиясөз"
+
+#: mariaflowers/third_party_translations.py:51
+msgid "New Password"
+msgstr "Жаңа құпиясөз"
+
+#: mariaflowers/third_party_translations.py:52
+msgid "New Password (again)"
+msgstr "Жаңа құпиясөз (қайтадан)"
+
+#: mariaflowers/third_party_translations.py:53
+msgid "Please type your current password."
+msgstr "Ағымдағы құпиясөзді енгізіңіз."
+
+#: mariaflowers/third_party_translations.py:54
+msgid "The e-mail address is not assigned to any user account"
+msgstr "Бұл электрондық пошта мекенжайы ешбір аккаунтқа байланыстырылмаған"
+
+#: mariaflowers/third_party_translations.py:55
+msgid "The password reset token was invalid."
+msgstr "Құпиясөзді қалпына келтіру сілтемесі жарамсыз."
+
+#: mariaflowers/third_party_translations.py:60
+msgid "This field is required."
+msgstr "Бұл өрісті толтыру міндетті."
+
+#: mariaflowers/third_party_translations.py:61
+msgid "Enter a valid email address."
+msgstr "Дұрыс электрондық пошта мекенжайын енгізіңіз."
+
+#: mariaflowers/third_party_translations.py:62
+msgid "This password is too common."
+msgstr "Бұл құпиясөз тым кең таралған."
+
+#: mariaflowers/third_party_translations.py:63
+msgid "This password is entirely numeric."
+msgstr "Құпиясөз тек сандардан тұрмауы керек."
+
+#: mariaflowers/third_party_translations.py:64
+#, python-format
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "Құпиясөз «%(verbose_name)s» өрісіне тым ұқсас."
+
+#: mariaflowers/third_party_translations.py:66
+#, python-format
+msgid ""
+"This password is too short. It must contain at least %(min_length)d "
+"character."
+msgid_plural ""
+"This password is too short. It must contain at least %(min_length)d "
+"characters."
+msgstr[0] ""
+"Құпиясөз тым қысқа. Ол кемінде %(min_length)d таңбадан тұруы керек."
+msgstr[1] ""
+"Құпиясөз тым қысқа. Ол кемінде %(min_length)d таңбадан тұруы керек."
+
+#: mariaflowers/third_party_translations.py:72
+msgid "username"
+msgstr "пайдаланушы аты"
+
+#: mariaflowers/third_party_translations.py:73
+msgid "email address"
+msgstr "электрондық пошта мекенжайы"
+
+#: mariaflowers/third_party_translations.py:74
+msgid "first name"
+msgstr "аты"
+
+#: mariaflowers/third_party_translations.py:75
+msgid "last name"
+msgstr "тегі"
+
+#: products/forms.py:14
+msgid "Category"
+msgstr "Санат"
+
+#: products/forms.py:15
+msgid "SKU"
+msgstr "Артикул"
+
+#: products/forms.py:16
+msgid "Name"
+msgstr "Атауы"
+
+#: products/forms.py:17
+msgid "Name (Russian)"
+msgstr "Атауы (орыс тілінде)"
+
+#: products/forms.py:18
+msgid "Name (Kazakh)"
+msgstr "Атауы (қазақ тілінде)"
+
+#: products/forms.py:19
+msgid "Description"
+msgstr "Сипаттама"
+
+#: products/forms.py:20
+msgid "Description (Russian)"
+msgstr "Сипаттама (орыс тілінде)"
+
+#: products/forms.py:21
+msgid "Description (Kazakh)"
+msgstr "Сипаттама (қазақ тілінде)"
+
+#: products/forms.py:22
+msgid "Has sizes"
+msgstr "Өлшемдері бар"
+
+#: products/forms.py:23
+msgid "Allows greeting message"
+msgstr "Тілек қосуға болады"
+
+#: products/forms.py:25
+msgid "Rating"
+msgstr "Рейтинг"
+
+#: products/forms.py:26
+msgid "Image URL"
+msgstr "Сурет URL-і"
+
+#: products/forms.py:27
+msgid "Included flower count"
+msgstr "Гүлшоқтағы гүлдер саны"
+
+#: products/forms.py:28
+msgid "Extra flower price"
+msgstr "Қосымша гүлдің бағасы"
+
+#: products/forms.py:29
+msgid "Max extra flowers"
+msgstr "Қосымша гүлдердің ең көп саны"
+
+#: products/forms.py:33
+msgid "Allow customers to add a personalised message to this product"
+msgstr "Сатып алушыларға осы тауарға жеке тілек қосуға рұқсат беру"
+
+#: products/forms.py:37
+msgid "Number of flowers included in the bouquet"
+msgstr "Гүлшоқтағы гүлдер саны"
+
+#: products/forms.py:39
+msgid "Price for each additional flower"
+msgstr "Әр қосымша гүлдің бағасы"
+
+#: products/forms.py:40
+msgid "Maximum number of additional flowers"
+msgstr "Қосымша гүлдердің ең көп саны"
+
+#: products/forms.py:44
+msgid "Image"
+msgstr "Сурет"
+
+#: products/templates/products/add_product.html:6
+msgid "Add Product | MariaFlowers Admin"
+msgstr "Тауар қосу | MariaFlowers Admin"
+
+#: products/templates/products/add_product.html:12
+msgid ""
+"Maria Flowers administration page for adding a new product to the catalogue."
+msgstr "Каталогқа жаңа тауар қосуға арналған Maria Flowers әкімшілік беті."
+
+#: products/templates/products/add_product.html:35
+#: products/templates/products/edit_product.html:35 templates/base.html:150
+#: templates/includes/mobile-top-header.html:86
+msgid "Product Management"
+msgstr "Тауарларды басқару"
+
+#: products/templates/products/add_product.html:36
+msgid "Add a Product"
+msgstr "Тауар қосу"
+
+#: products/templates/products/add_product.html:54
+msgid "Add Product"
+msgstr "Тауар қосу"
+
+#: products/templates/products/add_product.html:70
+#: products/templates/products/edit_product.html:70
+msgid "Image will be set to:"
+msgstr "Орнатылатын сурет:"
+
+#: products/templates/products/custom_widget_templates/custom_clearable_file_input.html:16
+msgid "Select Image"
+msgstr "Суретті таңдау"
+
+#: products/templates/products/delete_product.html:12
+msgid "Delete Product"
+msgstr "Тауарды жою"
+
+#: products/templates/products/delete_product.html:17
+#, python-format
+msgid "Are you sure you want to delete <strong>%(name)s</strong>?"
+msgstr "<strong>%(name)s</strong> тауарын шынымен жойғыңыз келе ме?"
+
+#: products/templates/products/delete_product.html:22
+#: templates/allauth/account/email.html:45
+msgid "Warning:"
+msgstr "Назар аударыңыз:"
+
+#: products/templates/products/delete_product.html:23
+msgid ""
+"If you select <strong>Yes, Delete Permanently</strong>, this product will be"
+" permanently deleted and cannot be recovered."
+msgstr ""
+"<strong>Иә, біржола жою</strong> батырмасын таңдасаңыз, бұл тауар біржола "
+"жойылады және оны қалпына келтіру мүмкін болмайды."
+
+#: products/templates/products/delete_product.html:39
+msgid "No, Cancel"
+msgstr "Жоқ, бас тарту"
+
+#: products/templates/products/delete_product.html:46
+msgid "Yes, Delete Permanently"
+msgstr "Иә, біржола жою"
+
+#: products/templates/products/edit_product.html:6
+#, python-format
+msgid "Edit %(name)s | MariaFlowers Admin"
+msgstr "%(name)s өңдеу | MariaFlowers Admin"
+
+#: products/templates/products/edit_product.html:12
+msgid ""
+"Maria Flowers administration page for editing an existing product in the "
+"catalogue."
+msgstr "Каталогтағы тауарды өңдеуге арналған Maria Flowers әкімшілік беті."
+
+#: products/templates/products/edit_product.html:36
+msgid "Edit a Product"
+msgstr "Тауарды өңдеу"
+
+#: products/templates/products/edit_product.html:54
+msgid "Update Product"
+msgstr "Тауарды сақтау"
+
+#: products/templates/products/product_detail.html:70
+msgid "Base price:"
+msgstr "Негізгі бағасы:"
+
+#: products/templates/products/product_detail.html:92
+#: products/templates/products/products.html:247
+msgid "No Rating"
+msgstr "Бағасы жоқ"
+
+#: products/templates/products/product_detail.html:99
+#: products/templates/products/products.html:256
+msgid "Edit"
+msgstr "Өңдеу"
+
+#: products/templates/products/product_detail.html:106
+#: products/templates/products/products.html:263
+msgid "Delete"
+msgstr "Жою"
+
+#: products/templates/products/product_detail.html:158
+msgid "Delivery date"
+msgstr "Жеткізу күні"
+
+#: products/templates/products/product_detail.html:177
+msgid "Delivery time"
+msgstr "Жеткізу уақыты"
+
+#: products/templates/products/product_detail.html:191
+msgid "Select a time"
+msgstr "Уақытты таңдаңыз"
+
+#: products/templates/products/product_detail.html:224
+msgid "Earliest available date:"
+msgstr "Ең жақын қолжетімді күн:"
+
+#: products/templates/products/product_detail.html:238
+msgid "Please note:"
+msgstr "Назар аударыңыз:"
+
+#: products/templates/products/product_detail.html:253
+msgid "Flowers included:"
+msgstr "Гүлшоқтағы гүлдер:"
+
+#: products/templates/products/product_detail.html:259
+msgid "Price for one additional flower:"
+msgstr "Бір қосымша гүлдің бағасы:"
+
+#: products/templates/products/product_detail.html:266
+msgid "Additional flowers price:"
+msgstr "Қосымша гүлдердің бағасы:"
+
+#: products/templates/products/product_detail.html:276
+msgid "Optional additional flowers:"
+msgstr "Қосымша гүлдер (қалауыңыз бойынша):"
+
+#: products/templates/products/product_detail.html:288
+msgid "Remove one additional flower"
+msgstr "Бір қосымша гүлді алып тастау"
+
+#: products/templates/products/product_detail.html:315
+msgid "Add one additional flower"
+msgstr "Бір қосымша гүл қосу"
+
+#: products/templates/products/product_detail.html:359
+msgid "Add your message"
+msgstr "Тілегіңізді жазыңыз"
+
+#: products/templates/products/product_detail.html:365
+msgid "(optional)"
+msgstr "(міндетті емес)"
+
+#: products/templates/products/product_detail.html:371
+#: products/templates/products/product_detail.html:374
+msgid "characters"
+msgstr "таңба"
+
+#: products/templates/products/product_detail.html:384
+msgid "Write your message here..."
+msgstr "Тілегіңізді осында жазыңыз..."
+
+#: products/templates/products/product_detail.html:395
+msgid ""
+"Your message will be printed inside the card and included with your order."
+msgstr "Тілегіңіз ашықхатқа басылып, тапсырысыңызға қоса беріледі."
+
+#: products/templates/products/product_detail.html:413
+msgid "Quantity:"
+msgstr "Саны:"
+
+#: products/templates/products/product_detail.html:466
+msgid "Product total:"
+msgstr "Тауар құны:"
+
+#: products/templates/products/product_detail.html:468
+msgid "Customised bouquet price:"
+msgstr "Толықтырылған гүлшоқ құны:"
+
+#: products/templates/products/product_detail.html:499
+msgid "Add to Bag"
+msgstr "Себетке қосу"
+
+#: products/templates/products/product_detail.html:547
+msgid "Customer Reviews"
+msgstr "Сатып алушылардың пікірлері"
+
+#: products/templates/products/product_detail.html:596
+#, python-format
+msgid "Customer review for %(name)s"
+msgstr "Сатып алушының %(name)s туралы пікірі"
+
+#: products/templates/products/product_detail.html:617
+msgid "Helpful"
+msgstr "Пайдалы"
+
+#: products/templates/products/product_detail.html:624
+#, python-format
+msgid "%(counter)s person found this helpful"
+msgid_plural "%(counter)s people found this helpful"
+msgstr[0] "%(counter)s адам бұл пікірді пайдалы деп санайды"
+msgstr[1] "%(counter)s адам бұл пікірді пайдалы деп санайды"
+
+#: products/templates/products/product_detail.html:641
+msgid "No reviews yet"
+msgstr "Әзірге пікірлер жоқ"
+
+#: products/templates/products/product_detail.html:645
+msgid "Be the first customer to review this product."
+msgstr "Бұл тауар туралы бірінші болып пікір қалдырыңыз."
+
+#: products/templates/products/product_detail.html:650
+msgid ""
+"Reviews are available only for customers who have purchased this product and"
+" whose delivery has been completed."
+msgstr ""
+"Пікірді тек осы тауарды сатып алып, жеткізуді алған сатып алушылар ғана "
+"қалдыра алады."
+
+#: products/templates/products/product_detail.html:656
+msgid ""
+"Sign in to your account. Only registered customers who have purchased this "
+"product and received a completed delivery can leave a review."
+msgstr ""
+"Аккаунтыңызға кіріңіз. Пікірді тек осы тауарды сатып алып, жеткізуді алған "
+"тіркелген сатып алушылар ғана қалдыра алады."
+
+#: products/templates/products/product_detail.html:666
+#: templates/allauth/account/login.html:6
+#: templates/allauth/account/login.html:11
+#: templates/allauth/account/login.html:45
+msgid "Sign In"
+msgstr "Кіру"
+
+#: products/templates/products/products.html:8
+msgid ""
+"Browse fresh roses, lilies, peonies, mixed bouquets and gifts from Maria "
+"Flowers."
+msgstr ""
+"Maria Flowers-тан балғын раушандар, лалагүлдер, пиондар, аралас гүлшоқтар "
+"мен сыйлықтар."
+
+#: products/templates/products/products.html:13
+msgid "Flowers & Bouquets | MariaFlowers"
+msgstr "Гүлдер мен гүлшоқтар | MariaFlowers"
+
+#: products/templates/products/products.html:29
+msgid "Products"
+msgstr "Тауарлар"
+
+#: products/templates/products/products.html:72
+msgid "Sort by..."
+msgstr "Сұрыптау..."
+
+#: products/templates/products/products.html:81
+msgid "Price (low to high)"
+msgstr "Бағасы (өсу бойынша)"
+
+#: products/templates/products/products.html:90
+msgid "Price (high to low)"
+msgstr "Бағасы (кему бойынша)"
+
+#: products/templates/products/products.html:99
+msgid "Rating (low to high)"
+msgstr "Рейтинг (өсу бойынша)"
+
+#: products/templates/products/products.html:108
+msgid "Rating (high to low)"
+msgstr "Рейтинг (кему бойынша)"
+
+#: products/templates/products/products.html:117
+msgid "Name (A-Z)"
+msgstr "Атауы (А–Я)"
+
+#: products/templates/products/products.html:126
+msgid "Name (Z-A)"
+msgstr "Атауы (Я–А)"
+
+#: products/templates/products/products.html:135
+msgid "Category (A-Z)"
+msgstr "Санат (А–Я)"
+
+#: products/templates/products/products.html:144
+msgid "Category (Z-A)"
+msgstr "Санат (Я–А)"
+
+#: products/templates/products/products.html:155
+msgid "Products Home"
+msgstr "Барлық тауарлар"
+
+#: products/templates/products/products.html:161
+#, python-format
+msgid "%(counter)s Product"
+msgid_plural "%(counter)s Products"
+msgstr[0] "%(counter)s тауар"
+msgstr[1] "%(counter)s тауар"
+
+#: products/templates/products/products.html:164
+msgid "found for"
+msgstr "сұрау бойынша табылды:"
+
+#: products/views.py:69
+msgid "You didn't enter any search criteria!"
+msgstr "Сіз іздеу шартын енгізбедіңіз!"
+
+#: products/views.py:163 products/views.py:218 products/views.py:287
+msgid "Sorry, only store owners can do that."
+msgstr "Кешіріңіз, бұл тек дүкен иелеріне қолжетімді."
+
+#: products/views.py:178
+msgid "Successfully added product!"
+msgstr "Тауар сәтті қосылды!"
+
+#: products/views.py:191
+msgid "Failed to add product. Please ensure the form is valid."
+msgstr "Тауарды қосу мүмкін болмады. Пішіннің дұрыс толтырылғанын тексеріңіз."
+
+#: products/views.py:239
+msgid "Successfully updated product!"
+msgstr "Тауар сәтті жаңартылды!"
+
+#: products/views.py:252
+msgid "Failed to update product. Please ensure the form is valid."
+msgstr ""
+"Тауарды жаңарту мүмкін болмады. Пішіннің дұрыс толтырылғанын тексеріңіз."
+
+#: products/views.py:263
+#, python-format
+msgid "You are editing %(name)s"
+msgstr "Сіз %(name)s тауарын өңдеп жатырсыз"
+
+#: products/views.py:303
+#, python-format
+msgid "%(name)s was permanently deleted!"
+msgstr "%(name)s біржола жойылды!"
+
+#: products/widgets.py:7
+msgid "Current Image"
+msgstr "Ағымдағы сурет"
+
+#: profiles/templates/profiles/profile.html:6
+msgid "My Profile | MariaFlowers"
+msgstr "Менің профилім | MariaFlowers"
+
+#: profiles/templates/profiles/profile.html:12
+msgid ""
+"Manage your Maria Flowers profile, update saved delivery information and "
+"view your previous orders and reviews."
+msgstr ""
+"Maria Flowers профиліңізді басқарыңыз, сақталған жеткізу мәліметтерін "
+"жаңартыңыз және бұрынғы тапсырыстар мен пікірлерді қараңыз."
+
+#: profiles/templates/profiles/profile.html:45 templates/base.html:152
+#: templates/includes/mobile-top-header.html:91
+msgid "My Profile"
+msgstr "Менің профилім"
+
+#: profiles/templates/profiles/profile.html:55
+msgid "Default Delivery Information"
+msgstr "Әдепкі жеткізу мәліметтері"
+
+#: profiles/templates/profiles/profile.html:71
+msgid "Update Information"
+msgstr "Мәліметтерді сақтау"
+
+#: profiles/templates/profiles/profile.html:78
+msgid "Order History"
+msgstr "Тапсырыстар тарихы"
+
+#: profiles/templates/profiles/profile.html:86
+msgid "Date"
+msgstr "Күні"
+
+#: profiles/templates/profiles/profile.html:87
+msgid "Items"
+msgstr "Тауарлар"
+
+#: profiles/templates/profiles/profile.html:115
+msgid "Size"
+msgstr "Өлшемі"
+
+#: profiles/templates/profiles/profile.html:137
+msgid "Greeting message:"
+msgstr "Ашықхат мәтіні:"
+
+#: profiles/templates/profiles/profile.html:153
+msgid "Review product"
+msgstr "Пікір қалдыру"
+
+#: profiles/templates/profiles/profile.html:170
+msgid "Reviewed"
+msgstr "Пікір қалдырылды"
+
+#: profiles/templates/profiles/profile.html:176
+msgid "Review unavailable"
+msgstr "Пікір қолжетімсіз"
+
+#: profiles/templates/profiles/profile.html:180
+msgid "Available after completion"
+msgstr "Орындалғаннан кейін қолжетімді"
+
+#: profiles/templates/profiles/profile.html:201
+msgid "You have no previous orders."
+msgstr "Сізде әзірге тапсырыстар жоқ."
+
+#: profiles/views.py:31
+msgid "Profile updated successfully"
+msgstr "Профиль сәтті жаңартылды"
+
+#: profiles/views.py:36
+msgid "Update failed. Please ensure the form is valid."
+msgstr ""
+"Профильді жаңарту мүмкін болмады. Пішіннің дұрыс толтырылғанын тексеріңіз."
+
+#: profiles/views.py:71
+#, python-format
+msgid ""
+"This is a past confirmation for order number %(number)s. A confirmation "
+"email was sent on the order date."
+msgstr ""
+"Бұл №%(number)s бұрынғы тапсырыстың растауы. Растау хаты тапсырыс күні "
+"жіберілген."
+
+#: templates/allauth/account/account_inactive.html:5
+#: templates/allauth/account/account_inactive.html:9
+msgid "Account Inactive"
+msgstr "Аккаунт белсенді емес"
+
+#: templates/allauth/account/account_inactive.html:12
+msgid "This account is inactive."
+msgstr "Бұл аккаунт белсенді емес."
+
+#: templates/allauth/account/base.html:5
+#: templates/allauth/account/email.html:5
+msgid "Account"
+msgstr "Аккаунт"
+
+#: templates/allauth/account/base.html:11
+msgid ""
+"Manage your Maria Flowers account, sign in, register or update your account "
+"security settings."
+msgstr ""
+"Maria Flowers аккаунтыңызды басқарыңыз: кіру, тіркелу және қауіпсіздік "
+"баптаулары."
+
+#: templates/allauth/account/email.html:9
+msgid "E-mail Addresses"
+msgstr "Электрондық пошта мекенжайлары"
+
+#: templates/allauth/account/email.html:12
+msgid "The following e-mail addresses are associated with your account:"
+msgstr ""
+"Аккаунтыңызбен келесі электрондық пошта мекенжайлары байланыстырылған:"
+
+#: templates/allauth/account/email.html:26
+msgid "Verified"
+msgstr "Расталған"
+
+#: templates/allauth/account/email.html:28
+msgid "Unverified"
+msgstr "Расталмаған"
+
+#: templates/allauth/account/email.html:30
+msgid "Primary"
+msgstr "Негізгі"
+
+#: templates/allauth/account/email.html:36
+msgid "Make Primary"
+msgstr "Негізгі ету"
+
+#: templates/allauth/account/email.html:37
+msgid "Re-send Verification"
+msgstr "Растауды қайта жіберу"
+
+#: templates/allauth/account/email.html:45
+msgid ""
+"You currently do not have any e-mail address set up. You should really add "
+"an e-mail address so you can receive notifications, reset your password, "
+"etc."
+msgstr ""
+"Сізде электрондық пошта мекенжайы көрсетілмеген. Хабарламалар алу, "
+"құпиясөзді қалпына келтіру және т.б. үшін мекенжай қосыңыз."
+
+#: templates/allauth/account/email.html:50
+msgid "Add E-mail Address"
+msgstr "Электрондық пошта мекенжайын қосу"
+
+#: templates/allauth/account/email.html:55
+msgid "Add E-mail"
+msgstr "E-mail қосу"
+
+#: templates/allauth/account/email.html:64
+msgid "Do you really want to remove the selected e-mail address?"
+msgstr "Таңдалған электрондық пошта мекенжайын шынымен жойғыңыз келе ме?"
+
+#: templates/allauth/account/email/base_message.txt:1
+#, python-format
+msgid "Hello from %(site_name)s!"
+msgstr "%(site_name)s сізге сәлем жолдайды!"
+
+#: templates/allauth/account/email/base_message.txt:5
+#, python-format
+msgid ""
+"Thank you for using %(site_name)s!\n"
+"%(site_domain)s"
+msgstr ""
+"%(site_name)s қызметін пайдаланғаныңыз үшін рақмет!\n"
+"%(site_domain)s"
+
+#: templates/allauth/account/email/email_confirmation_message.txt:5
+#, python-format
+msgid ""
+"You're receiving this e-mail because user %(user_display)s has given your e-mail address to register an account on %(site_domain)s.\n"
+"\n"
+"To confirm this is correct, go to %(activate_url)s"
+msgstr ""
+"Сіз бұл хатты %(user_display)s пайдаланушысы %(site_domain)s сайтында тіркелу кезінде сіздің электрондық пошта мекенжайыңызды көрсеткендіктен алдыңыз.\n"
+"\n"
+"Растау үшін мына сілтемеге өтіңіз: %(activate_url)s"
+
+#: templates/allauth/account/email/email_confirmation_subject.txt:3
+msgid "Please Confirm Your E-mail Address"
+msgstr "Электрондық пошта мекенжайыңызды растаңыз"
+
+#: templates/allauth/account/email/password_reset_key_message.txt:4
+msgid ""
+"You're receiving this e-mail because you or someone else has requested a password for your user account.\n"
+"It can be safely ignored if you did not request a password reset. Click the link below to reset your password."
+msgstr ""
+"Сіз бұл хатты сіз немесе басқа біреу аккаунтыңыздың құпиясөзін қалпына келтіруді сұрағандықтан алдыңыз.\n"
+"Егер сіз құпиясөзді қалпына келтіруді сұрамасаңыз, бұл хатты елемеуге болады. Құпиясөзді қалпына келтіру үшін төмендегі сілтемеге өтіңіз."
+
+#: templates/allauth/account/email/password_reset_key_message.txt:9
+#, python-format
+msgid "In case you forgot, your username is %(username)s."
+msgstr "Ұмытып қалсаңыз: пайдаланушы атыңыз — %(username)s."
+
+#: templates/allauth/account/email/password_reset_key_subject.txt:3
+#: templates/allauth/account/email/unknown_account_subject.txt:3
+msgid "Password Reset E-mail"
+msgstr "Құпиясөзді қалпына келтіру"
+
+#: templates/allauth/account/email/unknown_account_message.txt:4
+#, python-format
+msgid ""
+"You are receiving this e-mail because you or someone else has requested a\n"
+"password for your user account. However, we do not have any record of a user\n"
+"with email %(email)s in our database.\n"
+"\n"
+"This mail can be safely ignored if you did not request a password reset.\n"
+"\n"
+"If it was you, you can sign up for an account using the link below."
+msgstr ""
+"Сіз бұл хатты сіз немесе басқа біреу аккаунт құпиясөзін\n"
+"сұрағандықтан алдыңыз. Алайда біздің дерекқорда\n"
+"%(email)s мекенжайы бар пайдаланушы жоқ.\n"
+"\n"
+"Егер сіз құпиясөзді қалпына келтіруді сұрамасаңыз, бұл хатты елемеуге болады.\n"
+"\n"
+"Егер бұл сіз болсаңыз, төмендегі сілтеме арқылы тіркеле аласыз."
+
+#: templates/allauth/account/email_confirm.html:6
+#: templates/allauth/account/email_confirm.html:11
+msgid "Confirm E-mail Address"
+msgstr "Электрондық пошта мекенжайын растау"
+
+#: templates/allauth/account/email_confirm.html:18
+#, python-format
+msgid ""
+"Please confirm that <a href=\"mailto:%(email)s\">%(email)s</a> is an e-mail "
+"address for user %(user_display)s."
+msgstr ""
+"<a href=\"mailto:%(email)s\">%(email)s</a> мекенжайы %(user_display)s "
+"пайдаланушысына тиесілі екенін растаңыз."
+
+#: templates/allauth/account/email_confirm.html:22
+msgid "Confirm"
+msgstr "Растау"
+
+#: templates/allauth/account/email_confirm.html:29
+#, python-format
+msgid ""
+"This e-mail confirmation link expired or is invalid. Please <a "
+"href=\"%(email_url)s\">issue a new e-mail confirmation request</a>."
+msgstr ""
+"Растау сілтемесінің мерзімі өткен немесе ол жарамсыз. <a "
+"href=\"%(email_url)s\">Жаңа растау хатын сұраңыз</a>."
+
+#: templates/allauth/account/login.html:17
+#, python-format
+msgid ""
+"Please sign in with one\n"
+"of your existing third party accounts. Or, <a href=\"%(signup_url)s\">sign up</a>\n"
+"for a %(site_name)s account and sign in below:"
+msgstr ""
+"Әлеуметтік желідегі\n"
+"аккаунтыңыз арқылы кіріңіз. Немесе %(site_name)s сайтында\n"
+"<a href=\"%(signup_url)s\">тіркеліп</a>, төменде кіріңіз:"
+
+#: templates/allauth/account/login.html:34
+#, python-format
+msgid ""
+"If you have not created an account yet, then please\n"
+"<a href=\"%(signup_url)s\">sign up</a> first."
+msgstr ""
+"Әлі аккаунтыңыз болмаса,\n"
+"алдымен <a href=\"%(signup_url)s\">тіркеліңіз</a>."
+
+#: templates/allauth/account/login.html:44 templates/includes/main-nav.html:12
+msgid "Home"
+msgstr "Басты бет"
+
+#: templates/allauth/account/login.html:47
+msgid "Forgot Password?"
+msgstr "Құпиясөзді ұмыттыңыз ба?"
+
+#: templates/allauth/account/logout.html:5
+#: templates/allauth/account/logout.html:9
+#: templates/allauth/account/logout.html:19
+msgid "Sign Out"
+msgstr "Шығу"
+
+#: templates/allauth/account/logout.html:11
+msgid "Are you sure you want to sign out?"
+msgstr "Шынымен шыққыңыз келе ме?"
+
+#: templates/allauth/account/messages/cannot_delete_primary_email.txt:2
+#, python-format
+msgid "You cannot remove your primary e-mail address (%(email)s)."
+msgstr "Негізгі электрондық пошта мекенжайын (%(email)s) жою мүмкін емес."
+
+#: templates/allauth/account/messages/email_confirmation_sent.txt:2
+#, python-format
+msgid "Confirmation e-mail sent to %(email)s."
+msgstr "Растау хаты %(email)s мекенжайына жіберілді."
+
+#: templates/allauth/account/messages/email_confirmed.txt:2
+#, python-format
+msgid "You have confirmed %(email)s."
+msgstr "%(email)s мекенжайы расталды."
+
+#: templates/allauth/account/messages/email_deleted.txt:2
+#, python-format
+msgid "Removed e-mail address %(email)s."
+msgstr "%(email)s электрондық пошта мекенжайы жойылды."
+
+#: templates/allauth/account/messages/logged_in.txt:4
+#, python-format
+msgid "Successfully signed in as %(name)s."
+msgstr "Сіз %(name)s ретінде кірдіңіз."
+
+#: templates/allauth/account/messages/logged_out.txt:2
+msgid "You have signed out."
+msgstr "Сіз аккаунттан шықтыңыз."
+
+#: templates/allauth/account/messages/password_changed.txt:2
+msgid "Password successfully changed."
+msgstr "Құпиясөз сәтті өзгертілді."
+
+#: templates/allauth/account/messages/password_set.txt:2
+msgid "Password successfully set."
+msgstr "Құпиясөз сәтті орнатылды."
+
+#: templates/allauth/account/messages/primary_email_set.txt:2
+msgid "Primary e-mail address set."
+msgstr "Негізгі электрондық пошта мекенжайы орнатылды."
+
+#: templates/allauth/account/messages/unverified_primary_email.txt:2
+msgid "Your primary e-mail address must be verified."
+msgstr "Негізгі электрондық пошта мекенжайыңыз расталуы керек."
+
+#: templates/allauth/account/password_change.html:5
+#: templates/allauth/account/password_change.html:9
+#: templates/allauth/account/password_change.html:16
+#: templates/allauth/account/password_reset_from_key.html:4
+#: templates/allauth/account/password_reset_from_key.html:8
+#: templates/allauth/account/password_reset_from_key_done.html:4
+#: templates/allauth/account/password_reset_from_key_done.html:8
+msgid "Change Password"
+msgstr "Құпиясөзді өзгерту"
+
+#: templates/allauth/account/password_change.html:15
+#: templates/allauth/account/password_reset.html:22
+#: templates/allauth/account/password_reset_from_key.html:19
+#: templates/allauth/account/signup.html:20
+msgid "Back to Login"
+msgstr "Кіру бетіне оралу"
+
+#: templates/allauth/account/password_reset.html:6
+#: templates/allauth/account/password_reset.html:11
+#: templates/allauth/account/password_reset_done.html:6
+#: templates/allauth/account/password_reset_done.html:10
+msgid "Password Reset"
+msgstr "Құпиясөзді қалпына келтіру"
+
+#: templates/allauth/account/password_reset.html:17
+msgid ""
+"Forgotten your password? Enter your e-mail address below, and we'll send you"
+" an e-mail allowing you to reset it."
+msgstr ""
+"Құпиясөзді ұмыттыңыз ба? Төменде электрондық пошта мекенжайыңызды енгізіңіз,"
+" біз құпиясөзді қалпына келтіру хатын жібереміз."
+
+#: templates/allauth/account/password_reset.html:23
+msgid "Reset My Password"
+msgstr "Құпиясөзді қалпына келтіру"
+
+#: templates/allauth/account/password_reset.html:26
+msgid "Please contact us if you have any trouble resetting your password."
+msgstr "Құпиясөзді қалпына келтіруде қиындық туындаса, бізбен хабарласыңыз."
+
+#: templates/allauth/account/password_reset_done.html:17
+msgid ""
+"We have sent you an e-mail. Please contact us if you do not receive it "
+"within a few minutes."
+msgstr ""
+"Біз сізге хат жібердік. Ол бірнеше минут ішінде келмесе, бізбен "
+"хабарласыңыз."
+
+#: templates/allauth/account/password_reset_from_key.html:8
+msgid "Bad Token"
+msgstr "Жарамсыз сілтеме"
+
+#: templates/allauth/account/password_reset_from_key.html:13
+#, python-format
+msgid ""
+"The password reset link was invalid, possibly because it has already been "
+"used.  Please request a <a href=\"%(passwd_reset_url)s\">new password "
+"reset</a>."
+msgstr ""
+"Құпиясөзді қалпына келтіру сілтемесі жарамсыз, мүмкін ол бұрын "
+"пайдаланылған. <a href=\"%(passwd_reset_url)s\">Құпиясөзді қалпына келтіруді"
+" қайта сұраңыз</a>."
+
+#: templates/allauth/account/password_reset_from_key.html:20
+msgid "change password"
+msgstr "құпиясөзді өзгерту"
+
+#: templates/allauth/account/password_reset_from_key.html:23
+#: templates/allauth/account/password_reset_from_key_done.html:10
+msgid "Your password is now changed."
+msgstr "Құпиясөзіңіз өзгертілді."
+
+#: templates/allauth/account/password_set.html:5
+#: templates/allauth/account/password_set.html:9
+#: templates/allauth/account/password_set.html:15
+msgid "Set Password"
+msgstr "Құпиясөз орнату"
+
+#: templates/allauth/account/signup.html:5
+#: templates/allauth/socialaccount/signup.html:5
+msgid "Signup"
+msgstr "Тіркелу"
+
+#: templates/allauth/account/signup.html:9
+#: templates/allauth/account/signup.html:21
+#: templates/allauth/socialaccount/signup.html:8
+#: templates/allauth/socialaccount/signup.html:19
+msgid "Sign Up"
+msgstr "Тіркелу"
+
+#: templates/allauth/account/signup.html:12
+#, python-format
+msgid ""
+"Already have an account? Then please <a href=\"%(login_url)s\">sign in</a>."
+msgstr "Аккаунтыңыз бар ма? Онда <a href=\"%(login_url)s\">кіріңіз</a>."
+
+#: templates/allauth/account/signup_closed.html:5
+#: templates/allauth/account/signup_closed.html:9
+msgid "Sign Up Closed"
+msgstr "Тіркелу жабық"
+
+#: templates/allauth/account/signup_closed.html:12
+msgid "We are sorry, but the sign up is currently closed."
+msgstr "Кешіріңіз, қазір тіркелу жабық."
+
+#: templates/allauth/account/snippets/already_logged_in.html:5
+msgid "Note"
+msgstr "Ескерту"
+
+#: templates/allauth/account/snippets/already_logged_in.html:5
+#, python-format
+msgid "you are already logged in as %(user_display)s."
+msgstr "сіз %(user_display)s ретінде кіріп тұрсыз."
+
+#: templates/allauth/account/verification_sent.html:5
+#: templates/allauth/account/verification_sent.html:9
+#: templates/allauth/account/verified_email_required.html:5
+#: templates/allauth/account/verified_email_required.html:9
+msgid "Verify Your E-mail Address"
+msgstr "Электрондық пошта мекенжайыңызды растаңыз"
+
+#: templates/allauth/account/verification_sent.html:12
+msgid ""
+"We have sent an e-mail to you for verification. Follow the link provided to "
+"finalize the signup process. Please contact us if you do not receive it "
+"within a few minutes."
+msgstr ""
+"Біз сізге растау хатын жібердік. Тіркелуді аяқтау үшін хаттағы сілтемеге "
+"өтіңіз. Хат бірнеше минут ішінде келмесе, бізбен хабарласыңыз."
+
+#: templates/allauth/account/verified_email_required.html:14
+msgid ""
+"This part of the site requires us to verify that\n"
+"you are who you claim to be. For this purpose, we require that you\n"
+"verify ownership of your e-mail address. "
+msgstr ""
+"Сайттың бұл бөліміне кіру үшін\n"
+"сіздің шынымен сіз екеніңізді тексеруіміз керек. Ол үшін\n"
+"электрондық пошта мекенжайы сізге тиесілі екенін растауыңыз қажет. "
+
+#: templates/allauth/account/verified_email_required.html:18
+msgid ""
+"We have sent an e-mail to you for\n"
+"verification. Please click on the link inside this e-mail. Please\n"
+"contact us if you do not receive it within a few minutes."
+msgstr ""
+"Біз сізге растау хатын\n"
+"жібердік. Хаттағы сілтемеге өтіңіз.\n"
+"Хат бірнеше минут ішінде келмесе, бізбен хабарласыңыз."
+
+#: templates/allauth/account/verified_email_required.html:22
+#, python-format
+msgid ""
+"<strong>Note:</strong> you can still <a href=\"%(email_url)s\">change your "
+"e-mail address</a>."
+msgstr ""
+"<strong>Ескерту:</strong> сіз әлі де <a href=\"%(email_url)s\">электрондық "
+"пошта мекенжайыңызды өзгерте аласыз</a>."
+
+#: templates/allauth/socialaccount/authentication_error.html:5
+#: templates/allauth/socialaccount/authentication_error.html:8
+msgid "Social Network Login Failure"
+msgstr "Әлеуметтік желі арқылы кіру қатесі"
+
+#: templates/allauth/socialaccount/authentication_error.html:10
+msgid ""
+"An error occurred while attempting to login via your social network account."
+msgstr "Әлеуметтік желі аккаунты арқылы кіру кезінде қате пайда болды."
+
+#: templates/allauth/socialaccount/connections.html:5
+#: templates/allauth/socialaccount/connections.html:8
+msgid "Account Connections"
+msgstr "Байланыстырылған аккаунттар"
+
+#: templates/allauth/socialaccount/connections.html:11
+msgid ""
+"You can sign in to your account using any of the following third party "
+"accounts:"
+msgstr ""
+"Аккаунтыңызға келесі әлеуметтік желі аккаунттарының кез келгені арқылы кіре "
+"аласыз:"
+
+#: templates/allauth/socialaccount/connections.html:43
+msgid ""
+"You currently have no social network accounts connected to this account."
+msgstr "Бұл аккаунтқа бірде-бір әлеуметтік желі аккаунты байланыстырылмаған."
+
+#: templates/allauth/socialaccount/connections.html:46
+msgid "Add a 3rd Party Account"
+msgstr "Әлеуметтік желі аккаунтын қосу"
+
+#: templates/allauth/socialaccount/login.html:6
+#, python-format
+msgid "Connect %(provider)s"
+msgstr "%(provider)s қосу"
+
+#: templates/allauth/socialaccount/login.html:8
+#, python-format
+msgid "You are about to connect a new third party account from %(provider)s."
+msgstr "Сіз жаңа %(provider)s аккаунтын қосқалы жатырсыз."
+
+#: templates/allauth/socialaccount/login.html:10
+#, python-format
+msgid "Sign In Via %(provider)s"
+msgstr "%(provider)s арқылы кіру"
+
+#: templates/allauth/socialaccount/login.html:12
+#, python-format
+msgid ""
+"You are about to sign in using a third party account from %(provider)s."
+msgstr "Сіз %(provider)s аккаунты арқылы кіргелі жатырсыз."
+
+#: templates/allauth/socialaccount/login.html:17
+msgid "Continue"
+msgstr "Жалғастыру"
+
+#: templates/allauth/socialaccount/login_cancelled.html:5
+#: templates/allauth/socialaccount/login_cancelled.html:9
+msgid "Login Cancelled"
+msgstr "Кіру тоқтатылды"
+
+#: templates/allauth/socialaccount/login_cancelled.html:13
+#, python-format
+msgid ""
+"You decided to cancel logging in to our site using one of your existing "
+"accounts. If this was a mistake, please proceed to <a "
+"href=\"%(login_url)s\">sign in</a>."
+msgstr ""
+"Сіз сайтқа аккаунттарыңыздың бірі арқылы кіруден бас тарттыңыз. Егер бұл "
+"қателік болса, <a href=\"%(login_url)s\">кіріңіз</a>."
+
+#: templates/allauth/socialaccount/messages/account_connected.txt:2
+msgid "The social account has been connected."
+msgstr "Әлеуметтік желі аккаунты қосылды."
+
+#: templates/allauth/socialaccount/messages/account_connected_other.txt:2
+msgid "The social account is already connected to a different account."
+msgstr "Бұл әлеуметтік желі аккаунты басқа аккаунтқа қосылған."
+
+#: templates/allauth/socialaccount/messages/account_disconnected.txt:2
+msgid "The social account has been disconnected."
+msgstr "Әлеуметтік желі аккаунты ажыратылды."
+
+#: templates/allauth/socialaccount/signup.html:10
+#, python-format
+msgid ""
+"You are about to use your %(provider_name)s account to login to\n"
+"%(site_name)s. As a final step, please complete the following form:"
+msgstr ""
+"Сіз %(site_name)s сайтына кіру үшін %(provider_name)s\n"
+"аккаунтыңызды пайдаланғалы жатырсыз. Соңғы қадам ретінде төмендегі пішінді толтырыңыз:"
+
+#: templates/base.html:12
+msgid ""
+"Shop fresh flowers, beautiful bouquets and gifts online with Maria Flowers."
+msgstr ""
+"Maria Flowers-тан балғын гүлдерді, әдемі гүлшоқтар мен сыйлықтарды онлайн "
+"сатып алыңыз."
+
+#: templates/base.html:95
+msgid "MariaFlowers home"
+msgstr "MariaFlowers — басты бет"
+
+#: templates/base.html:118 templates/includes/mobile-top-header.html:31
+msgid "Search our site"
+msgstr "Сайт бойынша іздеу"
+
+#: templates/base.html:119 templates/includes/mobile-top-header.html:32
+msgid "Search products"
+msgstr "Тауарларды іздеу"
+
+#: templates/base.html:126 templates/includes/mobile-top-header.html:39
+msgid "Submit search"
+msgstr "Іздеу"
+
+#: templates/base.html:144 templates/includes/mobile-top-header.html:70
+msgid "My Account"
+msgstr "Менің аккаунтым"
+
+#: templates/base.html:153 templates/includes/mobile-top-header.html:95
+msgid "Logout"
+msgstr "Шығу"
+
+#: templates/base.html:155 templates/includes/mobile-top-header.html:101
+msgid "Register"
+msgstr "Тіркелу"
+
+#: templates/base.html:156 templates/includes/mobile-top-header.html:105
+msgid "Login"
+msgstr "Кіру"
+
+#: templates/base.html:180
+msgid "Toggle navigation"
+msgstr "Мәзірді ашу"
+
+#: templates/base.html:189
+#, python-format
+msgid "Free delivery on orders over $%(free_delivery_threshold)s!"
+msgstr ""
+"$%(free_delivery_threshold)s сомасынан асатын тапсырыстарға жеткізу тегін!"
+
+#: templates/base.html:260
+msgid "Customer Service & Information"
+msgstr "Тұтынушыларға қызмет көрсету және ақпарат"
+
+#: templates/base.html:316
+msgid "Customer Service"
+msgstr "Сатып алушыларға"
+
+#: templates/base.html:319
+msgid "Delivery Policy"
+msgstr "Жеткізу шарттары"
+
+#: templates/base.html:320
+msgid "Refund Policy"
+msgstr "Қайтару шарттары"
+
+#: templates/base.html:321
+msgid "Privacy Policy"
+msgstr "Құпиялылық саясаты"
+
+#: templates/base.html:322
+msgid "Terms & Conditions"
+msgstr "Пайдалану шарттары"
+
+#: templates/base.html:324
+msgid "FAQ"
+msgstr "Жиі қойылатын сұрақтар"
+
+#: templates/base.html:330 templates/base.html:338
+msgid "About Us"
+msgstr "Біз туралы"
+
+#: templates/base.html:332
+msgid ""
+"Maria Flowers is a premium flower boutique in Almaty. We create beautiful "
+"arrangements for every occasion with love."
+msgstr ""
+"Maria Flowers — Алматыдағы премиум гүл бутигі. Біз кез келген жағдайға "
+"арналған әдемі композицияларды сүйіспеншілікпен жасаймыз."
+
+#: templates/base.html:344
+msgid "Newsletter"
+msgstr "Жаңалықтар таратылымы"
+
+#: templates/base.html:347
+msgid ""
+"Subscribe for promotions, discounts and updates about our latest flower "
+"collections."
+msgstr ""
+"Акциялар, жеңілдіктер және жаңа гүл коллекциялары туралы білу үшін "
+"жазылыңыз."
+
+#: templates/base.html:368
+msgid "Subscribe to newsletter"
+msgstr "Жаңалықтар таратылымына жазылу"
+
+#: templates/base.html:370
+msgid "Subscribe"
+msgstr "Жазылу"
+
+#: templates/base.html:377
+msgid "Secure payments:"
+msgstr "Қауіпсіз төлем:"
+
+#: templates/base.html:388
+msgid "All Rights Reserved."
+msgstr "Барлық құқықтар қорғалған."
+
+#: templates/errors/404.html:16
+msgid "The page you are looking for isn't available"
+msgstr "Сіз іздеген бет қолжетімсіз"
+
+#: templates/errors/404.html:22
+msgid "Return to shop"
+msgstr "Дүкенге оралу"
+
+#: templates/errors/500.html:14
+msgid "Server Error | MariaFlowers"
+msgstr "Сервер қатесі | MariaFlowers"
+
+#: templates/errors/500.html:25
+msgid "500 - Server Error"
+msgstr "500 — Сервер қатесі"
+
+#: templates/errors/500.html:29
+msgid "Sorry, something went wrong on our side."
+msgstr "Кешіріңіз, біз тарапта бірдеңе дұрыс болмады."
+
+#: templates/errors/500.html:33
+msgid "Please try again later or return to the Maria Flowers homepage."
+msgstr ""
+"Кейінірек қайталап көріңіз немесе Maria Flowers басты бетіне оралыңыз."
+
+#: templates/errors/500.html:40
+msgid "Return Home"
+msgstr "Басты бетке"
+
+#: templates/includes/language-switcher.html:12
+msgid "Choose language"
+msgstr "Тілді таңдау"
+
+#: templates/includes/main-nav.html:27 templates/includes/main-nav.html:62
+msgid "All Products"
+msgstr "Барлық тауарлар"
+
+#: templates/includes/main-nav.html:39
+msgid "By Price"
+msgstr "Бағасы бойынша"
+
+#: templates/includes/main-nav.html:46
+msgid "By Rating"
+msgstr "Рейтингі бойынша"
+
+#: templates/includes/main-nav.html:53
+msgid "By Category"
+msgstr "Санаты бойынша"
+
+#: templates/includes/main-nav.html:78
+msgid "Flowers"
+msgstr "Гүлдер"
+
+#: templates/includes/main-nav.html:90
+msgid "Roses"
+msgstr "Раушандар"
+
+#: templates/includes/main-nav.html:97
+msgid "Lilies"
+msgstr "Лалагүлдер"
+
+#: templates/includes/main-nav.html:104
+msgid "Peonies"
+msgstr "Пиондар"
+
+#: templates/includes/main-nav.html:111
+msgid "Mixed Bouquets"
+msgstr "Аралас гүлшоқтар"
+
+#: templates/includes/main-nav.html:118
+msgid "Other Flowers"
+msgstr "Басқа гүлдер"
+
+#: templates/includes/main-nav.html:127
+msgid "All Flowers"
+msgstr "Барлық гүлдер"
+
+#: templates/includes/main-nav.html:139
+msgid "Gifts"
+msgstr "Сыйлықтар"
+
+#: templates/includes/mobile-top-header.html:15
+msgid "Search"
+msgstr "Іздеу"
+
+#: templates/includes/toasts/toast_error.html:6
+msgid "Error!"
+msgstr "Қате!"
+
+#: templates/includes/toasts/toast_error.html:7
+#: templates/includes/toasts/toast_info.html:7
+#: templates/includes/toasts/toast_success.html:7
+#: templates/includes/toasts/toast_warning.html:7
+msgid "Close"
+msgstr "Жабу"
+
+#: templates/includes/toasts/toast_info.html:6
+msgid "Alert!"
+msgstr "Назар аударыңыз!"
+
+#: templates/includes/toasts/toast_success.html:6
+msgid "Success!"
+msgstr "Дайын!"
+
+#: templates/includes/toasts/toast_success.html:19
+#, python-format
+msgid "Your Bag (%(product_count)s)"
+msgstr "Сіздің себетіңіз (%(product_count)s)"
+
+#: templates/includes/toasts/toast_success.html:41
+msgid "Total"
+msgstr "Барлығы"
+
+#: templates/includes/toasts/toast_success.html:41
+msgid "(Exc. delivery)"
+msgstr "(жеткізусіз)"
+
+#: templates/includes/toasts/toast_success.html:46
+#, python-format
+msgid ""
+"Spend <strong>$%(free_delivery_delta)s</strong> more to get free next day "
+"delivery!"
+msgstr ""
+"Келесі күні тегін жеткізу үшін тағы "
+"<strong>$%(free_delivery_delta)s</strong> сомасына тауар қосыңыз!"
+
+#: templates/includes/toasts/toast_success.html:50
+msgid "Go To Secure Checkout"
+msgstr "Қауіпсіз рәсімдеуге өту"
+
+#: templates/includes/toasts/toast_warning.html:6
+msgid "Warning!"
+msgstr "Ескерту!"

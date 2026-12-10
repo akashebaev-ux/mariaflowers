@@ -1,16 +1,17 @@
 from django.db import models
+from django.utils.translation import gettext_lazy as _
 
 
 class ContactMessage(models.Model):
     """Store customer contact enquiries."""
 
     SUBJECT_CHOICES = [
-        ("order", "Order enquiry"),
-        ("delivery", "Delivery enquiry"),
-        ("bouquet", "Bouquet enquiry"),
-        ("payment", "Payment enquiry"),
-        ("complaint", "Problem with an order"),
-        ("other", "Other"),
+        ("order", _("Order enquiry")),
+        ("delivery", _("Delivery enquiry")),
+        ("bouquet", _("Bouquet enquiry")),
+        ("payment", _("Payment enquiry")),
+        ("complaint", _("Problem with an order")),
+        ("other", _("Other")),
     ]
 
     name = models.CharField(max_length=100)

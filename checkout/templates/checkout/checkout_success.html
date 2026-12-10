@@ -1,14 +1,15 @@
 {% extends "base.html" %}
+{% load i18n %}
 {% load static %}
 
 {% block page_title %}
-Order Confirmed | MariaFlowers
+{% trans "Order Confirmed | MariaFlowers" %}
 {% endblock %}
 
 {% block meta_description %}
 <meta
     name="description"
-    content="Your Maria Flowers order has been confirmed. Review your order, delivery and payment details."
+    content="{% trans "Your Maria Flowers order has been confirmed. Review your order, delivery and payment details." %}"
 >
 {% endblock %}
 
@@ -41,15 +42,15 @@ Order Confirmed | MariaFlowers
                 <hr>
 
                 <h1 class="logo-font mb-4">
-                    Thank You
+                    {% trans "Thank You" %}
                 </h1>
 
                 <hr>
 
                 <p class="text-black">
-                    Your order information is below.
+                    {% blocktrans trimmed with email=order.email %}Your order information is below.
                     A confirmation email will be sent to
-                    <strong>{{ order.email }}</strong>.
+                    <strong>{{ email }}</strong>.{% endblocktrans %}
                 </p>
             </div>
         </div>
@@ -62,7 +63,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col">
                             <small class="text-muted">
-                                Order Info:
+                                {% trans "Order Info:" %}
                             </small>
                         </div>
                     </div>
@@ -70,7 +71,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col-12 col-md-4">
                             <p class="mb-0 text-black font-weight-bold">
-                                Order Number
+                                {% trans "Order Number" %}
                             </p>
                         </div>
 
@@ -84,7 +85,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col-12 col-md-4">
                             <p class="mb-0 text-black font-weight-bold">
-                                Order Date
+                                {% trans "Order Date" %}
                             </p>
                         </div>
 
@@ -99,7 +100,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col">
                             <small class="text-muted">
-                                Order Details:
+                                {% trans "Order Details:" %}
                             </small>
                         </div>
                     </div>
@@ -112,10 +113,10 @@ Order Confirmed | MariaFlowers
                                         class="small mb-0 text-black
                                                font-weight-bold"
                                     >
-                                        {{ item.product.name }}
+                                        {{ item.product.display_name }}
 
                                         {% if item.product_size %}
-                                            - Size
+                                            {% trans "- Size" %}
                                             {{ item.product_size|upper }}
                                         {% endif %}
                                     </p>
@@ -141,7 +142,7 @@ Order Confirmed | MariaFlowers
                                             class="small mb-0 text-black
                                                    font-weight-bold"
                                         >
-                                            Extra Flowers
+                                            {% trans "Extra Flowers" %}
                                         </p>
                                     </div>
 
@@ -162,7 +163,7 @@ Order Confirmed | MariaFlowers
                                         class="small mb-0 text-black
                                                font-weight-bold"
                                     >
-                                        Line Total
+                                        {% trans "Line Total" %}
                                     </p>
                                 </div>
 
@@ -192,7 +193,7 @@ Order Confirmed | MariaFlowers
                                                            mr-1"
                                                 ></i>
 
-                                                Greeting card message
+                                                {% trans "Greeting card message" %}
                                             </p>
 
                                             <p
@@ -212,7 +213,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col">
                             <small class="text-muted">
-                                Delivery Schedule:
+                                {% trans "Delivery Schedule:" %}
                             </small>
                         </div>
                     </div>
@@ -220,7 +221,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col-12 col-md-4">
                             <p class="mb-0 text-black font-weight-bold">
-                                Delivery Date
+                                {% trans "Delivery Date" %}
                             </p>
                         </div>
 
@@ -234,7 +235,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col-12 col-md-4">
                             <p class="mb-0 text-black font-weight-bold">
-                                Delivery Time
+                                {% trans "Delivery Time" %}
                             </p>
                         </div>
 
@@ -249,7 +250,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col">
                             <small class="text-muted">
-                                Delivering To:
+                                {% trans "Delivering To:" %}
                             </small>
                         </div>
                     </div>
@@ -257,7 +258,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col-12 col-md-4">
                             <p class="mb-0 text-black font-weight-bold">
-                                Full Name
+                                {% trans "Full Name" %}
                             </p>
                         </div>
 
@@ -271,7 +272,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col-12 col-md-4">
                             <p class="mb-0 text-black font-weight-bold">
-                                Address 1
+                                {% trans "Address 1" %}
                             </p>
                         </div>
 
@@ -289,7 +290,7 @@ Order Confirmed | MariaFlowers
                                     class="mb-0 text-black
                                            font-weight-bold"
                                 >
-                                    Address 2
+                                    {% trans "Address 2" %}
                                 </p>
                             </div>
 
@@ -311,7 +312,7 @@ Order Confirmed | MariaFlowers
                                     class="mb-0 text-black
                                            font-weight-bold"
                                 >
-                                    County
+                                    {% trans "County" %}
                                 </p>
                             </div>
 
@@ -329,7 +330,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col-12 col-md-4">
                             <p class="mb-0 text-black font-weight-bold">
-                                Town or City
+                                {% trans "Town or City" %}
                             </p>
                         </div>
 
@@ -347,7 +348,7 @@ Order Confirmed | MariaFlowers
                                     class="mb-0 text-black
                                            font-weight-bold"
                                 >
-                                    Postal Code
+                                    {% trans "Postal Code" %}
                                 </p>
                             </div>
 
@@ -365,13 +366,13 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col-12 col-md-4">
                             <p class="mb-0 text-black font-weight-bold">
-                                Country
+                                {% trans "Country" %}
                             </p>
                         </div>
 
                         <div class="col-12 col-md-8 text-md-right">
                             <p class="mb-0">
-                                {{ order.country }}
+                                {{ order.country.name }}
                             </p>
                         </div>
                     </div>
@@ -379,7 +380,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col-12 col-md-4">
                             <p class="mb-0 text-black font-weight-bold">
-                                Phone Number
+                                {% trans "Phone Number" %}
                             </p>
                         </div>
 
@@ -394,7 +395,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col">
                             <small class="text-muted">
-                                Billing Info:
+                                {% trans "Billing Info:" %}
                             </small>
                         </div>
                     </div>
@@ -402,7 +403,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col-12 col-md-4">
                             <p class="mb-0 text-black font-weight-bold">
-                                Order Total
+                                {% trans "Order Total" %}
                             </p>
                         </div>
 
@@ -416,7 +417,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col-12 col-md-4">
                             <p class="mb-0 text-black font-weight-bold">
-                                Delivery
+                                {% trans "Delivery" %}
                             </p>
                         </div>
 
@@ -430,7 +431,7 @@ Order Confirmed | MariaFlowers
                     <div class="row">
                         <div class="col-12 col-md-4">
                             <p class="mb-0 text-black font-weight-bold">
-                                Grand Total
+                                {% trans "Grand Total" %}
                             </p>
                         </div>
 
@@ -456,7 +457,7 @@ Order Confirmed | MariaFlowers
                         </span>
 
                         <span class="text-uppercase">
-                            Back to Profile
+                            {% trans "Back to Profile" %}
                         </span>
                     </a>
                 {% else %}
@@ -469,7 +470,7 @@ Order Confirmed | MariaFlowers
                         </span>
 
                         <span class="text-uppercase">
-                            Now check out the latest deals!
+                            {% trans "Now check out the latest deals!" %}
                         </span>
                     </a>
                 {% endif %}

@@ -1,15 +1,16 @@
 {% extends "base.html" %}
 {% load static %}
-{% load bag_tools %}
+{% load bag_tools i18n %}
+{% get_current_language as LANGUAGE_CODE %}
 
 {% block page_title %}
-Secure Checkout | MariaFlowers
+{% trans "Secure Checkout | MariaFlowers" %}
 {% endblock %}
 
 {% block meta_description %}
 <meta
     name="description"
-    content="Complete your Maria Flowers order securely with delivery details, order summary and Stripe payment."
+    content="{% trans "Complete your Maria Flowers order securely with delivery details, order summary and Stripe payment." %}"
 >
 {% endblock %}
 
@@ -41,7 +42,7 @@ Secure Checkout | MariaFlowers
             <div class="col">
                 <hr>
                 <h1 class="logo-font mb-4">
-                    Checkout
+                    {% trans "Checkout" %}
                 </h1>
                 <hr>
             </div>
@@ -50,19 +51,19 @@ Secure Checkout | MariaFlowers
         <div class="row">
             <div class="col-12 col-lg-6 order-lg-last mb-5">
                 <p class="text-muted">
-                    Order Summary ({{ product_count }})
+                    {% blocktrans %}Order Summary ({{ product_count }}){% endblocktrans %}
                 </p>
 
                 <div class="row">
                     <div class="col-7 offset-2">
                         <p class="mb-1 mt-0 small text-muted">
-                            Item
+                            {% trans "Item" %}
                         </p>
                     </div>
 
                     <div class="col-3 text-right">
                         <p class="mb-1 mt-0 small text-muted">
-                            Subtotal
+                            {% trans "Subtotal" %}
                         </p>
                     </div>
                 </div>
@@ -77,13 +78,13 @@ Secure Checkout | MariaFlowers
                                     <img
                                         class="w-100"
                                         src="{{ item.product.image.url }}"
-                                        alt="{{ item.product.name }}"
+                                        alt="{{ item.product.display_name }}"
                                     >
                                 {% else %}
                                     <img
                                         class="w-100"
                                         src="{{ MEDIA_URL }}noimage.png"
-                                        alt="{{ item.product.name }}"
+                                        alt="{{ item.product.display_name }}"
                                     >
                                 {% endif %}
                             </a>
@@ -92,42 +93,41 @@ Secure Checkout | MariaFlowers
                         <div class="col-7">
                             <p class="my-0">
                                 <strong>
-                                    {{ item.product.name }}
+                                    {{ item.product.display_name }}
                                 </strong>
                             </p>
 
                             {% if item.product.has_sizes %}
                                 <p class="my-0 small">
-                                    Size:
+                                    {% trans "Size:" %}
                                     {{ item.size|upper }}
                                 </p>
                             {% endif %}
 
                             <p class="my-0 small text-muted">
-                                Qty: {{ item.quantity }}
+                                {% trans "Qty:" %} {{ item.quantity }}
                             </p>
 
                             {% if not item.product.allows_greeting_message %}
                                 <p class="my-0 small text-muted">
-                                    Included flowers:
+                                    {% trans "Included flowers:" %}
                                     {{ item.product.included_flower_count }}
                                 </p>
 
                                 <p class="my-0 small text-muted">
-                                    Additional flowers:
+                                    {% trans "Additional flowers:" %}
                                     {{ item.extra_flowers }}
                                 </p>
 
                                 <p class="my-0 small text-muted">
-                                    Total flowers:
+                                    {% trans "Total flowers:" %}
                                     {{ item.total_flowers }}
                                 </p>
 
                                 {% if item.extra_flowers > 0 %}
                                     <p class="my-0 small text-muted">
-                                        Additional flower price:
-                                        ${{ item.product.extra_flower_price|floatformat:2 }}
-                                        each
+                                        {% trans "Additional flower price:" %}
+                                        {% blocktrans with price=item.product.extra_flower_price|floatformat:2 %}${{ price }} each{% endblocktrans %}
                                     </p>
                                 {% endif %}
                             {% endif %}
@@ -138,7 +138,7 @@ Secure Checkout | MariaFlowers
                                         <i
                                             class="fas fa-envelope-open-text mr-1"
                                         ></i>
-                                        Greeting card message
+                                        {% trans "Greeting card message" %}
                                     </p>
 
                                     <p class="mb-0 small text-muted">
@@ -161,15 +161,15 @@ Secure Checkout | MariaFlowers
                 <div class="row text-black text-right">
                     <div class="col-7 offset-2">
                         <p class="my-0">
-                            Order Total:
+                            {% trans "Order Total:" %}
                         </p>
 
                         <p class="my-0">
-                            Delivery:
+                            {% trans "Delivery:" %}
                         </p>
 
                         <p class="my-0">
-                            Grand Total:
+                            {% trans "Grand Total:" %}
                         </p>
                     </div>
 
@@ -193,7 +193,7 @@ Secure Checkout | MariaFlowers
 
             <div class="col-12 col-lg-6">
                 <p class="text-muted">
-                    Please fill out the form below to complete your order
+                    {% trans "Please fill out the form below to complete your order" %}
                 </p>
 
                 <form
@@ -207,7 +207,7 @@ Secure Checkout | MariaFlowers
                         <legend
                             class="fieldset-label small text-black px-2 w-auto"
                         >
-                            Details
+                            {% trans "Details" %}
                         </legend>
 
                         {{ order_form.full_name|as_crispy_field }}
@@ -218,7 +218,7 @@ Secure Checkout | MariaFlowers
                         <legend
                             class="fieldset-label small text-black px-2 w-auto"
                         >
-                            Delivery
+                            {% trans "Delivery" %}
                         </legend>
 
                         {{ order_form.phone_number|as_crispy_field }}
@@ -238,8 +238,8 @@ Secure Checkout | MariaFlowers
                                     class="form-check-label"
                                     for="id-save-info"
                                 >
-                                    Save this delivery information
-                                    to my profile
+                                    {% blocktrans trimmed %}Save this delivery information
+                                    to my profile{% endblocktrans %}
                                 </label>
 
                                 <input
@@ -258,16 +258,16 @@ Secure Checkout | MariaFlowers
                                         class="text-info"
                                         href="{% url 'account_signup' %}"
                                     >
-                                        Create an account
+                                        {% trans "Create an account" %}
                                     </a>
-                                    or
+                                    {% trans "or" %}
                                     <a
                                         class="text-info"
                                         href="{% url 'account_login' %}"
                                     >
-                                        login
+                                        {% trans "login" %}
                                     </a>
-                                    to save this information
+                                    {% trans "to save this information" %}
                                 </label>
                             {% endif %}
                         </div>
@@ -277,7 +277,7 @@ Secure Checkout | MariaFlowers
                         <legend
                             class="fieldset-label small text-black px-2 w-auto"
                         >
-                            Payment
+                            {% trans "Payment" %}
                         </legend>
 
                         <div
@@ -308,7 +308,7 @@ Secure Checkout | MariaFlowers
                             </span>
 
                             <span class="font-weight-bold">
-                                Adjust Bag
+                                {% trans "Adjust Bag" %}
                             </span>
                         </a>
 
@@ -317,7 +317,7 @@ Secure Checkout | MariaFlowers
                             class="btn btn-black rounded-0"
                         >
                             <span class="font-weight-bold">
-                                Complete Order
+                                {% trans "Complete Order" %}
                             </span>
 
                             <span class="icon">
@@ -331,7 +331,7 @@ Secure Checkout | MariaFlowers
                             </span>
 
                             <span>
-                                Your card will be charged
+                                {% trans "Your card will be charged" %}
                                 <strong>
                                     ${{ grand_total|floatformat:2 }}
                                 </strong>
@@ -358,6 +358,7 @@ Secure Checkout | MariaFlowers
 
     {{ stripe_public_key|json_script:"id_stripe_public_key" }}
     {{ client_secret|json_script:"id_client_secret" }}
+    {{ LANGUAGE_CODE|json_script:"id_stripe_locale" }}
 
     <script
         src="{% static 'checkout/js/stripe_elements.js' %}"

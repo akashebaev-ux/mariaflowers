@@ -1,15 +1,16 @@
 {% extends "base.html" %}
+{% load i18n %}
 {% load static %}
 
 {% block meta_description %}
 <meta
     name="description"
-    content="Browse fresh roses, lilies, peonies, mixed bouquets and gifts from Maria Flowers."
+    content="{% trans "Browse fresh roses, lilies, peonies, mixed bouquets and gifts from Maria Flowers." %}"
 >
 {% endblock %}
 
 {% block page_title %}
-Flowers & Bouquets | MariaFlowers
+{% trans "Flowers & Bouquets | MariaFlowers" %}
 {% endblock %}
 
 {% block page_header %}
@@ -25,7 +26,7 @@ Flowers & Bouquets | MariaFlowers
     <div class="container-fluid">
         <div class="row">
             <div class="col text-center mt-3">
-                <h1 class="logo-font">Products</h1>
+                <h1 class="logo-font">{% trans "Products" %}</h1>
 
                 {% for c in current_categories %}
                     <a
@@ -37,7 +38,7 @@ Flowers & Bouquets | MariaFlowers
                                    text-black rounded-0
                                    border border-dark"
                         >
-                            {{ c.friendly_name }}
+                            {{ c.display_name }}
                         </span>
                     </a>
                 {% endfor %}
@@ -68,7 +69,7 @@ Flowers & Bouquets | MariaFlowers
                                         selected
                                     {% endif %}
                                 >
-                                    Sort by...
+                                    {% trans "Sort by..." %}
                                 </option>
 
                                 <option
@@ -77,7 +78,7 @@ Flowers & Bouquets | MariaFlowers
                                         selected
                                     {% endif %}
                                 >
-                                    Price (low to high)
+                                    {% trans "Price (low to high)" %}
                                 </option>
 
                                 <option
@@ -86,7 +87,7 @@ Flowers & Bouquets | MariaFlowers
                                         selected
                                     {% endif %}
                                 >
-                                    Price (high to low)
+                                    {% trans "Price (high to low)" %}
                                 </option>
 
                                 <option
@@ -95,7 +96,7 @@ Flowers & Bouquets | MariaFlowers
                                         selected
                                     {% endif %}
                                 >
-                                    Rating (low to high)
+                                    {% trans "Rating (low to high)" %}
                                 </option>
 
                                 <option
@@ -104,7 +105,7 @@ Flowers & Bouquets | MariaFlowers
                                         selected
                                     {% endif %}
                                 >
-                                    Rating (high to low)
+                                    {% trans "Rating (high to low)" %}
                                 </option>
 
                                 <option
@@ -113,7 +114,7 @@ Flowers & Bouquets | MariaFlowers
                                         selected
                                     {% endif %}
                                 >
-                                    Name (A-Z)
+                                    {% trans "Name (A-Z)" %}
                                 </option>
 
                                 <option
@@ -122,7 +123,7 @@ Flowers & Bouquets | MariaFlowers
                                         selected
                                     {% endif %}
                                 >
-                                    Name (Z-A)
+                                    {% trans "Name (Z-A)" %}
                                 </option>
 
                                 <option
@@ -131,7 +132,7 @@ Flowers & Bouquets | MariaFlowers
                                         selected
                                     {% endif %}
                                 >
-                                    Category (A-Z)
+                                    {% trans "Category (A-Z)" %}
                                 </option>
 
                                 <option
@@ -140,7 +141,7 @@ Flowers & Bouquets | MariaFlowers
                                         selected
                                     {% endif %}
                                 >
-                                    Category (Z-A)
+                                    {% trans "Category (Z-A)" %}
                                 </option>
                             </select>
                         </div>
@@ -151,16 +152,16 @@ Flowers & Bouquets | MariaFlowers
                             {% if search_term or current_categories or current_sorting != 'None_None' %}
                                 <span class="small">
                                     <a href="{% url 'products' %}">
-                                        Products Home
+                                        {% trans "Products Home" %}
                                     </a>
                                     |
                                 </span>
                             {% endif %}
 
-                            {{ products|length }} Products
+                            {% blocktrans count counter=products|length %}{{ counter }} Product{% plural %}{{ counter }} Products{% endblocktrans %}
 
                             {% if search_term %}
-                                found for
+                                {% trans "found for" %}
                                 <strong>
                                     "{{ search_term }}"
                                 </strong>
@@ -180,7 +181,7 @@ Flowers & Bouquets | MariaFlowers
                                         <img
                                             class="card-img-top img-fluid"
                                             src="{{ product.image.url }}"
-                                            alt="{{ product.name }}"
+                                            alt="{{ product.display_name }}"
                                             loading="lazy"
                                             width="600"
                                             height="750"
@@ -193,7 +194,7 @@ Flowers & Bouquets | MariaFlowers
                                         <img
                                             class="card-img-top img-fluid"
                                             src="{{ MEDIA_URL }}noimage.png"
-                                            alt="{{ product.name }}"
+                                            alt="{{ product.display_name }}"
                                             loading="lazy"
                                             width="600"
                                             height="750"
@@ -203,7 +204,7 @@ Flowers & Bouquets | MariaFlowers
 
                                 <div class="card-body pb-0">
                                     <p class="mb-0">
-                                        {{ product.name }}
+                                        {{ product.display_name }}
                                     </p>
                                 </div>
 
@@ -229,7 +230,7 @@ Flowers & Bouquets | MariaFlowers
                                                         <i
                                                             class="fas fa-tag mr-1"
                                                         ></i>
-                                                        {{ product.category.friendly_name }}
+                                                        {{ product.category.display_name }}
                                                     </a>
                                                 </p>
                                             {% endif %}
@@ -243,7 +244,7 @@ Flowers & Bouquets | MariaFlowers
                                                 </small>
                                             {% else %}
                                                 <small class="text-muted">
-                                                    No Rating
+                                                    {% trans "No Rating" %}
                                                 </small>
                                             {% endif %}
 
@@ -252,14 +253,14 @@ Flowers & Bouquets | MariaFlowers
                                                     <a
                                                         href="{% url 'edit_product' product.id %}"
                                                     >
-                                                        Edit
+                                                        {% trans "Edit" %}
                                                     </a>
                                                     |
                                                     <a
                                                         class="text-danger"
                                                         href="{% url 'delete_product' product.id %}"
                                                     >
-                                                        Delete
+                                                        {% trans "Delete" %}
                                                     </a>
                                                 </small>
                                             {% endif %}

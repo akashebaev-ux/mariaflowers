@@ -4,6 +4,7 @@ from django.contrib.auth.decorators import login_required
 from django.db.models import Avg, Q
 from django.db.models.functions import Lower
 from django.utils import timezone
+from django.utils.translation import gettext as _
 
 from .models import Product, Category
 from .forms import ProductForm
@@ -65,13 +66,17 @@ def all_products(request):
             if not query:
                 messages.error(
                     request,
-                    "You didn't enter any search criteria!"
+                    _("You didn't enter any search criteria!")
                 )
                 return redirect(reverse('products'))
 
             queries = (
                 Q(name__icontains=query)
                 | Q(description__icontains=query)
+                | Q(name_ru__icontains=query)
+                | Q(description_ru__icontains=query)
+                | Q(name_kk__icontains=query)
+                | Q(description_kk__icontains=query)
             )
 
             products = products.filter(queries)
@@ -155,7 +160,7 @@ def add_product(request):
     if not request.user.is_superuser:
         messages.error(
             request,
-            'Sorry, only store owners can do that.'
+            _('Sorry, only store owners can do that.')
         )
         return redirect(reverse('home'))
 
@@ -170,7 +175,7 @@ def add_product(request):
 
             messages.success(
                 request,
-                'Successfully added product!'
+                _('Successfully added product!')
             )
 
             return redirect(
@@ -182,8 +187,10 @@ def add_product(request):
         else:
             messages.error(
                 request,
-                'Failed to add product. '
-                'Please ensure the form is valid.'
+                _(
+                    'Failed to add product. '
+                    'Please ensure the form is valid.'
+                )
             )
     else:
         form = ProductForm()
@@ -208,7 +215,7 @@ def edit_product(request, product_id):
     if not request.user.is_superuser:
         messages.error(
             request,
-            'Sorry, only store owners can do that.'
+            _('Sorry, only store owners can do that.')
         )
         return redirect(reverse('home'))
 
@@ -229,7 +236,7 @@ def edit_product(request, product_id):
 
             messages.success(
                 request,
-                'Successfully updated product!'
+                _('Successfully updated product!')
             )
 
             return redirect(
@@ -241,8 +248,10 @@ def edit_product(request, product_id):
         else:
             messages.error(
                 request,
-                'Failed to update product. '
-                'Please ensure the form is valid.'
+                _(
+                    'Failed to update product. '
+                    'Please ensure the form is valid.'
+                )
             )
     else:
         form = ProductForm(
@@ -251,7 +260,7 @@ def edit_product(request, product_id):
 
         messages.info(
             request,
-            f'You are editing {product.name}'
+            _('You are editing %(name)s') % {'name': product.name}
         )
 
     template = 'products/edit_product.html'
@@ -275,7 +284,7 @@ def delete_product(request, product_id):
     if not request.user.is_superuser:
         messages.error(
             request,
-            'Sorry, only store owners can do that.'
+            _('Sorry, only store owners can do that.')
         )
         return redirect(reverse('home'))
 
@@ -291,7 +300,7 @@ def delete_product(request, product_id):
 
         messages.success(
             request,
-            f'{product_name} was permanently deleted!'
+            _('%(name)s was permanently deleted!') % {'name': product_name}
         )
 
         return redirect(reverse('products'))

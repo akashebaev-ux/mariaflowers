@@ -1,6 +1,25 @@
 from django.core.validators import MinValueValidator
 from django.db import models
 from django.db.models import Avg
+from django.utils.translation import get_language
+
+
+def _localized(instance, field_name):
+    """
+    Return the value of ``field_name`` in the active language.
+
+    Looks for a ``<field_name>_<language>`` field (for example
+    ``name_ru``) and falls back to the English value when the
+    translation is empty.
+    """
+    language = (get_language() or "en").split("-")[0]
+
+    if language != "en":
+        value = getattr(instance, f"{field_name}_{language}", "")
+        if value:
+            return value
+
+    return getattr(instance, field_name)
 
 
 class Category(models.Model):
@@ -14,12 +33,29 @@ class Category(models.Model):
         null=True,
         blank=True,
     )
+    friendly_name_ru = models.CharField(
+        "friendly name (Russian)",
+        max_length=254,
+        blank=True,
+        default="",
+    )
+    friendly_name_kk = models.CharField(
+        "friendly name (Kazakh)",
+        max_length=254,
+        blank=True,
+        default="",
+    )
 
     def __str__(self):
         return self.name
 
     def get_friendly_name(self):
         return self.friendly_name
+
+    @property
+    def display_name(self):
+        """Friendly name in the visitor's language."""
+        return _localized(self, "friendly_name") or self.name
 
 
 class Product(models.Model):
@@ -35,7 +71,29 @@ class Product(models.Model):
         blank=True,
     )
     name = models.CharField(max_length=254)
+    name_ru = models.CharField(
+        "name (Russian)",
+        max_length=254,
+        blank=True,
+        default="",
+    )
+    name_kk = models.CharField(
+        "name (Kazakh)",
+        max_length=254,
+        blank=True,
+        default="",
+    )
     description = models.TextField()
+    description_ru = models.TextField(
+        "description (Russian)",
+        blank=True,
+        default="",
+    )
+    description_kk = models.TextField(
+        "description (Kazakh)",
+        blank=True,
+        default="",
+    )
 
     has_sizes = models.BooleanField(
         default=False,
@@ -105,6 +163,16 @@ class Product(models.Model):
         )
 
         return result["average"]
+
+    @property
+    def display_name(self):
+        """Product name in the visitor's language."""
+        return _localized(self, "name")
+
+    @property
+    def display_description(self):
+        """Product description in the visitor's language."""
+        return _localized(self, "description")
 
     @property
     def maximum_flower_count(self):

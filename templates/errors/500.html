@@ -1,7 +1,8 @@
-{% load static %}
+{% load static i18n %}
+{% get_current_language as LANGUAGE_CODE %}
 
 <!doctype html>
-<html lang="en">
+<html lang="{{ LANGUAGE_CODE }}">
 <head>
     <meta charset="utf-8">
     <meta
@@ -10,7 +11,7 @@
     >
     <meta name="robots" content="noindex, nofollow">
 
-    <title>Server Error | MariaFlowers</title>
+    <title>{% trans "Server Error | MariaFlowers" %}</title>
 
     <link
         rel="stylesheet"
@@ -21,22 +22,22 @@
 <body>
     <main class="container text-center py-5">
         <h1 class="logo-font mb-4">
-            500 - Server Error
+            {% trans "500 - Server Error" %}
         </h1>
 
         <p class="lead mb-4">
-            Sorry, something went wrong on our side.
+            {% trans "Sorry, something went wrong on our side." %}
         </p>
 
         <p class="text-muted mb-4">
-            Please try again later or return to the Maria Flowers homepage.
+            {% trans "Please try again later or return to the Maria Flowers homepage." %}
         </p>
 
         <a
             href="/"
             class="btn btn-black rounded-0 text-uppercase"
         >
-            Return Home
+            {% trans "Return Home" %}
         </a>
     </main>
 </body>

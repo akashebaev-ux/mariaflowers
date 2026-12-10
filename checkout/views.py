@@ -7,6 +7,8 @@ from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.db import IntegrityError, transaction
 from django.http import HttpResponse
+from django.utils.translation import get_language
+from django.utils.translation import gettext as _
 from django.shortcuts import (
     get_object_or_404,
     redirect,
@@ -60,6 +62,7 @@ def cache_checkout_data(request):
                     "",
                 ),
                 "username": str(request.user),
+                "language": get_language() or settings.LANGUAGE_CODE,
             },
         )
 
@@ -68,8 +71,10 @@ def cache_checkout_data(request):
     except Exception as error:
         messages.error(
             request,
-            "Sorry, your payment cannot be processed right now. "
-            "Please try again later.",
+            _(
+                "Sorry, your payment cannot be processed right now. "
+                "Please try again later."
+            ),
         )
 
         return HttpResponse(
@@ -236,7 +241,7 @@ def checkout(request):
         if not bag:
             messages.error(
                 request,
-                "There's nothing in your bag at the moment.",
+                _("There's nothing in your bag at the moment."),
             )
             return redirect(reverse("products"))
 
@@ -292,7 +297,7 @@ def checkout(request):
             if not delivery_details:
                 messages.error(
                     request,
-                    "Please select a delivery date and time.",
+                    _("Please select a delivery date and time."),
                 )
                 return redirect(reverse("view_bag"))
 
@@ -323,9 +328,11 @@ def checkout(request):
             except Product.DoesNotExist:
                 messages.error(
                     request,
-                    "One of the products in your bag wasn't "
-                    "found in our database. Please call us "
-                    "for assistance!",
+                    _(
+                        "One of the products in your bag wasn't "
+                        "found in our database. Please call us "
+                        "for assistance!"
+                    ),
                 )
 
                 order.delete()
@@ -338,9 +345,11 @@ def checkout(request):
             ):
                 messages.error(
                     request,
-                    "There was a problem reading one of the "
-                    "items in your bag. Please remove it and "
-                    "add it again.",
+                    _(
+                        "There was a problem reading one of the "
+                        "items in your bag. Please remove it and "
+                        "add it again."
+                    ),
                 )
 
                 order.delete()
@@ -359,8 +368,10 @@ def checkout(request):
 
         messages.error(
             request,
-            "There was an error with your form. "
-            "Please double-check your information.",
+            _(
+                "There was an error with your form. "
+                "Please double-check your information."
+            ),
         )
 
     else:
@@ -369,7 +380,7 @@ def checkout(request):
         if not bag:
             messages.error(
                 request,
-                "There's nothing in your bag at the moment.",
+                _("There's nothing in your bag at the moment."),
             )
             return redirect(reverse("products"))
 
@@ -517,10 +528,11 @@ def checkout_success(request, order_number):
     messages.success(
         request,
         (
-            f"Order successfully processed! "
-            f"Your order number is {order_number}. "
-            f"A confirmation email will be sent to "
-            f"{order.email}."
+            _(
+                "Order successfully processed! "
+                "Your order number is %(number)s. "
+                "A confirmation email will be sent to %(email)s."
+            ) % {"number": order_number, "email": order.email}
         ),
     )
     if "bag" in request.session:
@@ -558,7 +570,7 @@ def submit_review(request, line_item_id):
     if not order.is_completed:
         messages.error(
             request,
-            "You can review this order after it has been completed.",
+            _("You can review this order after it has been completed."),
         )
         return redirect(
             reverse(
@@ -570,7 +582,7 @@ def submit_review(request, line_item_id):
     if hasattr(line_item, "review"):
         messages.info(
             request,
-            "You have already reviewed this order.",
+            _("You have already reviewed this order."),
         )
         return redirect(
             reverse(
@@ -602,8 +614,10 @@ def submit_review(request, line_item_id):
             except IntegrityError:
                 messages.error(
                     request,
-                    "A review has already been submitted "
-                    "for this order.",
+                    _(
+                        "A review has already been submitted "
+                        "for this order."
+                    ),
                 )
                 return redirect(
                     reverse(
@@ -614,7 +628,7 @@ def submit_review(request, line_item_id):
 
             messages.success(
                 request,
-                "Thank you! Your review has been submitted.",
+                _("Thank you! Your review has been submitted."),
             )
             return redirect(
                 reverse(
@@ -668,7 +682,7 @@ def toggle_review_reaction(request, review_id):
         reaction.delete()
         messages.info(
             request,
-            "Helpful reaction removed.",
+            _("Helpful reaction removed."),
         )
     else:
         ReviewReaction.objects.create(
@@ -677,7 +691,7 @@ def toggle_review_reaction(request, review_id):
         )
         messages.success(
             request,
-            "You marked this review as helpful.",
+            _("You marked this review as helpful."),
         )
 
     return redirect(

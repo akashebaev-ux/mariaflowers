@@ -1,0 +1,39 @@
+{% load i18n %}
+{% get_current_language as LANGUAGE_CODE %}
+{% get_available_languages as LANGUAGES %}
+{% get_language_info_list for LANGUAGES as languages %}
+<a
+    class="text-black nav-link {{ link_classes }}"
+    href="#"
+    id="{{ switcher_id|default:'language-options' }}"
+    data-toggle="dropdown"
+    aria-haspopup="true"
+    aria-expanded="false"
+    aria-label="{% trans 'Choose language' %}"
+>
+    <div class="text-center">
+        <div><i class="fas fa-globe fa-lg" aria-hidden="true"></i></div>
+        <p class="my-0 text-uppercase">{{ LANGUAGE_CODE }}</p>
+    </div>
+</a>
+<div
+    class="dropdown-menu dropdown-menu-right border-0 language-menu"
+    role="menu"
+    aria-labelledby="{{ switcher_id|default:'language-options' }}"
+>
+    <form action="{% url 'set_language' %}" method="post" class="m-0">
+        {% csrf_token %}
+        <input name="next" type="hidden" value="{{ request.get_full_path }}">
+        {% for language in languages %}
+            <button
+                type="submit"
+                name="language"
+                value="{{ language.code }}"
+                class="dropdown-item{% if language.code == LANGUAGE_CODE %} active{% endif %}"
+                lang="{{ language.code }}"
+            >
+                {{ language.name_local|capfirst }}
+            </button>
+        {% endfor %}
+    </form>
+</div>

@@ -9,6 +9,7 @@ from django.shortcuts import (
     reverse,
 )
 from django.utils import timezone
+from django.utils.translation import gettext as _
 
 from products.models import Product
 
@@ -83,21 +84,21 @@ def _validate_delivery_details(request, product):
     except (TypeError, ValueError):
         messages.error(
             request,
-            "Please select a valid delivery date.",
+            _("Please select a valid delivery date."),
         )
         return False
 
     if delivery_date < timezone.localdate():
         messages.error(
             request,
-            "Past delivery dates cannot be selected.",
+            _("Past delivery dates cannot be selected."),
         )
         return False
 
     if delivery_time not in VALID_DELIVERY_TIMES:
         messages.error(
             request,
-            "Please select an available delivery time.",
+            _("Please select an available delivery time."),
         )
         return False
 
@@ -153,7 +154,7 @@ def add_to_bag(request, item_id):
     except (TypeError, ValueError):
         messages.error(
             request,
-            "Invalid quantity selected.",
+            _("Invalid quantity selected."),
         )
 
         return redirect(
@@ -164,8 +165,8 @@ def add_to_bag(request, item_id):
     if quantity < 1 or quantity > MAX_BAG_QUANTITY:
         messages.error(
             request,
-            f"Quantity must be between 1 and "
-            f"{MAX_BAG_QUANTITY}.",
+            _("Quantity must be between 1 and %(max)s.")
+            % {"max": MAX_BAG_QUANTITY},
         )
 
         return redirect(
@@ -190,8 +191,10 @@ def add_to_bag(request, item_id):
         messages.error(
             request,
             (
-                "The greeting card message cannot exceed "
-                f"{MAX_GREETING_MESSAGE_LENGTH} characters."
+                _(
+                    "The greeting card message cannot exceed "
+                    "%(max)s characters."
+                ) % {"max": MAX_GREETING_MESSAGE_LENGTH}
             ),
         )
 
@@ -247,9 +250,10 @@ def add_to_bag(request, item_id):
             if updated_quantity > MAX_BAG_QUANTITY:
                 messages.error(
                     request,
-                    f"You can have a maximum of "
-                    f"{MAX_BAG_QUANTITY} of this product "
-                    "in your bag.",
+                    _(
+                        "You can have a maximum of %(max)s "
+                        "of this product in your bag."
+                    ) % {"max": MAX_BAG_QUANTITY},
                 )
 
                 return redirect(redirect_url)
@@ -264,9 +268,14 @@ def add_to_bag(request, item_id):
             messages.success(
                 request,
                 (
-                    f"Updated size {size.upper()} "
-                    f"{product.name} quantity to "
-                    f"{updated_quantity}"
+                    _(
+                        "Updated size %(size)s %(name)s quantity "
+                        "to %(quantity)s"
+                    ) % {
+                        "size": size.upper(),
+                        "name": product.display_name,
+                        "quantity": updated_quantity,
+                    }
                 ),
             )
         else:
@@ -278,17 +287,21 @@ def add_to_bag(request, item_id):
             )
 
             if product.allows_greeting_message:
-                success_message = (
-                    f"Added size {size.upper()} "
-                    f"{product.name} to your bag"
-                )
+                success_message = _(
+                    "Added size %(size)s %(name)s to your bag"
+                ) % {
+                    "size": size.upper(),
+                    "name": product.display_name,
+                }
             else:
-                success_message = (
-                    f"Added size {size.upper()} "
-                    f"{product.name} with "
-                    f"{extra_flowers} additional flowers "
-                    "to your bag"
-                )
+                success_message = _(
+                    "Added size %(size)s %(name)s with "
+                    "%(extra)s additional flowers to your bag"
+                ) % {
+                    "size": size.upper(),
+                    "name": product.display_name,
+                    "extra": extra_flowers,
+                }
 
             messages.success(
                 request,
@@ -322,9 +335,10 @@ def add_to_bag(request, item_id):
             if updated_quantity > MAX_BAG_QUANTITY:
                 messages.error(
                     request,
-                    f"You can have a maximum of "
-                    f"{MAX_BAG_QUANTITY} of this product "
-                    "in your bag.",
+                    _(
+                        "You can have a maximum of %(max)s "
+                        "of this product in your bag."
+                    ) % {"max": MAX_BAG_QUANTITY},
                 )
 
                 return redirect(redirect_url)
@@ -339,8 +353,11 @@ def add_to_bag(request, item_id):
             messages.success(
                 request,
                 (
-                    f"Updated {product.name} quantity to "
-                    f"{updated_quantity}"
+                    _("Updated %(name)s quantity to %(quantity)s")
+                    % {
+                        "name": product.display_name,
+                        "quantity": updated_quantity,
+                    }
                 ),
             )
         else:
@@ -352,15 +369,17 @@ def add_to_bag(request, item_id):
             )
 
             if product.allows_greeting_message:
-                success_message = (
-                    f"Added {product.name} to your bag"
-                )
+                success_message = _(
+                    "Added %(name)s to your bag"
+                ) % {"name": product.display_name}
             else:
-                success_message = (
-                    f"Added {product.name} with "
-                    f"{extra_flowers} additional flowers "
-                    "to your bag"
-                )
+                success_message = _(
+                    "Added %(name)s with %(extra)s additional "
+                    "flowers to your bag"
+                ) % {
+                    "name": product.display_name,
+                    "extra": extra_flowers,
+                }
 
             messages.success(
                 request,
@@ -398,7 +417,7 @@ def adjust_bag(request, item_id):
     except (TypeError, ValueError):
         messages.error(
             request,
-            "Invalid quantity selected.",
+            _("Invalid quantity selected."),
         )
 
         return redirect(
@@ -408,8 +427,8 @@ def adjust_bag(request, item_id):
     if quantity < 1 or quantity > MAX_BAG_QUANTITY:
         messages.error(
             request,
-            f"Quantity must be between 1 and "
-            f"{MAX_BAG_QUANTITY}.",
+            _("Quantity must be between 1 and %(max)s.")
+            % {"max": MAX_BAG_QUANTITY},
         )
 
         return redirect(
@@ -431,7 +450,7 @@ def adjust_bag(request, item_id):
     if item_key not in bag:
         messages.error(
             request,
-            "This item is not in your bag.",
+            _("This item is not in your bag."),
         )
 
         return redirect(
@@ -454,7 +473,7 @@ def adjust_bag(request, item_id):
         if customisation_key not in size_items:
             messages.error(
                 request,
-                "This customised item is not in your bag.",
+                _("This customised item is not in your bag."),
             )
 
             return redirect(
@@ -484,9 +503,14 @@ def adjust_bag(request, item_id):
             messages.success(
                 request,
                 (
-                    f"Updated size {size.upper()} "
-                    f"{product.name} quantity to "
-                    f"{quantity}"
+                    _(
+                        "Updated size %(size)s %(name)s quantity "
+                        "to %(quantity)s"
+                    ) % {
+                        "size": size.upper(),
+                        "name": product.display_name,
+                        "quantity": quantity,
+                    }
                 ),
             )
         else:
@@ -514,8 +538,11 @@ def adjust_bag(request, item_id):
             messages.success(
                 request,
                 (
-                    f"Removed size {size.upper()} "
-                    f"{product.name} from your bag"
+                    _("Removed size %(size)s %(name)s from your bag")
+                    % {
+                        "size": size.upper(),
+                        "name": product.display_name,
+                    }
                 ),
             )
 
@@ -528,7 +555,7 @@ def adjust_bag(request, item_id):
         if customisation_key not in customisations:
             messages.error(
                 request,
-                "This customised item is not in your bag.",
+                _("This customised item is not in your bag."),
             )
 
             return redirect(
@@ -558,8 +585,11 @@ def adjust_bag(request, item_id):
             messages.success(
                 request,
                 (
-                    f"Updated {product.name} quantity "
-                    f"to {quantity}"
+                    _("Updated %(name)s quantity to %(quantity)s")
+                    % {
+                        "name": product.display_name,
+                        "quantity": quantity,
+                    }
                 ),
             )
         else:
@@ -576,7 +606,8 @@ def adjust_bag(request, item_id):
 
             messages.success(
                 request,
-                f"Removed {product.name} from your bag",
+                _("Removed %(name)s from your bag")
+                % {"name": product.display_name},
             )
 
     request.session["bag"] = bag
@@ -661,8 +692,11 @@ def remove_from_bag(request, item_id):
             messages.success(
                 request,
                 (
-                    f"Removed size {size.upper()} "
-                    f"{product.name} from your bag"
+                    _("Removed size %(size)s %(name)s from your bag")
+                    % {
+                        "size": size.upper(),
+                        "name": product.display_name,
+                    }
                 ),
             )
 
@@ -685,7 +719,8 @@ def remove_from_bag(request, item_id):
 
             messages.success(
                 request,
-                f"Removed {product.name} from your bag",
+                _("Removed %(name)s from your bag")
+                % {"name": product.display_name},
             )
 
         request.session["bag"] = bag
@@ -702,7 +737,7 @@ def remove_from_bag(request, item_id):
     except (KeyError, TypeError) as error:
         messages.error(
             request,
-            f"Error removing item: {error}",
+            _("Error removing item: %(error)s") % {"error": error},
         )
 
         return HttpResponse(status=500)

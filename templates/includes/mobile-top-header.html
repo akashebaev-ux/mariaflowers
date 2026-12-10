@@ -1,3 +1,4 @@
+{% load i18n %}
 <ul class="list-inline list-unstyled mb-0">
 
     <li class="list-inline-item">
@@ -11,7 +12,7 @@
         >
             <div class="text-center">
                 <div><i class="fas fa-search fa-lg"></i></div>
-                <p class="my-0">Search</p>
+                <p class="my-0">{% trans "Search" %}</p>
             </div>
         </a>
 
@@ -27,15 +28,15 @@
                         class="form-control border border-black rounded-0"
                         type="text"
                         name="q"
-                        placeholder="Search our site"
-                        aria-label="Search products"
+                        placeholder="{% trans 'Search our site' %}"
+                        aria-label="{% trans 'Search products' %}"
                     >
 
                     <div class="input-group-append">
                         <button
                             class="form-control btn btn-black border border-black rounded-0"
                             type="submit"
-                            aria-label="Submit search"
+                            aria-label="{% trans 'Submit search' %}"
                         >
                             <span class="icon">
                                 <i class="fas fa-search"></i>
@@ -46,6 +47,11 @@
                 </div>
             </form>
         </div>
+    </li>
+
+
+    <li class="list-inline-item dropdown d-lg-none">
+        {% include 'includes/language-switcher.html' with switcher_id='mobile-language-options' link_classes='d-block d-lg-none' %}
     </li>
 
 
@@ -61,7 +67,7 @@
         >
             <div class="text-center">
                 <div><i class="fas fa-user fa-lg"></i></div>
-                <p class="my-0">My Account</p>
+                <p class="my-0">{% trans "My Account" %}</p>
             </div>
         </a>
 
@@ -77,26 +83,26 @@
                         href="{% url 'add_product' %}"
                         class="dropdown-item"
                     >
-                        Product Management
+                        {% trans "Product Management" %}
                     </a>
                 {% endif %}
 
                 <a href="{% url 'profile' %}" class="dropdown-item">
-                    My Profile
+                    {% trans "My Profile" %}
                 </a>
 
                 <a href="{% url 'account_logout' %}" class="dropdown-item">
-                    Logout
+                    {% trans "Logout" %}
                 </a>
 
             {% else %}
 
                 <a href="{% url 'account_signup' %}" class="dropdown-item">
-                    Register
+                    {% trans "Register" %}
                 </a>
 
                 <a href="{% url 'account_login' %}" class="dropdown-item">
-                    Login
+                    {% trans "Login" %}
                 </a>
 
             {% endif %}

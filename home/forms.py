@@ -1,4 +1,6 @@
 from django import forms
+from django.utils.translation import gettext_lazy as _
+
 from .models import ContactMessage
 from .models import NewsletterSubscriber
 
@@ -22,19 +24,19 @@ class ContactForm(forms.ModelForm):
             "name": forms.TextInput(
                 attrs={
                     "class": "form-control",
-                    "placeholder": "Your full name",
+                    "placeholder": _("Your full name"),
                 }
             ),
             "email": forms.EmailInput(
                 attrs={
                     "class": "form-control",
-                    "placeholder": "Your email address",
+                    "placeholder": _("Your email address"),
                 }
             ),
             "phone": forms.TextInput(
                 attrs={
                     "class": "form-control",
-                    "placeholder": "Your phone number",
+                    "placeholder": _("Your phone number"),
                     "inputmode": "numeric",
                     "pattern": "[0-9]*",
                 }
@@ -47,14 +49,14 @@ class ContactForm(forms.ModelForm):
             "order_reference": forms.TextInput(
                 attrs={
                     "class": "form-control",
-                    "placeholder": "Order number, if applicable",
+                    "placeholder": _("Order number, if applicable"),
                 }
             ),
             "message": forms.Textarea(
                 attrs={
                     "class": "form-control",
                     "rows": 8,
-                    "placeholder": "How can we help you?",
+                    "placeholder": _("How can we help you?"),
                 }
             ),
         }
@@ -64,7 +66,7 @@ class ContactForm(forms.ModelForm):
 
         if phone and not phone.isdigit():
             raise forms.ValidationError(
-                "Phone number must contain numbers only."
+                _("Phone number must contain numbers only.")
             )
 
         return phone
@@ -80,8 +82,8 @@ class NewsletterForm(forms.ModelForm):
             "email": forms.EmailInput(
                 attrs={
                     "class": "form-control",
-                    "placeholder": "Enter your email",
-                    "aria-label": "Email address",
+                    "placeholder": _("Enter your email"),
+                    "aria-label": _("Email address"),
                 }
             ),
         }

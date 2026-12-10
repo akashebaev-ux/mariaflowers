@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load i18n %}
 {% load static %}
 
 {% block content %}
@@ -8,21 +9,21 @@
 
             <div class="text-center">
 
-                <h1>Delete Product</h1>
+                <h1>{% trans "Delete Product" %}</h1>
 
                 <hr>
 
                 <p class="lead">
-                    Are you sure you want to delete
-                    <strong>{{ product.name }}</strong>?
+                    {% blocktrans trimmed with name=product.display_name %}Are you sure you want to delete
+                    <strong>{{ name }}</strong>?{% endblocktrans %}
                 </p>
 
                 <div class="alert alert-danger">
-                    <strong>Warning:</strong>
-                    If you select
+                    <strong>{% trans "Warning:" %}</strong>
+                    {% blocktrans trimmed %}If you select
                     <strong>Yes, Delete Permanently</strong>,
                     this product will be permanently deleted
-                    and cannot be recovered.
+                    and cannot be recovered.{% endblocktrans %}
                 </div>
 
                 <form
@@ -35,14 +36,14 @@
                         href="{% url 'product_detail' product.id %}"
                         class="btn btn-outline-black rounded-0"
                     >
-                        No, Cancel
+                        {% trans "No, Cancel" %}
                     </a>
 
                     <button
                         type="submit"
                         class="btn btn-danger rounded-0"
                     >
-                        Yes, Delete Permanently
+                        {% trans "Yes, Delete Permanently" %}
                     </button>
                 </form>
 

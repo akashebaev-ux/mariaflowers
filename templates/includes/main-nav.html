@@ -1,3 +1,4 @@
+{% load i18n %}
 <div class="collapse navbar-collapse" id="main-nav">
     <ul class="navbar-nav w-auto mx-auto">
 
@@ -8,7 +9,7 @@
                 href="{% url 'home' %}"
                 id="home-link"
             >
-                Home
+                {% trans "Home" %}
             </a>
         </li>
 
@@ -23,7 +24,7 @@
                 aria-haspopup="true"
                 aria-expanded="false"
             >
-                All Products
+                {% trans "All Products" %}
             </a>
 
             <div
@@ -35,21 +36,21 @@
                     href="{% url 'products' %}?sort=price&direction=asc"
                     class="dropdown-item"
                 >
-                    By Price
+                    {% trans "By Price" %}
                 </a>
 
                 <a
                     href="{% url 'products' %}?sort=rating&direction=desc"
                     class="dropdown-item"
                 >
-                    By Rating
+                    {% trans "By Rating" %}
                 </a>
 
                 <a
                     href="{% url 'products' %}?sort=category&direction=asc"
                     class="dropdown-item"
                 >
-                    By Category
+                    {% trans "By Category" %}
                 </a>
 
                 <div class="dropdown-divider"></div>
@@ -58,7 +59,7 @@
                     href="{% url 'products' %}"
                     class="dropdown-item"
                 >
-                    All Products
+                    {% trans "All Products" %}
                 </a>
             </div>
         </li>
@@ -74,7 +75,7 @@
                 aria-haspopup="true"
                 aria-expanded="false"
             >
-                Flowers
+                {% trans "Flowers" %}
             </a>
 
             <div
@@ -86,35 +87,35 @@
                     href="{% url 'products' %}?category=Roses"
                     class="dropdown-item"
                 >
-                    Roses
+                    {% trans "Roses" %}
                 </a>
 
                 <a
                     href="{% url 'products' %}?category=Lilies"
                     class="dropdown-item"
                 >
-                    Lilies
+                    {% trans "Lilies" %}
                 </a>
 
                 <a
                     href="{% url 'products' %}?category=Peonies"
                     class="dropdown-item"
                 >
-                    Peonies
+                    {% trans "Peonies" %}
                 </a>
 
                 <a
                     href="{% url 'products' %}?category=Mixed"
                     class="dropdown-item"
                 >
-                    Mixed Bouquets
+                    {% trans "Mixed Bouquets" %}
                 </a>
 
                 <a
                     href="{% url 'products' %}?category=other-flowers"
                     class="dropdown-item"
                 >
-                    Other Flowers
+                    {% trans "Other Flowers" %}
                 </a>
 
                 <div class="dropdown-divider"></div>
@@ -123,7 +124,7 @@
                     href="{% url 'products' %}?category=Roses,Lilies,Peonies,Mixed,other-flowers"
                     class="dropdown-item"
                 >
-                    All Flowers
+                    {% trans "All Flowers" %}
                 </a>
             </div>
         </li>
@@ -135,7 +136,7 @@
                 href="{% url 'products' %}?category=Gifts"
                 id="gifts-link"
             >
-                Gifts
+                {% trans "Gifts" %}
             </a>
         </li>
 
@@ -146,7 +147,7 @@
                 href="{% url 'products' %}?category=deals"
                 id="specials-link"
             >
-                Special Offers
+                {% trans "Special Offers" %}
             </a>
         </li>
 
