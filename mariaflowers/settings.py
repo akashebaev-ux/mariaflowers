@@ -286,6 +286,18 @@ WHATSAPP_BUSINESS_ACCOUNT_ID = os.getenv(
     "",
 )
 
+# Telegram order alerts
+# TELEGRAM_BOT_TOKEN comes from @BotFather. TELEGRAM_CHAT_IDS is one or
+# more chat ids (people or groups), separated by commas. Run
+# "python manage.py telegram_setup" to find them.
+
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
+TELEGRAM_CHAT_IDS = [
+    chat_id.strip()
+    for chat_id in os.getenv("TELEGRAM_CHAT_IDS", "").split(",")
+    if chat_id.strip()
+]
+
 # --------------------------------------------------------
 # Security settings
 # --------------------------------------------------------

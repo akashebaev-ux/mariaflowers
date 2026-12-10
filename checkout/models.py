@@ -156,6 +156,12 @@ class Order(models.Model):
         null=True,
         blank=True,
     )
+    # When the shop was alerted about this order on Telegram.
+    telegram_sent_at = models.DateTimeField(
+        null=True,
+        blank=True,
+        editable=False,
+    )
     status = models.CharField(
         max_length=30,
         choices=ORDER_STATUS_CHOICES,

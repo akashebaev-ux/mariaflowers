@@ -18,12 +18,35 @@ from .models import (
     Order,
     OrderLineItem,
 )
+from .telegram import send_paid_order_telegram
 from .whatsapp import send_paid_order_whatsapp
 
 
 logger = logging.getLogger(__name__)
 
 MAX_GREETING_MESSAGE_LENGTH = 250
+
+
+def notify_shop_about_paid_order(order):
+    """
+    Alert the shop about a paid order on Telegram and WhatsApp.
+    A failure in one channel never stops the other.
+    """
+
+    channels = (
+        ("Telegram", send_paid_order_telegram),
+        ("WhatsApp", send_paid_order_whatsapp),
+    )
+
+    for channel, send in channels:
+        try:
+            send(order)
+        except Exception:
+            logger.exception(
+                "%s alert failed for order %s",
+                channel,
+                order.order_number,
+            )
 
 
 class StripeWH_Handler:
@@ -495,9 +518,7 @@ class StripeWH_Handler:
                 )
 
             transaction.on_commit(
-                lambda order=order: (
-                    send_paid_order_whatsapp(order)
-                )
+                lambda order=order: notify_shop_about_paid_order(order)
             )
 
             try:
@@ -564,9 +585,7 @@ class StripeWH_Handler:
             )
 
             transaction.on_commit(
-                lambda order=order: (
-                    send_paid_order_whatsapp(order)
-                )
+                lambda order=order: notify_shop_about_paid_order(order)
             )
 
         except Exception as error:
