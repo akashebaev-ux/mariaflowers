@@ -1,4 +1,4 @@
-{% load i18n %}{% autoescape off %}{% blocktrans with name=order.full_name %}Hello {{ name }},{% endblocktrans %}
+{% load i18n currency %}{% autoescape off %}{% blocktrans with name=order.full_name %}Hello {{ name }},{% endblocktrans %}
 
 {% trans "Thank you for choosing Maria Flowers!" %}
 
@@ -8,11 +8,11 @@
 {% trans "Order Date:" %} {{ order.date }}
 
 {% trans "Delivery Date:" %} {{ order.delivery_date|date:"d F Y" }}
-{% trans "Delivery Time:" %} {{ order.get_delivery_time_display }}
+{% trans "Delivery Time:" %} {{ order.delivery_time }}
 
-{% trans "Order Total:" %} ${{ order.order_total }}
-{% trans "Delivery:" %} ${{ order.delivery_cost }}
-{% trans "Grand Total:" %} ${{ order.grand_total }}
+{% trans "Order Total:" %} {{ order.order_total|tenge }}
+{% trans "Delivery:" %} {{ order.delivery_cost|tenge }}
+{% trans "Grand Total:" %} {{ order.grand_total|tenge }}
 
 {% trans "Delivery Address:" %}
 {{ order.street_address1 }}

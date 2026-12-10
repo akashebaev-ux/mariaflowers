@@ -1,0 +1,61 @@
+{% load i18n %}
+{% comment %}
+    Delivery date and exact time inputs.
+    Parameters: prefix (unique id prefix), date_value, time_value.
+    The earliest time a customer can choose is one hour from now
+    (earliest_delivery comes from the bag context processor).
+{% endcomment %}
+<div
+    class="js-delivery-fields"
+    data-earliest-date="{{ earliest_delivery|date:'Y-m-d' }}"
+    data-earliest-time="{{ earliest_delivery|time:'H:i' }}"
+>
+    <div class="delivery-field mb-3">
+        <label
+            for="{{ prefix }}delivery-date"
+            class="font-weight-bold"
+        >
+            {% trans "Delivery date" %}
+        </label>
+
+        <input
+            type="date"
+            id="{{ prefix }}delivery-date"
+            name="delivery_date"
+            class="form-control js-delivery-date"
+            min="{{ earliest_delivery|date:'Y-m-d' }}"
+            value="{{ date_value|default:'' }}"
+            aria-describedby="{{ prefix }}delivery-help"
+            required
+        >
+    </div>
+
+    <div class="delivery-field mb-3">
+        <label
+            for="{{ prefix }}delivery-time"
+            class="font-weight-bold"
+        >
+            {% trans "Delivery time" %}
+        </label>
+
+        <input
+            type="time"
+            id="{{ prefix }}delivery-time"
+            name="delivery_time"
+            class="form-control js-delivery-time"
+            value="{{ time_value|default:'' }}"
+            aria-describedby="{{ prefix }}delivery-help"
+            required
+        >
+    </div>
+
+    <p
+        id="{{ prefix }}delivery-help"
+        class="delivery-earliest-date mb-3"
+    >
+        {% blocktrans trimmed with time=earliest_delivery|time:"H:i" date=earliest_delivery|date:"j E Y" %}
+            Choose any time at least 1 hour from now.
+            Earliest available: {{ time }}, {{ date }}.
+        {% endblocktrans %}
+    </p>
+</div>

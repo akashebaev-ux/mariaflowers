@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load static %}
+{% load static currency %}
 {% load bag_tools i18n %}
 {% get_current_language as LANGUAGE_CODE %}
 
@@ -127,7 +127,7 @@
                                 {% if item.extra_flowers > 0 %}
                                     <p class="my-0 small text-muted">
                                         {% trans "Additional flower price:" %}
-                                        {% blocktrans with price=item.product.extra_flower_price|floatformat:2 %}${{ price }} each{% endblocktrans %}
+                                        {% blocktrans with price=item.product.extra_flower_price|tenge %}{{ price }} each{% endblocktrans %}
                                     </p>
                                 {% endif %}
                             {% endif %}
@@ -150,7 +150,7 @@
 
                         <div class="col-3 text-right">
                             <p class="my-0 small text-muted">
-                                ${{ item.subtotal|floatformat:2 }}
+                                {{ item.subtotal|tenge }}
                             </p>
                         </div>
                     </div>
@@ -175,16 +175,16 @@
 
                     <div class="col-3">
                         <p class="my-0">
-                            ${{ total|floatformat:2 }}
+                            {{ total|tenge }}
                         </p>
 
                         <p class="my-0">
-                            ${{ delivery|floatformat:2 }}
+                            {{ delivery|tenge }}
                         </p>
 
                         <p class="my-0">
                             <strong>
-                                ${{ grand_total|floatformat:2 }}
+                                {{ grand_total|tenge }}
                             </strong>
                         </p>
                     </div>
@@ -333,7 +333,7 @@
                             <span>
                                 {% trans "Your card will be charged" %}
                                 <strong>
-                                    ${{ grand_total|floatformat:2 }}
+                                    {{ grand_total|tenge }}
                                 </strong>
                             </span>
                         </p>

@@ -1,4 +1,4 @@
-{% load i18n %}
+{% load i18n currency %}
 <ul class="list-inline list-unstyled mb-0">
 
     <li class="list-inline-item">
@@ -125,9 +125,9 @@
 
                 <p class="my-0">
                     {% if grand_total %}
-                        ${{ grand_total|floatformat:2 }}
+                        {{ grand_total|tenge }}
                     {% else %}
-                        $0.00
+                        0 ₸
                     {% endif %}
                 </p>
 

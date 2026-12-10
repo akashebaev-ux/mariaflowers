@@ -1,19 +1,19 @@
-{% load i18n %}
+{% load i18n currency %}
 <p class="h6">
-    <strong>{% trans "Bag Total:" %} ${{ total|floatformat:2 }}</strong>
+    <strong>{% trans "Bag Total:" %} {{ total|tenge }}</strong>
 </p>
 
 <p class="h6">
-    {% trans "Delivery:" %} ${{ delivery|floatformat:2 }}
+    {% trans "Delivery:" %} {{ delivery|tenge }}
 </p>
 
 <p class="h4 mt-4">
-    <strong>{% trans "Grand Total:" %} ${{ grand_total|floatformat:2 }}</strong>
+    <strong>{% trans "Grand Total:" %} {{ grand_total|tenge }}</strong>
 </p>
 
 {% if free_delivery_delta > 0 %}
     <p class="mb-1 text-danger">
-        {% blocktrans trimmed %}You could get free delivery by spending just
-        <strong>${{ free_delivery_delta }}</strong> more!{% endblocktrans %}
+        {% blocktrans trimmed with amount=free_delivery_delta|tenge %}You could get free delivery by spending just
+        <strong>{{ amount }}</strong> more!{% endblocktrans %}
     </p>
 {% endif %}

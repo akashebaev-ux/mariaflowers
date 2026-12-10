@@ -1,4 +1,5 @@
 import uuid
+from decimal import ROUND_HALF_UP, Decimal
 
 from django.conf import settings
 from django.core.exceptions import ValidationError
@@ -14,16 +15,6 @@ from django_countries.fields import CountryField
 
 from products.models import Product
 from profiles.models import UserProfile
-
-
-DELIVERY_TIME_CHOICES = [
-    ("09:00-11:00", "09:00-11:00"),
-    ("11:00-13:00", "11:00-13:00"),
-    ("13:00-15:00", "13:00-15:00"),
-    ("15:00-17:00", "15:00-17:00"),
-    ("17:00-19:00", "17:00-19:00"),
-    ("19:00-21:00", "19:00-21:00"),
-]
 
 
 ORDER_STATUS_PENDING = "pending"
@@ -119,9 +110,10 @@ class Order(models.Model):
         null=True,
         blank=True,
     )
+    # Exact delivery time chosen by the customer, e.g. "19:30".
+    # Older orders may hold a time range such as "09:00-11:00".
     delivery_time = models.CharField(
         max_length=20,
-        choices=DELIVERY_TIME_CHOICES,
         null=True,
         blank=True,
     )
@@ -129,7 +121,7 @@ class Order(models.Model):
         auto_now_add=True,
     )
     delivery_cost = models.DecimalField(
-        max_digits=6,
+        max_digits=10,
         decimal_places=2,
         null=False,
         default=0,
@@ -196,11 +188,12 @@ class Order(models.Model):
         )
 
         if self.order_total < settings.FREE_DELIVERY_THRESHOLD:
+            # Delivery is charged in whole tenge.
             self.delivery_cost = (
-                self.order_total
+                Decimal(self.order_total)
                 * settings.STANDARD_DELIVERY_PERCENTAGE
                 / 100
-            )
+            ).quantize(Decimal("1"), rounding=ROUND_HALF_UP)
         else:
             self.delivery_cost = 0
 

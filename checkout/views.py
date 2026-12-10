@@ -21,6 +21,7 @@ from django.views.decorators.http import (
 )
 
 from bag.contexts import bag_contents
+from bag.delivery import session_delivery_is_too_soon
 from products.models import Product
 from profiles.forms import UserProfileForm
 from profiles.models import UserProfile
@@ -41,6 +42,12 @@ from .models import (
 @require_POST
 def cache_checkout_data(request):
     """Store bag and checkout details in Stripe metadata."""
+
+    # Stop before payment if the delivery time is no longer at least
+    # one hour away. The page then reloads and the checkout view sends
+    # the customer back to the bag to choose a new time.
+    if session_delivery_is_too_soon(request):
+        return HttpResponse(status=400)
 
     try:
         client_secret = request.POST.get(
@@ -383,6 +390,16 @@ def checkout(request):
                 _("There's nothing in your bag at the moment."),
             )
             return redirect(reverse("products"))
+
+        if session_delivery_is_too_soon(request):
+            messages.error(
+                request,
+                _(
+                    "Your delivery time is now less than 1 hour away. "
+                    "Please choose a new delivery time."
+                ),
+            )
+            return redirect(reverse("view_bag"))
 
         current_bag = bag_contents(request)
         total = current_bag["grand_total"]

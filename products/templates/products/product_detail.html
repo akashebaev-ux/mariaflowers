@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load i18n %}
+{% load i18n currency %}
 {% load static %}
 
 {% block page_title %}
@@ -67,7 +67,7 @@
                 </h1>
 
                 <p class="lead mb-0 text-left font-weight-bold">
-                    {% trans "Base price:" %} ${{ product.price|floatformat:2 }}
+                    {% trans "Base price:" %} {{ product.price|tenge }}
                 </p>
 
                 {% if product.category %}
@@ -150,80 +150,7 @@
                                 <div class="col-12 mt-4">
                                     <div class="delivery-selection mb-4">
 
-                                        <div class="delivery-field mb-3">
-                                            <label
-                                                for="delivery-date"
-                                                class="font-weight-bold"
-                                            >
-                                                {% trans "Delivery date" %}
-                                            </label>
-
-                                            <input
-                                                type="date"
-                                                id="delivery-date"
-                                                name="delivery_date"
-                                                class="form-control"
-                                                min="{{ today|date:'Y-m-d' }}"
-                                                aria-describedby="delivery-date-help"
-                                                required
-                                            >
-                                        </div>
-
-                                        <div class="delivery-field mb-3">
-                                            <label
-                                                for="delivery-time"
-                                                class="font-weight-bold"
-                                            >
-                                                {% trans "Delivery time" %}
-                                            </label>
-
-                                            <select
-                                                id="delivery-time"
-                                                name="delivery_time"
-                                                class="form-control"
-                                                required
-                                            >
-                                                <option
-                                                    value=""
-                                                    selected
-                                                    disabled
-                                                >
-                                                    {% trans "Select a time" %}
-                                                </option>
-
-                                                <option value="09:00-11:00">
-                                                    09:00-11:00
-                                                </option>
-
-                                                <option value="11:00-13:00">
-                                                    11:00-13:00
-                                                </option>
-
-                                                <option value="13:00-15:00">
-                                                    13:00-15:00
-                                                </option>
-
-                                                <option value="15:00-17:00">
-                                                    15:00-17:00
-                                                </option>
-
-                                                <option value="17:00-19:00">
-                                                    17:00-19:00
-                                                </option>
-
-                                                <option value="19:00-21:00">
-                                                    19:00-21:00
-                                                </option>
-                                            </select>
-                                        </div>
-
-                                        <p
-                                            id="delivery-date-help"
-                                            class="delivery-earliest-date mb-3"
-                                        >
-                                            {% trans "Earliest available date:" %}
-                                            {{ today|date:"d F Y" }}
-                                        </p>
+                                        {% include "bag/delivery-fields.html" with prefix="" date_value=delivery_details.delivery_date time_value=delivery_details.delivery_time %}
 
                                         <div
                                             class="delivery-note"
@@ -258,7 +185,7 @@
                                             <strong>
                                                 {% trans "Price for one additional flower:" %}
                                             </strong>
-                                            ${{ product.extra_flower_price|floatformat:2 }}
+                                            {{ product.extra_flower_price|tenge }}
                                         </p>
 
                                         <p class="mb-3">
@@ -267,7 +194,7 @@
                                             </strong>
 
                                             <span id="additional-flowers-total">
-                                                $0.00
+                                                0 ₸
                                             </span>
                                         </p>
 
@@ -471,7 +398,7 @@
 
                                 <p class="h4 font-weight-bold">
                                     <span id="custom-product-total">
-                                        ${{ product.price|floatformat:2 }}
+                                        {{ product.price|tenge }}
                                     </span>
                                 </p>
                             </div>
@@ -682,6 +609,12 @@
 {{ block.super }}
 
 {% include "products/includes/quantity_input_script.html" %}
+
+<script src="{% static 'products/currency.js' %}"></script>
+
+{% if not product.allows_greeting_message %}
+    <script src="{% static 'bag/delivery_time.js' %}"></script>
+{% endif %}
 
 {% if not product.allows_greeting_message and product.category.name != 'Gifts' %}
     <script src="{% static 'products/product_customisation.js' %}"></script>

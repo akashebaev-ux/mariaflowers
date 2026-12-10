@@ -1,4 +1,5 @@
 /* jshint esversion: 6 */
+/* global formatTenge */
 
 document.addEventListener("DOMContentLoaded", function () {
     const messageField = document.getElementById(
@@ -58,7 +59,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         const total = productPrice * quantity;
 
-        totalElement.textContent = `$${total.toFixed(2)}`;
+        totalElement.textContent = formatTenge(total);
     }
 
     if (messageField) {

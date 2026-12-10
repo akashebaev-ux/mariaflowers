@@ -1,9 +1,11 @@
-from decimal import Decimal
+from decimal import ROUND_HALF_UP, Decimal
 
 from django.conf import settings
 from django.shortcuts import get_object_or_404
 
 from products.models import Product
+
+from .delivery import earliest_delivery, session_delivery_is_too_soon
 
 
 def _get_line_data(line_data):
@@ -178,11 +180,12 @@ def bag_contents(request):
     )
 
     if total < free_delivery_threshold:
+        # Delivery is charged in whole tenge.
         delivery = (
             total
             * delivery_percentage
             / Decimal("100")
-        )
+        ).quantize(Decimal("1"), rounding=ROUND_HALF_UP)
 
         free_delivery_delta = (
             free_delivery_threshold
@@ -208,6 +211,8 @@ def bag_contents(request):
         "free_delivery_threshold": free_delivery_threshold,
         "grand_total": grand_total,
         "delivery_details": delivery_details,
+        "earliest_delivery": earliest_delivery(),
+        "delivery_too_soon": session_delivery_is_too_soon(request),
     }
 
     return context

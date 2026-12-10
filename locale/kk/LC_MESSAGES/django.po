@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MariaFlowers\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 11:39+0000\n"
+"POT-Creation-Date: 2026-12-10 18:09+0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Kazakh\n"
@@ -37,11 +37,11 @@ msgstr "Барлығы:"
 #: bag/templates/bag/bag-total.html:16
 #, python-format
 msgid ""
-"You could get free delivery by spending just "
-"<strong>$%(free_delivery_delta)s</strong> more!"
+"You could get free delivery by spending just <strong>%(amount)s</strong> "
+"more!"
 msgstr ""
-"Тағы <strong>$%(free_delivery_delta)s</strong> сомасына тауар қоссаңыз, "
-"жеткізу тегін болады!"
+"Тағы <strong>%(amount)s</strong> сомасына тауар қоссаңыз, жеткізу тегін "
+"болады!"
 
 #: bag/templates/bag/bag.html:6
 msgid "Shopping Bag | MariaFlowers"
@@ -59,20 +59,25 @@ msgstr ""
 msgid "Shopping Bag"
 msgstr "Себет"
 
-#: bag/templates/bag/bag.html:59 bag/templates/bag/bag.html:185
+#: bag/templates/bag/bag.html:59 bag/templates/bag/bag.html:196
 msgid "Delivery details"
 msgstr "Жеткізу мәліметтері"
 
-#: bag/templates/bag/bag.html:63 bag/templates/bag/bag.html:189
-msgid "Date:"
-msgstr "Күні:"
+#: bag/templates/bag/bag.html:73 bag/templates/bag/bag.html:210
+msgid "Update delivery time"
+msgstr "Жеткізу уақытын өзгерту"
 
-#: bag/templates/bag/bag.html:68 bag/templates/bag/bag.html:194
-msgid "Time:"
-msgstr "Уақыты:"
+#: bag/templates/bag/bag.html:78 bag/templates/bag/bag.html:215
+#: checkout/views.py:398
+msgid ""
+"Your delivery time is now less than 1 hour away. Please choose a new "
+"delivery time."
+msgstr ""
+"Таңдалған жеткізу уақытына 1 сағаттан аз қалды. Жеткізудің жаңа уақытын "
+"таңдаңыз."
 
-#: bag/templates/bag/bag.html:73 bag/templates/bag/bag.html:202
-#: products/templates/products/product_detail.html:239
+#: bag/templates/bag/bag.html:84 bag/templates/bag/bag.html:224
+#: products/templates/products/product_detail.html:166
 msgid ""
 "Order preparation and delivery may take 30-60 minutes, depending on traffic "
 "conditions and order volume."
@@ -80,46 +85,63 @@ msgstr ""
 "Тапсырысты дайындау мен жеткізу көлік қозғалысы мен тапсырыстар санына "
 "байланысты 30–60 минутқа созылуы мүмкін."
 
-#: bag/templates/bag/bag.html:83
+#: bag/templates/bag/bag.html:94
 msgid "A summary of your bag contents is below"
 msgstr "Себетіңіздің мазмұны төменде көрсетілген"
 
-#: bag/templates/bag/bag.html:100
+#: bag/templates/bag/bag.html:111
 msgid "Price Each:"
 msgstr "Бір данасының бағасы:"
 
-#: bag/templates/bag/bag.html:105
+#: bag/templates/bag/bag.html:116
 msgid "Subtotal:"
 msgstr "Аралық сома:"
 
-#: bag/templates/bag/bag.html:140
+#: bag/templates/bag/bag.html:151
 msgid "Product Info"
 msgstr "Тауар туралы ақпарат"
 
-#: bag/templates/bag/bag.html:142 products/forms.py:24
+#: bag/templates/bag/bag.html:153 products/forms.py:24
 msgid "Price"
 msgstr "Бағасы"
 
-#: bag/templates/bag/bag.html:143
+#: bag/templates/bag/bag.html:154
 msgid "Qty"
 msgstr "Саны"
 
-#: bag/templates/bag/bag.html:144 checkout/templates/checkout/checkout.html:66
+#: bag/templates/bag/bag.html:155 checkout/templates/checkout/checkout.html:66
 msgid "Subtotal"
 msgstr "Аралық сома"
 
-#: bag/templates/bag/bag.html:228
+#: bag/templates/bag/bag.html:250
 msgid "Your bag is empty."
 msgstr "Себетіңіз бос."
 
-#: bag/templates/bag/bag.html:240 bag/templates/bag/checkout-buttons.html:6
-#: products/templates/products/product_detail.html:491
+#: bag/templates/bag/bag.html:262 bag/templates/bag/checkout-buttons.html:6
+#: products/templates/products/product_detail.html:418
 msgid "Keep Shopping"
 msgstr "Сатып алуды жалғастыру"
 
 #: bag/templates/bag/checkout-buttons.html:9
 msgid "Secure Checkout"
 msgstr "Қауіпсіз рәсімдеу"
+
+#: bag/templates/bag/delivery-fields.html:18
+msgid "Delivery date"
+msgstr "Жеткізу күні"
+
+#: bag/templates/bag/delivery-fields.html:38
+msgid "Delivery time"
+msgstr "Жеткізу уақыты"
+
+#: bag/templates/bag/delivery-fields.html:56
+#, python-format
+msgid ""
+"Choose any time at least 1 hour from now. Earliest available: %(time)s, "
+"%(date)s."
+msgstr ""
+"Қазірден бастап кемінде 1 сағаттан кейінгі кез келген уақытты таңдаңыз. Ең "
+"жақын қолжетімді уақыт: %(time)s, %(date)s."
 
 #: bag/templates/bag/product-info.html:7
 #: checkout/templates/checkout/checkout.html:102
@@ -160,8 +182,8 @@ msgstr "Қосымша гүлдің бағасы:"
 #: bag/templates/bag/product-info.html:39
 #: checkout/templates/checkout/checkout.html:130
 #, python-format
-msgid "$%(price)s each"
-msgstr "Әрқайсысы $%(price)s"
+msgid "%(price)s each"
+msgstr "әрқайсысы %(price)s"
 
 #: bag/templates/bag/product-info.html:48
 #: checkout/templates/checkout/checkout.html:141
@@ -170,12 +192,12 @@ msgid "Greeting card message"
 msgstr "Ашықхат мәтіні"
 
 #: bag/templates/bag/quantity-form.html:14
-#: products/templates/products/product_detail.html:425
+#: products/templates/products/product_detail.html:352
 msgid "Decrease quantity"
 msgstr "Санын азайту"
 
 #: bag/templates/bag/quantity-form.html:37
-#: products/templates/products/product_detail.html:451
+#: products/templates/products/product_detail.html:378
 msgid "Increase quantity"
 msgstr "Санын көбейту"
 
@@ -189,87 +211,96 @@ msgstr "Жаңарту"
 msgid "Remove"
 msgstr "Жою"
 
-#: bag/views.py:87
+#: bag/views.py:71
 msgid "Please select a valid delivery date."
 msgstr "Жеткізудің дұрыс күнін таңдаңыз."
 
-#: bag/views.py:94
-msgid "Past delivery dates cannot be selected."
-msgstr "Өткен күнді жеткізу күні ретінде таңдауға болмайды."
+#: bag/views.py:80
+msgid "Please select a valid delivery time."
+msgstr "Жеткізудің дұрыс уақытын таңдаңыз."
 
-#: bag/views.py:101
-msgid "Please select an available delivery time."
-msgstr "Жеткізудің қолжетімді уақытын таңдаңыз."
+#: bag/views.py:89
+#, python-format
+msgid ""
+"Delivery must be at least 1 hour from now. The earliest available time is "
+"%(time)s on %(date)s."
+msgstr ""
+"Жеткізу кемінде 1 сағаттан кейін ғана мүмкін. Ең жақын қолжетімді уақыт: "
+"%(time)s, %(date)s."
 
-#: bag/views.py:157 bag/views.py:420
+#: bag/views.py:137
+msgid "Your delivery date and time have been updated."
+msgstr "Жеткізу күні мен уақыты жаңартылды."
+
+#: bag/views.py:185 bag/views.py:448
 msgid "Invalid quantity selected."
 msgstr "Таңдалған сан жарамсыз."
 
-#: bag/views.py:168 bag/views.py:430
+#: bag/views.py:196 bag/views.py:458
 #, python-format
 msgid "Quantity must be between 1 and %(max)s."
 msgstr "Саны 1 мен %(max)s аралығында болуы керек."
 
-#: bag/views.py:195
+#: bag/views.py:223
 #, python-format
 msgid "The greeting card message cannot exceed %(max)s characters."
 msgstr "Ашықхат мәтіні %(max)s таңбадан аспауы керек."
 
-#: bag/views.py:254 bag/views.py:339
+#: bag/views.py:282 bag/views.py:367
 #, python-format
 msgid "You can have a maximum of %(max)s of this product in your bag."
 msgstr "Себетте бұл тауардан ең көбі %(max)s дана болуы мүмкін."
 
-#: bag/views.py:272 bag/views.py:507
+#: bag/views.py:300 bag/views.py:535
 #, python-format
 msgid "Updated size %(size)s %(name)s quantity to %(quantity)s"
 msgstr "%(name)s (өлшемі %(size)s) саны %(quantity)s болып өзгертілді"
 
-#: bag/views.py:291
+#: bag/views.py:319
 #, python-format
 msgid "Added size %(size)s %(name)s to your bag"
 msgstr "%(name)s (өлшемі %(size)s) себетке қосылды"
 
-#: bag/views.py:298
+#: bag/views.py:326
 #, python-format
 msgid ""
 "Added size %(size)s %(name)s with %(extra)s additional flowers to your bag"
 msgstr "%(name)s (өлшемі %(size)s) %(extra)s қосымша гүлмен себетке қосылды"
 
-#: bag/views.py:356 bag/views.py:588
+#: bag/views.py:384 bag/views.py:616
 #, python-format
 msgid "Updated %(name)s quantity to %(quantity)s"
 msgstr "%(name)s саны %(quantity)s болып өзгертілді"
 
-#: bag/views.py:373
+#: bag/views.py:401
 #, python-format
 msgid "Added %(name)s to your bag"
 msgstr "%(name)s себетке қосылды"
 
-#: bag/views.py:377
+#: bag/views.py:405
 #, python-format
 msgid "Added %(name)s with %(extra)s additional flowers to your bag"
 msgstr "%(name)s %(extra)s қосымша гүлмен себетке қосылды"
 
-#: bag/views.py:453
+#: bag/views.py:481
 msgid "This item is not in your bag."
 msgstr "Бұл тауар себетіңізде жоқ."
 
-#: bag/views.py:476 bag/views.py:558
+#: bag/views.py:504 bag/views.py:586
 msgid "This customised item is not in your bag."
 msgstr "Таңдалған параметрлері бар бұл тауар себетіңізде жоқ."
 
-#: bag/views.py:541 bag/views.py:695
+#: bag/views.py:569 bag/views.py:723
 #, python-format
 msgid "Removed size %(size)s %(name)s from your bag"
 msgstr "%(name)s (өлшемі %(size)s) себеттен жойылды"
 
-#: bag/views.py:609 bag/views.py:722
+#: bag/views.py:637 bag/views.py:750
 #, python-format
 msgid "Removed %(name)s from your bag"
 msgstr "%(name)s себеттен жойылды"
 
-#: bag/views.py:740
+#: bag/views.py:768
 #, python-format
 msgid "Error removing item: %(error)s"
 msgstr "Тауарды жою кезінде қате шықты: %(error)s"
@@ -354,31 +385,31 @@ msgstr "Сіздің пікіріңіз (міндетті емес)"
 msgid "Bouquet Photo (Optional)"
 msgstr "Гүлшоқ фотосы (міндетті емес)"
 
-#: checkout/models.py:39
+#: checkout/models.py:30
 msgid "Pending"
 msgstr "Күтуде"
 
-#: checkout/models.py:43
+#: checkout/models.py:34
 msgid "Preparing"
 msgstr "Дайындалуда"
 
-#: checkout/models.py:47
+#: checkout/models.py:38
 msgid "Out for delivery"
 msgstr "Курьерге берілді"
 
-#: checkout/models.py:51
+#: checkout/models.py:42
 msgid "Completed"
 msgstr "Орындалды"
 
-#: checkout/models.py:55
+#: checkout/models.py:46
 msgid "Cancelled"
 msgstr "Бас тартылды"
 
-#: checkout/models.py:89
+#: checkout/models.py:80
 msgid "Country *"
 msgstr "Ел *"
 
-#: checkout/models.py:374
+#: checkout/models.py:367
 msgid "Only products from completed orders can be reviewed."
 msgstr "Тек орындалған тапсырыстардағы тауарларға пікір қалдыруға болады."
 
@@ -413,7 +444,7 @@ msgid "Qty:"
 msgstr "Саны:"
 
 #: checkout/templates/checkout/checkout.html:123
-#: products/templates/products/product_detail.html:329
+#: products/templates/products/product_detail.html:256
 msgid "Total flowers:"
 msgstr "Барлық гүлдер:"
 
@@ -680,7 +711,7 @@ msgid "Back to order"
 msgstr "Тапсырысқа оралу"
 
 #: checkout/templates/checkout/submit_review.html:46
-#: products/templates/products/product_detail.html:557
+#: products/templates/products/product_detail.html:484
 msgid "Review Product"
 msgstr "Пікір қалдыру"
 
@@ -724,21 +755,21 @@ msgstr "Пікірді жіберу"
 msgid "Cancel"
 msgstr "Бас тарту"
 
-#: checkout/views.py:75
+#: checkout/views.py:82
 msgid ""
 "Sorry, your payment cannot be processed right now. Please try again later."
 msgstr ""
 "Кешіріңіз, қазір төлемді өңдеу мүмкін емес. Кейінірек қайталап көріңіз."
 
-#: checkout/views.py:244 checkout/views.py:383
+#: checkout/views.py:251 checkout/views.py:390
 msgid "There's nothing in your bag at the moment."
 msgstr "Қазір себетіңізде ештеңе жоқ."
 
-#: checkout/views.py:300
+#: checkout/views.py:307
 msgid "Please select a delivery date and time."
 msgstr "Жеткізу күні мен уақытын таңдаңыз."
 
-#: checkout/views.py:332
+#: checkout/views.py:339
 msgid ""
 "One of the products in your bag wasn't found in our database. Please call us"
 " for assistance!"
@@ -746,7 +777,7 @@ msgstr ""
 "Себетіңіздегі тауарлардың бірі біздің дерекқордан табылмады. Көмек алу үшін "
 "бізге қоңырау шалыңыз!"
 
-#: checkout/views.py:349
+#: checkout/views.py:356
 msgid ""
 "There was a problem reading one of the items in your bag. Please remove it "
 "and add it again."
@@ -754,12 +785,12 @@ msgstr ""
 "Себетіңіздегі тауарлардың бірін оқу мүмкін болмады. Оны жойып, қайта "
 "қосыңыз."
 
-#: checkout/views.py:372
+#: checkout/views.py:379
 msgid ""
 "There was an error with your form. Please double-check your information."
 msgstr "Пішінде қате бар. Енгізілген мәліметтерді тексеріңіз."
 
-#: checkout/views.py:532
+#: checkout/views.py:549
 #, python-format
 msgid ""
 "Order successfully processed! Your order number is %(number)s. A "
@@ -768,27 +799,27 @@ msgstr ""
 "Тапсырыс сәтті рәсімделді! Тапсырыс нөміріңіз: %(number)s. Растау хаты "
 "%(email)s мекенжайына жіберіледі."
 
-#: checkout/views.py:573
+#: checkout/views.py:590
 msgid "You can review this order after it has been completed."
 msgstr "Бұл тапсырысқа ол орындалғаннан кейін пікір қалдыра аласыз."
 
-#: checkout/views.py:585
+#: checkout/views.py:602
 msgid "You have already reviewed this order."
 msgstr "Сіз бұл тапсырысқа пікір қалдырып қойғансыз."
 
-#: checkout/views.py:618
+#: checkout/views.py:635
 msgid "A review has already been submitted for this order."
 msgstr "Бұл тапсырысқа пікір бұрын жіберілген."
 
-#: checkout/views.py:631
+#: checkout/views.py:648
 msgid "Thank you! Your review has been submitted."
 msgstr "Рақмет! Пікіріңіз жіберілді."
 
-#: checkout/views.py:685
+#: checkout/views.py:702
 msgid "Helpful reaction removed."
 msgstr "«Пайдалы» белгісі алынып тасталды."
 
-#: checkout/views.py:694
+#: checkout/views.py:711
 msgid "You marked this review as helpful."
 msgstr "Сіз бұл пікірді пайдалы деп белгіледіңіз."
 
@@ -1332,117 +1363,101 @@ msgstr "Өңдеу"
 msgid "Delete"
 msgstr "Жою"
 
-#: products/templates/products/product_detail.html:158
-msgid "Delivery date"
-msgstr "Жеткізу күні"
-
-#: products/templates/products/product_detail.html:177
-msgid "Delivery time"
-msgstr "Жеткізу уақыты"
-
-#: products/templates/products/product_detail.html:191
-msgid "Select a time"
-msgstr "Уақытты таңдаңыз"
-
-#: products/templates/products/product_detail.html:224
-msgid "Earliest available date:"
-msgstr "Ең жақын қолжетімді күн:"
-
-#: products/templates/products/product_detail.html:238
+#: products/templates/products/product_detail.html:165
 msgid "Please note:"
 msgstr "Назар аударыңыз:"
 
-#: products/templates/products/product_detail.html:253
+#: products/templates/products/product_detail.html:180
 msgid "Flowers included:"
 msgstr "Гүлшоқтағы гүлдер:"
 
-#: products/templates/products/product_detail.html:259
+#: products/templates/products/product_detail.html:186
 msgid "Price for one additional flower:"
 msgstr "Бір қосымша гүлдің бағасы:"
 
-#: products/templates/products/product_detail.html:266
+#: products/templates/products/product_detail.html:193
 msgid "Additional flowers price:"
 msgstr "Қосымша гүлдердің бағасы:"
 
-#: products/templates/products/product_detail.html:276
+#: products/templates/products/product_detail.html:203
 msgid "Optional additional flowers:"
 msgstr "Қосымша гүлдер (қалауыңыз бойынша):"
 
-#: products/templates/products/product_detail.html:288
+#: products/templates/products/product_detail.html:215
 msgid "Remove one additional flower"
 msgstr "Бір қосымша гүлді алып тастау"
 
-#: products/templates/products/product_detail.html:315
+#: products/templates/products/product_detail.html:242
 msgid "Add one additional flower"
 msgstr "Бір қосымша гүл қосу"
 
-#: products/templates/products/product_detail.html:359
+#: products/templates/products/product_detail.html:286
 msgid "Add your message"
 msgstr "Тілегіңізді жазыңыз"
 
-#: products/templates/products/product_detail.html:365
+#: products/templates/products/product_detail.html:292
 msgid "(optional)"
 msgstr "(міндетті емес)"
 
-#: products/templates/products/product_detail.html:371
-#: products/templates/products/product_detail.html:374
+#: products/templates/products/product_detail.html:298
+#: products/templates/products/product_detail.html:301
 msgid "characters"
 msgstr "таңба"
 
-#: products/templates/products/product_detail.html:384
+#: products/templates/products/product_detail.html:311
 msgid "Write your message here..."
 msgstr "Тілегіңізді осында жазыңыз..."
 
-#: products/templates/products/product_detail.html:395
+#: products/templates/products/product_detail.html:322
 msgid ""
 "Your message will be printed inside the card and included with your order."
 msgstr "Тілегіңіз ашықхатқа басылып, тапсырысыңызға қоса беріледі."
 
-#: products/templates/products/product_detail.html:413
+#: products/templates/products/product_detail.html:340
 msgid "Quantity:"
 msgstr "Саны:"
 
-#: products/templates/products/product_detail.html:466
+#: products/templates/products/product_detail.html:393
 msgid "Product total:"
 msgstr "Тауар құны:"
 
-#: products/templates/products/product_detail.html:468
+#: products/templates/products/product_detail.html:395
 msgid "Customised bouquet price:"
 msgstr "Толықтырылған гүлшоқ құны:"
 
-#: products/templates/products/product_detail.html:499
+#: products/templates/products/product_detail.html:426
 msgid "Add to Bag"
 msgstr "Себетке қосу"
 
-#: products/templates/products/product_detail.html:547
+#: products/templates/products/product_detail.html:474
 msgid "Customer Reviews"
 msgstr "Сатып алушылардың пікірлері"
 
-#: products/templates/products/product_detail.html:596
+#: products/templates/products/product_detail.html:523
 #, python-format
 msgid "Customer review for %(name)s"
 msgstr "Сатып алушының %(name)s туралы пікірі"
 
-#: products/templates/products/product_detail.html:617
+#: products/templates/products/product_detail.html:544
 msgid "Helpful"
 msgstr "Пайдалы"
 
-#: products/templates/products/product_detail.html:624
+#: products/templates/products/product_detail.html:551
 #, python-format
 msgid "%(counter)s person found this helpful"
 msgid_plural "%(counter)s people found this helpful"
 msgstr[0] "%(counter)s адам бұл пікірді пайдалы деп санайды"
 msgstr[1] "%(counter)s адам бұл пікірді пайдалы деп санайды"
 
-#: products/templates/products/product_detail.html:641
+#: products/templates/products/product_detail.html:568
 msgid "No reviews yet"
 msgstr "Әзірге пікірлер жоқ"
 
-#: products/templates/products/product_detail.html:645
+#: products/templates/products/product_detail.html:572
 msgid "Be the first customer to review this product."
 msgstr "Бұл тауар туралы бірінші болып пікір қалдырыңыз."
 
-#: products/templates/products/product_detail.html:650
+#: products/templates/products/product_detail.html:577
 msgid ""
 "Reviews are available only for customers who have purchased this product and"
 " whose delivery has been completed."
@@ -1450,7 +1465,7 @@ msgstr ""
 "Пікірді тек осы тауарды сатып алып, жеткізуді алған сатып алушылар ғана "
 "қалдыра алады."
 
-#: products/templates/products/product_detail.html:656
+#: products/templates/products/product_detail.html:583
 msgid ""
 "Sign in to your account. Only registered customers who have purchased this "
 "product and received a completed delivery can leave a review."
@@ -1458,7 +1473,7 @@ msgstr ""
 "Аккаунтыңызға кіріңіз. Пікірді тек осы тауарды сатып алып, жеткізуді алған "
 "тіркелген сатып алушылар ғана қалдыра алады."
 
-#: products/templates/products/product_detail.html:666
+#: products/templates/products/product_detail.html:593
 #: templates/allauth/account/login.html:6
 #: templates/allauth/account/login.html:11
 #: templates/allauth/account/login.html:45
@@ -1532,37 +1547,37 @@ msgstr[1] "%(counter)s тауар"
 msgid "found for"
 msgstr "сұрау бойынша табылды:"
 
-#: products/views.py:69
+#: products/views.py:68
 msgid "You didn't enter any search criteria!"
 msgstr "Сіз іздеу шартын енгізбедіңіз!"
 
-#: products/views.py:163 products/views.py:218 products/views.py:287
+#: products/views.py:161 products/views.py:216 products/views.py:285
 msgid "Sorry, only store owners can do that."
 msgstr "Кешіріңіз, бұл тек дүкен иелеріне қолжетімді."
 
-#: products/views.py:178
+#: products/views.py:176
 msgid "Successfully added product!"
 msgstr "Тауар сәтті қосылды!"
 
-#: products/views.py:191
+#: products/views.py:189
 msgid "Failed to add product. Please ensure the form is valid."
 msgstr "Тауарды қосу мүмкін болмады. Пішіннің дұрыс толтырылғанын тексеріңіз."
 
-#: products/views.py:239
+#: products/views.py:237
 msgid "Successfully updated product!"
 msgstr "Тауар сәтті жаңартылды!"
 
-#: products/views.py:252
+#: products/views.py:250
 msgid "Failed to update product. Please ensure the form is valid."
 msgstr ""
 "Тауарды жаңарту мүмкін болмады. Пішіннің дұрыс толтырылғанын тексеріңіз."
 
-#: products/views.py:263
+#: products/views.py:261
 #, python-format
 msgid "You are editing %(name)s"
 msgstr "Сіз %(name)s тауарын өңдеп жатырсыз"
 
-#: products/views.py:303
+#: products/views.py:301
 #, python-format
 msgid "%(name)s was permanently deleted!"
 msgstr "%(name)s біржола жойылды!"
@@ -2199,9 +2214,8 @@ msgstr "Мәзірді ашу"
 
 #: templates/base.html:189
 #, python-format
-msgid "Free delivery on orders over $%(free_delivery_threshold)s!"
-msgstr ""
-"$%(free_delivery_threshold)s сомасынан асатын тапсырыстарға жеткізу тегін!"
+msgid "Free delivery on orders over %(amount)s!"
+msgstr "%(amount)s жоғары тапсырыстарға жеткізу тегін!"
 
 #: templates/base.html:260
 msgid "Customer Service & Information"
@@ -2390,12 +2404,10 @@ msgstr "(жеткізусіз)"
 
 #: templates/includes/toasts/toast_success.html:46
 #, python-format
-msgid ""
-"Spend <strong>$%(free_delivery_delta)s</strong> more to get free next day "
-"delivery!"
+msgid "Spend <strong>%(amount)s</strong> more to get free next day delivery!"
 msgstr ""
-"Келесі күні тегін жеткізу үшін тағы "
-"<strong>$%(free_delivery_delta)s</strong> сомасына тауар қосыңыз!"
+"Келесі күнгі тегін жеткізу үшін тағы <strong>%(amount)s</strong> сомасына "
+"тауар қосыңыз!"
 
 #: templates/includes/toasts/toast_success.html:50
 msgid "Go To Secure Checkout"
@@ -2404,3 +2416,18 @@ msgstr "Қауіпсіз рәсімдеуге өту"
 #: templates/includes/toasts/toast_warning.html:6
 msgid "Warning!"
 msgstr "Ескерту!"
+
+#~ msgid "Date:"
+#~ msgstr "Күні:"
+
+#~ msgid "Time:"
+#~ msgstr "Уақыты:"
+
+#~ msgid "Please select an available delivery time."
+#~ msgstr "Жеткізудің қолжетімді уақытын таңдаңыз."
+
+#~ msgid "Select a time"
+#~ msgstr "Уақытты таңдаңыз"
+
+#~ msgid "Earliest available date:"
+#~ msgstr "Ең жақын қолжетімді күн:"

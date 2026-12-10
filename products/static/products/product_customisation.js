@@ -1,4 +1,5 @@
 /* jshint esversion: 6 */
+/* global formatTenge */
 
 document.addEventListener("DOMContentLoaded", function () {
     const extraFlowersInput = document.getElementById(
@@ -81,10 +82,10 @@ document.addEventListener("DOMContentLoaded", function () {
             customisedUnitPrice * quantity;
 
         additionalFlowersTotalDisplay.textContent =
-            `$${additionalFlowersPrice.toFixed(2)}`;
+            formatTenge(additionalFlowersPrice);
 
         totalPriceDisplay.textContent =
-            `$${overallPrice.toFixed(2)}`;
+            formatTenge(overallPrice);
 
         totalFlowerCountDisplay.textContent =
             includedFlowerCount + extraFlowers;

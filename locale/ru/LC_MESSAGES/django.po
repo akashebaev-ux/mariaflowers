@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: MariaFlowers\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 11:39+0000\n"
+"POT-Creation-Date: 2026-12-10 18:09+0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: Russian\n"
@@ -37,11 +37,11 @@ msgstr "Итого:"
 #: bag/templates/bag/bag-total.html:16
 #, python-format
 msgid ""
-"You could get free delivery by spending just "
-"<strong>$%(free_delivery_delta)s</strong> more!"
+"You could get free delivery by spending just <strong>%(amount)s</strong> "
+"more!"
 msgstr ""
-"Добавьте товаров ещё на <strong>$%(free_delivery_delta)s</strong>, и "
-"доставка будет бесплатной!"
+"Добавьте товаров ещё на <strong>%(amount)s</strong>, и доставка будет "
+"бесплатной!"
 
 #: bag/templates/bag/bag.html:6
 msgid "Shopping Bag | MariaFlowers"
@@ -59,20 +59,25 @@ msgstr ""
 msgid "Shopping Bag"
 msgstr "Корзина"
 
-#: bag/templates/bag/bag.html:59 bag/templates/bag/bag.html:185
+#: bag/templates/bag/bag.html:59 bag/templates/bag/bag.html:196
 msgid "Delivery details"
 msgstr "Данные доставки"
 
-#: bag/templates/bag/bag.html:63 bag/templates/bag/bag.html:189
-msgid "Date:"
-msgstr "Дата:"
+#: bag/templates/bag/bag.html:73 bag/templates/bag/bag.html:210
+msgid "Update delivery time"
+msgstr "Изменить время доставки"
 
-#: bag/templates/bag/bag.html:68 bag/templates/bag/bag.html:194
-msgid "Time:"
-msgstr "Время:"
+#: bag/templates/bag/bag.html:78 bag/templates/bag/bag.html:215
+#: checkout/views.py:398
+msgid ""
+"Your delivery time is now less than 1 hour away. Please choose a new "
+"delivery time."
+msgstr ""
+"До выбранного времени доставки осталось меньше 1 часа. Пожалуйста, выберите "
+"новое время доставки."
 
-#: bag/templates/bag/bag.html:73 bag/templates/bag/bag.html:202
-#: products/templates/products/product_detail.html:239
+#: bag/templates/bag/bag.html:84 bag/templates/bag/bag.html:224
+#: products/templates/products/product_detail.html:166
 msgid ""
 "Order preparation and delivery may take 30-60 minutes, depending on traffic "
 "conditions and order volume."
@@ -80,46 +85,63 @@ msgstr ""
 "Подготовка и доставка заказа могут занять 30–60 минут в зависимости от "
 "дорожной ситуации и количества заказов."
 
-#: bag/templates/bag/bag.html:83
+#: bag/templates/bag/bag.html:94
 msgid "A summary of your bag contents is below"
 msgstr "Содержимое вашей корзины указано ниже"
 
-#: bag/templates/bag/bag.html:100
+#: bag/templates/bag/bag.html:111
 msgid "Price Each:"
 msgstr "Цена за шт.:"
 
-#: bag/templates/bag/bag.html:105
+#: bag/templates/bag/bag.html:116
 msgid "Subtotal:"
 msgstr "Промежуточный итог:"
 
-#: bag/templates/bag/bag.html:140
+#: bag/templates/bag/bag.html:151
 msgid "Product Info"
 msgstr "Информация о товаре"
 
-#: bag/templates/bag/bag.html:142 products/forms.py:24
+#: bag/templates/bag/bag.html:153 products/forms.py:24
 msgid "Price"
 msgstr "Цена"
 
-#: bag/templates/bag/bag.html:143
+#: bag/templates/bag/bag.html:154
 msgid "Qty"
 msgstr "Кол-во"
 
-#: bag/templates/bag/bag.html:144 checkout/templates/checkout/checkout.html:66
+#: bag/templates/bag/bag.html:155 checkout/templates/checkout/checkout.html:66
 msgid "Subtotal"
 msgstr "Промежуточный итог"
 
-#: bag/templates/bag/bag.html:228
+#: bag/templates/bag/bag.html:250
 msgid "Your bag is empty."
 msgstr "Ваша корзина пуста."
 
-#: bag/templates/bag/bag.html:240 bag/templates/bag/checkout-buttons.html:6
-#: products/templates/products/product_detail.html:491
+#: bag/templates/bag/bag.html:262 bag/templates/bag/checkout-buttons.html:6
+#: products/templates/products/product_detail.html:418
 msgid "Keep Shopping"
 msgstr "Продолжить покупки"
 
 #: bag/templates/bag/checkout-buttons.html:9
 msgid "Secure Checkout"
 msgstr "Безопасное оформление"
+
+#: bag/templates/bag/delivery-fields.html:18
+msgid "Delivery date"
+msgstr "Дата доставки"
+
+#: bag/templates/bag/delivery-fields.html:38
+msgid "Delivery time"
+msgstr "Время доставки"
+
+#: bag/templates/bag/delivery-fields.html:56
+#, python-format
+msgid ""
+"Choose any time at least 1 hour from now. Earliest available: %(time)s, "
+"%(date)s."
+msgstr ""
+"Выберите любое время не ранее чем через 1 час. Ближайшее доступное: "
+"%(time)s, %(date)s."
 
 #: bag/templates/bag/product-info.html:7
 #: checkout/templates/checkout/checkout.html:102
@@ -160,8 +182,8 @@ msgstr "Цена дополнительного цветка:"
 #: bag/templates/bag/product-info.html:39
 #: checkout/templates/checkout/checkout.html:130
 #, python-format
-msgid "$%(price)s each"
-msgstr "$%(price)s за шт."
+msgid "%(price)s each"
+msgstr "%(price)s за шт."
 
 #: bag/templates/bag/product-info.html:48
 #: checkout/templates/checkout/checkout.html:141
@@ -170,12 +192,12 @@ msgid "Greeting card message"
 msgstr "Текст открытки"
 
 #: bag/templates/bag/quantity-form.html:14
-#: products/templates/products/product_detail.html:425
+#: products/templates/products/product_detail.html:352
 msgid "Decrease quantity"
 msgstr "Уменьшить количество"
 
 #: bag/templates/bag/quantity-form.html:37
-#: products/templates/products/product_detail.html:451
+#: products/templates/products/product_detail.html:378
 msgid "Increase quantity"
 msgstr "Увеличить количество"
 
@@ -189,48 +211,57 @@ msgstr "Обновить"
 msgid "Remove"
 msgstr "Удалить"
 
-#: bag/views.py:87
+#: bag/views.py:71
 msgid "Please select a valid delivery date."
 msgstr "Пожалуйста, выберите корректную дату доставки."
 
-#: bag/views.py:94
-msgid "Past delivery dates cannot be selected."
-msgstr "Нельзя выбрать прошедшую дату доставки."
+#: bag/views.py:80
+msgid "Please select a valid delivery time."
+msgstr "Пожалуйста, выберите корректное время доставки."
 
-#: bag/views.py:101
-msgid "Please select an available delivery time."
-msgstr "Пожалуйста, выберите доступное время доставки."
+#: bag/views.py:89
+#, python-format
+msgid ""
+"Delivery must be at least 1 hour from now. The earliest available time is "
+"%(time)s on %(date)s."
+msgstr ""
+"Доставка возможна не ранее чем через 1 час. Ближайшее доступное время: "
+"%(time)s, %(date)s."
 
-#: bag/views.py:157 bag/views.py:420
+#: bag/views.py:137
+msgid "Your delivery date and time have been updated."
+msgstr "Дата и время доставки обновлены."
+
+#: bag/views.py:185 bag/views.py:448
 msgid "Invalid quantity selected."
 msgstr "Выбрано недопустимое количество."
 
-#: bag/views.py:168 bag/views.py:430
+#: bag/views.py:196 bag/views.py:458
 #, python-format
 msgid "Quantity must be between 1 and %(max)s."
 msgstr "Количество должно быть от 1 до %(max)s."
 
-#: bag/views.py:195
+#: bag/views.py:223
 #, python-format
 msgid "The greeting card message cannot exceed %(max)s characters."
 msgstr "Текст открытки не может превышать %(max)s символов."
 
-#: bag/views.py:254 bag/views.py:339
+#: bag/views.py:282 bag/views.py:367
 #, python-format
 msgid "You can have a maximum of %(max)s of this product in your bag."
 msgstr "В корзине может быть не более %(max)s шт. этого товара."
 
-#: bag/views.py:272 bag/views.py:507
+#: bag/views.py:300 bag/views.py:535
 #, python-format
 msgid "Updated size %(size)s %(name)s quantity to %(quantity)s"
 msgstr "Количество %(name)s (размер %(size)s) изменено на %(quantity)s"
 
-#: bag/views.py:291
+#: bag/views.py:319
 #, python-format
 msgid "Added size %(size)s %(name)s to your bag"
 msgstr "%(name)s (размер %(size)s) добавлен в корзину"
 
-#: bag/views.py:298
+#: bag/views.py:326
 #, python-format
 msgid ""
 "Added size %(size)s %(name)s with %(extra)s additional flowers to your bag"
@@ -238,40 +269,40 @@ msgstr ""
 "%(name)s (размер %(size)s) с %(extra)s дополнительными цветами добавлен в "
 "корзину"
 
-#: bag/views.py:356 bag/views.py:588
+#: bag/views.py:384 bag/views.py:616
 #, python-format
 msgid "Updated %(name)s quantity to %(quantity)s"
 msgstr "Количество %(name)s изменено на %(quantity)s"
 
-#: bag/views.py:373
+#: bag/views.py:401
 #, python-format
 msgid "Added %(name)s to your bag"
 msgstr "%(name)s добавлен в корзину"
 
-#: bag/views.py:377
+#: bag/views.py:405
 #, python-format
 msgid "Added %(name)s with %(extra)s additional flowers to your bag"
 msgstr "%(name)s с %(extra)s дополнительными цветами добавлен в корзину"
 
-#: bag/views.py:453
+#: bag/views.py:481
 msgid "This item is not in your bag."
 msgstr "Этого товара нет в вашей корзине."
 
-#: bag/views.py:476 bag/views.py:558
+#: bag/views.py:504 bag/views.py:586
 msgid "This customised item is not in your bag."
 msgstr "Этого товара с выбранными параметрами нет в вашей корзине."
 
-#: bag/views.py:541 bag/views.py:695
+#: bag/views.py:569 bag/views.py:723
 #, python-format
 msgid "Removed size %(size)s %(name)s from your bag"
 msgstr "%(name)s (размер %(size)s) удалён из корзины"
 
-#: bag/views.py:609 bag/views.py:722
+#: bag/views.py:637 bag/views.py:750
 #, python-format
 msgid "Removed %(name)s from your bag"
 msgstr "%(name)s удалён из корзины"
 
-#: bag/views.py:740
+#: bag/views.py:768
 #, python-format
 msgid "Error removing item: %(error)s"
 msgstr "Ошибка при удалении товара: %(error)s"
@@ -356,31 +387,31 @@ msgstr "Ваш отзыв (необязательно)"
 msgid "Bouquet Photo (Optional)"
 msgstr "Фото букета (необязательно)"
 
-#: checkout/models.py:39
+#: checkout/models.py:30
 msgid "Pending"
 msgstr "Ожидает"
 
-#: checkout/models.py:43
+#: checkout/models.py:34
 msgid "Preparing"
 msgstr "Готовится"
 
-#: checkout/models.py:47
+#: checkout/models.py:38
 msgid "Out for delivery"
 msgstr "Передан курьеру"
 
-#: checkout/models.py:51
+#: checkout/models.py:42
 msgid "Completed"
 msgstr "Выполнен"
 
-#: checkout/models.py:55
+#: checkout/models.py:46
 msgid "Cancelled"
 msgstr "Отменён"
 
-#: checkout/models.py:89
+#: checkout/models.py:80
 msgid "Country *"
 msgstr "Страна *"
 
-#: checkout/models.py:374
+#: checkout/models.py:367
 msgid "Only products from completed orders can be reviewed."
 msgstr "Оставить отзыв можно только о товарах из выполненных заказов."
 
@@ -415,7 +446,7 @@ msgid "Qty:"
 msgstr "Кол-во:"
 
 #: checkout/templates/checkout/checkout.html:123
-#: products/templates/products/product_detail.html:329
+#: products/templates/products/product_detail.html:256
 msgid "Total flowers:"
 msgstr "Всего цветов:"
 
@@ -681,7 +712,7 @@ msgid "Back to order"
 msgstr "Назад к заказу"
 
 #: checkout/templates/checkout/submit_review.html:46
-#: products/templates/products/product_detail.html:557
+#: products/templates/products/product_detail.html:484
 msgid "Review Product"
 msgstr "Оставить отзыв"
 
@@ -725,22 +756,22 @@ msgstr "Отправить отзыв"
 msgid "Cancel"
 msgstr "Отмена"
 
-#: checkout/views.py:75
+#: checkout/views.py:82
 msgid ""
 "Sorry, your payment cannot be processed right now. Please try again later."
 msgstr ""
 "К сожалению, сейчас не удаётся обработать оплату. Пожалуйста, попробуйте "
 "позже."
 
-#: checkout/views.py:244 checkout/views.py:383
+#: checkout/views.py:251 checkout/views.py:390
 msgid "There's nothing in your bag at the moment."
 msgstr "Ваша корзина пока пуста."
 
-#: checkout/views.py:300
+#: checkout/views.py:307
 msgid "Please select a delivery date and time."
 msgstr "Пожалуйста, выберите дату и время доставки."
 
-#: checkout/views.py:332
+#: checkout/views.py:339
 msgid ""
 "One of the products in your bag wasn't found in our database. Please call us"
 " for assistance!"
@@ -748,7 +779,7 @@ msgstr ""
 "Один из товаров в вашей корзине не найден в нашей базе. Пожалуйста, "
 "позвоните нам, и мы поможем!"
 
-#: checkout/views.py:349
+#: checkout/views.py:356
 msgid ""
 "There was a problem reading one of the items in your bag. Please remove it "
 "and add it again."
@@ -756,12 +787,12 @@ msgstr ""
 "Не удалось прочитать один из товаров в корзине. Пожалуйста, удалите его и "
 "добавьте снова."
 
-#: checkout/views.py:372
+#: checkout/views.py:379
 msgid ""
 "There was an error with your form. Please double-check your information."
 msgstr "В форме есть ошибки. Пожалуйста, проверьте введённые данные."
 
-#: checkout/views.py:532
+#: checkout/views.py:549
 #, python-format
 msgid ""
 "Order successfully processed! Your order number is %(number)s. A "
@@ -770,27 +801,27 @@ msgstr ""
 "Заказ успешно оформлен! Номер вашего заказа: %(number)s. Письмо с "
 "подтверждением будет отправлено на %(email)s."
 
-#: checkout/views.py:573
+#: checkout/views.py:590
 msgid "You can review this order after it has been completed."
 msgstr "Оставить отзыв о заказе можно после его выполнения."
 
-#: checkout/views.py:585
+#: checkout/views.py:602
 msgid "You have already reviewed this order."
 msgstr "Вы уже оставили отзыв об этом заказе."
 
-#: checkout/views.py:618
+#: checkout/views.py:635
 msgid "A review has already been submitted for this order."
 msgstr "Отзыв об этом заказе уже был отправлен."
 
-#: checkout/views.py:631
+#: checkout/views.py:648
 msgid "Thank you! Your review has been submitted."
 msgstr "Спасибо! Ваш отзыв отправлен."
 
-#: checkout/views.py:685
+#: checkout/views.py:702
 msgid "Helpful reaction removed."
 msgstr "Отметка «Полезно» снята."
 
-#: checkout/views.py:694
+#: checkout/views.py:711
 msgid "You marked this review as helpful."
 msgstr "Вы отметили этот отзыв как полезный."
 
@@ -1345,102 +1376,86 @@ msgstr "Изменить"
 msgid "Delete"
 msgstr "Удалить"
 
-#: products/templates/products/product_detail.html:158
-msgid "Delivery date"
-msgstr "Дата доставки"
-
-#: products/templates/products/product_detail.html:177
-msgid "Delivery time"
-msgstr "Время доставки"
-
-#: products/templates/products/product_detail.html:191
-msgid "Select a time"
-msgstr "Выберите время"
-
-#: products/templates/products/product_detail.html:224
-msgid "Earliest available date:"
-msgstr "Ближайшая доступная дата:"
-
-#: products/templates/products/product_detail.html:238
+#: products/templates/products/product_detail.html:165
 msgid "Please note:"
 msgstr "Обратите внимание:"
 
-#: products/templates/products/product_detail.html:253
+#: products/templates/products/product_detail.html:180
 msgid "Flowers included:"
 msgstr "Цветов в букете:"
 
-#: products/templates/products/product_detail.html:259
+#: products/templates/products/product_detail.html:186
 msgid "Price for one additional flower:"
 msgstr "Цена одного дополнительного цветка:"
 
-#: products/templates/products/product_detail.html:266
+#: products/templates/products/product_detail.html:193
 msgid "Additional flowers price:"
 msgstr "Стоимость дополнительных цветов:"
 
-#: products/templates/products/product_detail.html:276
+#: products/templates/products/product_detail.html:203
 msgid "Optional additional flowers:"
 msgstr "Дополнительные цветы (по желанию):"
 
-#: products/templates/products/product_detail.html:288
+#: products/templates/products/product_detail.html:215
 msgid "Remove one additional flower"
 msgstr "Убрать один дополнительный цветок"
 
-#: products/templates/products/product_detail.html:315
+#: products/templates/products/product_detail.html:242
 msgid "Add one additional flower"
 msgstr "Добавить один дополнительный цветок"
 
-#: products/templates/products/product_detail.html:359
+#: products/templates/products/product_detail.html:286
 msgid "Add your message"
 msgstr "Добавьте ваше послание"
 
-#: products/templates/products/product_detail.html:365
+#: products/templates/products/product_detail.html:292
 msgid "(optional)"
 msgstr "(необязательно)"
 
-#: products/templates/products/product_detail.html:371
-#: products/templates/products/product_detail.html:374
+#: products/templates/products/product_detail.html:298
+#: products/templates/products/product_detail.html:301
 msgid "characters"
 msgstr "символов"
 
-#: products/templates/products/product_detail.html:384
+#: products/templates/products/product_detail.html:311
 msgid "Write your message here..."
 msgstr "Напишите ваше послание здесь..."
 
-#: products/templates/products/product_detail.html:395
+#: products/templates/products/product_detail.html:322
 msgid ""
 "Your message will be printed inside the card and included with your order."
 msgstr "Ваше послание будет напечатано на открытке и приложено к заказу."
 
-#: products/templates/products/product_detail.html:413
+#: products/templates/products/product_detail.html:340
 msgid "Quantity:"
 msgstr "Количество:"
 
-#: products/templates/products/product_detail.html:466
+#: products/templates/products/product_detail.html:393
 msgid "Product total:"
 msgstr "Стоимость товара:"
 
-#: products/templates/products/product_detail.html:468
+#: products/templates/products/product_detail.html:395
 msgid "Customised bouquet price:"
 msgstr "Стоимость букета с дополнениями:"
 
-#: products/templates/products/product_detail.html:499
+#: products/templates/products/product_detail.html:426
 msgid "Add to Bag"
 msgstr "Добавить в корзину"
 
-#: products/templates/products/product_detail.html:547
+#: products/templates/products/product_detail.html:474
 msgid "Customer Reviews"
 msgstr "Отзывы покупателей"
 
-#: products/templates/products/product_detail.html:596
+#: products/templates/products/product_detail.html:523
 #, python-format
 msgid "Customer review for %(name)s"
 msgstr "Отзыв покупателя о товаре %(name)s"
 
-#: products/templates/products/product_detail.html:617
+#: products/templates/products/product_detail.html:544
 msgid "Helpful"
 msgstr "Полезно"
 
-#: products/templates/products/product_detail.html:624
+#: products/templates/products/product_detail.html:551
 #, python-format
 msgid "%(counter)s person found this helpful"
 msgid_plural "%(counter)s people found this helpful"
@@ -1449,15 +1464,15 @@ msgstr[1] "%(counter)s человека считают этот отзыв по�
 msgstr[2] "%(counter)s человек считают этот отзыв полезным"
 msgstr[3] "%(counter)s человек считают этот отзыв полезным"
 
-#: products/templates/products/product_detail.html:641
+#: products/templates/products/product_detail.html:568
 msgid "No reviews yet"
 msgstr "Отзывов пока нет"
 
-#: products/templates/products/product_detail.html:645
+#: products/templates/products/product_detail.html:572
 msgid "Be the first customer to review this product."
 msgstr "Станьте первым, кто оставит отзыв об этом товаре."
 
-#: products/templates/products/product_detail.html:650
+#: products/templates/products/product_detail.html:577
 msgid ""
 "Reviews are available only for customers who have purchased this product and"
 " whose delivery has been completed."
@@ -1465,7 +1480,7 @@ msgstr ""
 "Отзывы могут оставлять только покупатели, которые приобрели этот товар и "
 "получили доставку."
 
-#: products/templates/products/product_detail.html:656
+#: products/templates/products/product_detail.html:583
 msgid ""
 "Sign in to your account. Only registered customers who have purchased this "
 "product and received a completed delivery can leave a review."
@@ -1473,7 +1488,7 @@ msgstr ""
 "Войдите в аккаунт. Оставить отзыв могут только зарегистрированные "
 "покупатели, которые приобрели этот товар и получили доставку."
 
-#: products/templates/products/product_detail.html:666
+#: products/templates/products/product_detail.html:593
 #: templates/allauth/account/login.html:6
 #: templates/allauth/account/login.html:11
 #: templates/allauth/account/login.html:45
@@ -1548,36 +1563,36 @@ msgstr[3] "%(counter)s товаров"
 msgid "found for"
 msgstr "по запросу"
 
-#: products/views.py:69
+#: products/views.py:68
 msgid "You didn't enter any search criteria!"
 msgstr "Вы не ввели условия поиска!"
 
-#: products/views.py:163 products/views.py:218 products/views.py:287
+#: products/views.py:161 products/views.py:216 products/views.py:285
 msgid "Sorry, only store owners can do that."
 msgstr "К сожалению, это доступно только владельцам магазина."
 
-#: products/views.py:178
+#: products/views.py:176
 msgid "Successfully added product!"
 msgstr "Товар успешно добавлен!"
 
-#: products/views.py:191
+#: products/views.py:189
 msgid "Failed to add product. Please ensure the form is valid."
 msgstr "Не удалось добавить товар. Проверьте правильность заполнения формы."
 
-#: products/views.py:239
+#: products/views.py:237
 msgid "Successfully updated product!"
 msgstr "Товар успешно обновлён!"
 
-#: products/views.py:252
+#: products/views.py:250
 msgid "Failed to update product. Please ensure the form is valid."
 msgstr "Не удалось обновить товар. Проверьте правильность заполнения формы."
 
-#: products/views.py:263
+#: products/views.py:261
 #, python-format
 msgid "You are editing %(name)s"
 msgstr "Вы редактируете %(name)s"
 
-#: products/views.py:303
+#: products/views.py:301
 #, python-format
 msgid "%(name)s was permanently deleted!"
 msgstr "%(name)s удалён навсегда!"
@@ -2211,8 +2226,8 @@ msgstr "Открыть меню"
 
 #: templates/base.html:189
 #, python-format
-msgid "Free delivery on orders over $%(free_delivery_threshold)s!"
-msgstr "Бесплатная доставка при заказе от $%(free_delivery_threshold)s!"
+msgid "Free delivery on orders over %(amount)s!"
+msgstr "Бесплатная доставка при заказе от %(amount)s!"
 
 #: templates/base.html:260
 msgid "Customer Service & Information"
@@ -2401,12 +2416,10 @@ msgstr "(без доставки)"
 
 #: templates/includes/toasts/toast_success.html:46
 #, python-format
-msgid ""
-"Spend <strong>$%(free_delivery_delta)s</strong> more to get free next day "
-"delivery!"
+msgid "Spend <strong>%(amount)s</strong> more to get free next day delivery!"
 msgstr ""
-"Добавьте ещё на <strong>$%(free_delivery_delta)s</strong>, чтобы получить "
-"бесплатную доставку на следующий день!"
+"Добавьте ещё на <strong>%(amount)s</strong>, чтобы получить бесплатную "
+"доставку на следующий день!"
 
 #: templates/includes/toasts/toast_success.html:50
 msgid "Go To Secure Checkout"
@@ -2415,3 +2428,18 @@ msgstr "Перейти к безопасному оформлению"
 #: templates/includes/toasts/toast_warning.html:6
 msgid "Warning!"
 msgstr "Предупреждение!"
+
+#~ msgid "Date:"
+#~ msgstr "Дата:"
+
+#~ msgid "Time:"
+#~ msgstr "Время:"
+
+#~ msgid "Please select an available delivery time."
+#~ msgstr "Пожалуйста, выберите доступное время доставки."
+
+#~ msgid "Select a time"
+#~ msgstr "Выберите время"
+
+#~ msgid "Earliest available date:"
+#~ msgstr "Ближайшая доступная дата:"

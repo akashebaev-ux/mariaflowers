@@ -5,6 +5,8 @@ import requests
 from django.conf import settings
 from django.utils import timezone
 
+from products.templatetags.currency import format_tenge
+
 from .models import WhatsAppMessage
 
 
@@ -30,12 +32,12 @@ def get_delivery_date(order):
 
 
 def get_delivery_time(order):
-    """Return the selected delivery time range."""
+    """Return the selected delivery time."""
 
     if not order.delivery_time:
         return "Not selected"
 
-    return order.get_delivery_time_display()
+    return order.delivery_time
 
 
 def build_order_items(order):
@@ -49,7 +51,7 @@ def build_order_items(order):
         line = (
             f"• {item.product.name}\n"
             f"  Quantity: {item.quantity}\n"
-            f"  Total: ${item.lineitem_total:.2f}"
+            f"  Total: {format_tenge(item.lineitem_total)}"
         )
 
         if item.extra_flowers:
@@ -111,9 +113,9 @@ def build_paid_order_message(order):
         "ORDER DETAILS\n"
         f"{items}\n\n"
         "PAYMENT\n"
-        f"Order total: ${order.order_total:.2f}\n"
-        f"Delivery: ${order.delivery_cost:.2f}\n"
-        f"Grand total: ${order.grand_total:.2f}"
+        f"Order total: {format_tenge(order.order_total)}\n"
+        f"Delivery: {format_tenge(order.delivery_cost)}\n"
+        f"Grand total: {format_tenge(order.grand_total)}"
     )
 
 

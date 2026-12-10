@@ -437,7 +437,7 @@ The user stories were prioritised using the **MoSCoW method**:
 | Shopping Bag | Customers can review the products they intend to purchase, update quantities, remove products, and see the order total before checkout. | ![Shopping Bag](documentation/Shopping_Bag.png) |
 | Customer Information | During checkout, customers provide the personal and contact information required to process their order. | ![Customer Information](documentation/Customer_Info.png) |
 | Delivery Information | MariaFlowers supports sending flowers to another person by allowing the customer to provide the delivery information. | ![Delivery Information](documentation/Delivery_Information.png) |
-| Delivery Date and Time | Customers can select a preferred delivery date and an available delivery time slot when placing an order. | ![Delivery Date and Time](documentation/Delivery_Date_and_Time.png) |
+| Delivery Date and Time | Customers can select a delivery date and an exact delivery time, at least 1 hour from the time of ordering. | ![Delivery Date and Time](documentation/Delivery_Date_and_Time.png) |
 | Greeting Card | Customers can add an optional personal greeting card message to their flower order, allowing bouquets to be personalised for occasions such as birthdays and celebrations. | ![Greeting Card](documentation/Greeting_Card.png) |
 | Review | Customers can submit a product review only after the order has been confirmed and paid, and once the delivery date has passed. This prevents reviews from being left before the customer has actually received the order and helps ensure that feedback comes from verified purchases. | ![Order Review](documentation/Order_Review.png) |
 | Stripe Payment | Stripe is integrated into the checkout process to allow customers to securely enter their card details and pay for their flower order online. | ![Stripe Payment](documentation/Stripe_Payment.png) |
@@ -518,7 +518,7 @@ The following features were added or significantly modified beyond the original 
 | Flower Product Catalogue | Replaced the original clothing-focused catalogue with flower products, bouquets and flower-specific categories. |
 | Bouquet Options | Added flower-specific product options to allow customers to personalise bouquet orders. |
 | Delivery Date Selection | Added functionality allowing customers to choose a delivery date for their flower order. |
-| Delivery Time Selection | Added selectable delivery time slots so customers can choose a preferred delivery period. |
+| Delivery Time Selection | Customers choose an exact delivery time, at least 1 hour from now; the bag page lets them change it before paying. |
 | Recipient Information | Added recipient details to the checkout process so flowers can be delivered to a person other than the purchaser. |
 | Greeting Card Messages | Added an optional greeting card message that customers can include with their flower order. |
 | Order Status System | Added order statuses to allow orders to be tracked through the fulfilment process. |

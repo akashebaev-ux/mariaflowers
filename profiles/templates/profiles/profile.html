@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load i18n %}
+{% load i18n currency %}
 {% load static %}
 
 {% block page_title %}
@@ -186,7 +186,7 @@
                                     </td>
 
                                     <td>
-                                        ${{ order.grand_total|floatformat:2 }}
+                                        {{ order.grand_total|tenge }}
                                     </td>
 
                                     <td class="review-status">

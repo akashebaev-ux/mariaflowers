@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load i18n %}
+{% load i18n currency %}
 {% load static %}
 
 {% block page_title %}
@@ -129,7 +129,7 @@
                                     <p class="small mb-0">
                                         {{ item.quantity }}
                                         @
-                                        ${{ item.product.price|floatformat:2 }}
+                                        {{ item.product.price|tenge }}
                                         each
                                     </p>
                                 </div>
@@ -172,7 +172,7 @@
                                            text-md-right"
                                 >
                                     <p class="small mb-0">
-                                        ${{ item.lineitem_total|floatformat:2 }}
+                                        {{ item.lineitem_total|tenge }}
                                     </p>
                                 </div>
                             </div>
@@ -241,7 +241,7 @@
 
                         <div class="col-12 col-md-8 text-md-right">
                             <p class="mb-0">
-                                {{ order.get_delivery_time_display }}
+                                {{ order.delivery_time }}
                             </p>
                         </div>
                     </div>
@@ -409,7 +409,7 @@
 
                         <div class="col-12 col-md-8 text-md-right">
                             <p class="mb-0">
-                                ${{ order.order_total|floatformat:2 }}
+                                {{ order.order_total|tenge }}
                             </p>
                         </div>
                     </div>
@@ -423,7 +423,7 @@
 
                         <div class="col-12 col-md-8 text-md-right">
                             <p class="mb-0">
-                                ${{ order.delivery_cost|floatformat:2 }}
+                                {{ order.delivery_cost|tenge }}
                             </p>
                         </div>
                     </div>
@@ -437,7 +437,7 @@
 
                         <div class="col-12 col-md-8 text-md-right">
                             <p class="mb-0">
-                                ${{ order.grand_total|floatformat:2 }}
+                                {{ order.grand_total|tenge }}
                             </p>
                         </div>
                     </div>

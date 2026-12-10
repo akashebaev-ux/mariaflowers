@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load i18n %}
+{% load i18n currency %}
 {% load static %}
 
 {% block meta_description %}
@@ -218,7 +218,7 @@
                                                 class="lead mb-0 text-left
                                                        font-weight-bold"
                                             >
-                                                ${{ product.price }}
+                                                {{ product.price|tenge }}
                                             </p>
 
                                             {% if product.category %}

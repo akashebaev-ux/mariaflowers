@@ -172,7 +172,7 @@ class ProductTranslationTests(TestCase):
                 "quantity": 1,
                 "extra_flowers": 0,
                 "delivery_date": "2099-01-01",
-                "delivery_time": "09:00-11:00",
+                "delivery_time": "12:00",
                 "redirect_url": reverse("view_bag"),
             },
             HTTP_ACCEPT_LANGUAGE="ru",

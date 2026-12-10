@@ -1,4 +1,4 @@
-{% load i18n %}
+{% load i18n currency %}
 <p class="my-0">
     <strong>{{ item.product.display_name }}</strong>
 </p>
@@ -36,7 +36,7 @@
     {% if item.extra_flowers > 0 %}
         <p class="my-0 small text-muted">
             {% trans "Additional flower price:" %}
-            {% blocktrans with price=item.product.extra_flower_price|floatformat:2 %}${{ price }} each{% endblocktrans %}
+            {% blocktrans with price=item.product.extra_flower_price|tenge %}{{ price }} each{% endblocktrans %}
         </p>
     {% endif %}
 {% endif %}

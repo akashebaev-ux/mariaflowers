@@ -3,7 +3,6 @@ from django.contrib import messages
 from django.contrib.auth.decorators import login_required
 from django.db.models import Avg, Q
 from django.db.models.functions import Lower
-from django.utils import timezone
 from django.utils.translation import gettext as _
 
 from .models import Product, Category
@@ -143,7 +142,6 @@ def product_detail(request, product_id):
         'product': product,
         'reviews': reviews,
         'reviewable_item': reviewable_item,
-        "today": timezone.localdate(),
     }
 
     return render(

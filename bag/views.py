@@ -8,23 +8,22 @@ from django.shortcuts import (
     render,
     reverse,
 )
-from django.utils import timezone
+from django.utils.formats import date_format
 from django.utils.translation import gettext as _
+from django.views.decorators.http import require_POST
 
 from products.models import Product
+
+from .delivery import (
+    TIME_FORMAT,
+    earliest_delivery,
+    is_available,
+    parse_delivery,
+)
 
 
 MAX_GREETING_MESSAGE_LENGTH = 250
 MAX_BAG_QUANTITY = 99
-
-VALID_DELIVERY_TIMES = {
-    "09:00-11:00",
-    "11:00-13:00",
-    "13:00-15:00",
-    "15:00-17:00",
-    "17:00-19:00",
-    "19:00-21:00",
-}
 
 
 def view_bag(request):
@@ -56,6 +55,56 @@ def _create_line_data(quantity, greeting_message=""):
     }
 
 
+def _store_delivery_details(request, date_value, time_value):
+    """
+    Validate a delivery date and exact time and save them in the
+    session. The time must be at least one hour from now.
+
+    Return True if the details were saved.
+    """
+
+    try:
+        datetime.date.fromisoformat((date_value or "").strip())
+    except ValueError:
+        messages.error(
+            request,
+            _("Please select a valid delivery date."),
+        )
+        return False
+
+    delivery = parse_delivery(date_value, time_value)
+
+    if delivery is None:
+        messages.error(
+            request,
+            _("Please select a valid delivery time."),
+        )
+        return False
+
+    if not is_available(delivery):
+        earliest = earliest_delivery()
+        messages.error(
+            request,
+            _(
+                "Delivery must be at least 1 hour from now. "
+                "The earliest available time is %(time)s on %(date)s."
+            ) % {
+                "time": earliest.strftime(TIME_FORMAT),
+                "date": date_format(earliest, "j E Y"),
+            },
+        )
+        return False
+
+    request.session["delivery_details"] = {
+        "delivery_date": delivery.date().isoformat(),
+        "delivery_time": delivery.strftime(TIME_FORMAT),
+    }
+
+    request.session.modified = True
+
+    return True
+
+
 def _validate_delivery_details(request, product):
     """
     Validate the delivery date and time submitted from a product page.
@@ -67,49 +116,28 @@ def _validate_delivery_details(request, product):
     if product.allows_greeting_message:
         return True
 
-    delivery_date_value = request.POST.get(
-        "delivery_date",
-        "",
-    ).strip()
+    return _store_delivery_details(
+        request,
+        request.POST.get("delivery_date", ""),
+        request.POST.get("delivery_time", ""),
+    )
 
-    delivery_time = request.POST.get(
-        "delivery_time",
-        "",
-    ).strip()
 
-    try:
-        delivery_date = datetime.date.fromisoformat(
-            delivery_date_value
-        )
-    except (TypeError, ValueError):
-        messages.error(
+@require_POST
+def update_delivery(request):
+    """Change the delivery date and time from the bag page."""
+
+    if _store_delivery_details(
+        request,
+        request.POST.get("delivery_date", ""),
+        request.POST.get("delivery_time", ""),
+    ):
+        messages.success(
             request,
-            _("Please select a valid delivery date."),
+            _("Your delivery date and time have been updated."),
         )
-        return False
 
-    if delivery_date < timezone.localdate():
-        messages.error(
-            request,
-            _("Past delivery dates cannot be selected."),
-        )
-        return False
-
-    if delivery_time not in VALID_DELIVERY_TIMES:
-        messages.error(
-            request,
-            _("Please select an available delivery time."),
-        )
-        return False
-
-    request.session["delivery_details"] = {
-        "delivery_date": delivery_date.isoformat(),
-        "delivery_time": delivery_time,
-    }
-
-    request.session.modified = True
-
-    return True
+    return redirect(reverse("view_bag"))
 
 
 def add_to_bag(request, item_id):
